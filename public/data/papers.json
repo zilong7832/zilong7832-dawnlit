@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "demo": false,
-  "generated_at": "2026-12-05T19:14:03.081951+00:00",
+  "generated_at": "2026-12-06T19:15:56.234872+00:00",
   "profile_updated_at": "2026-08-23",
   "content_language": "zh",
-  "source_count": 980,
-  "source_total": 980,
+  "source_count": 519,
+  "source_total": 519,
   "source_lookback_days": 4,
   "source_truncated": false,
-  "unseen_source_count": 975,
-  "previously_recommended_count": 550,
-  "eligible_count": 29,
+  "unseen_source_count": 515,
+  "previously_recommended_count": 556,
+  "eligible_count": 15,
   "feedback_count": 0,
   "topic_feedback": {
     "enabled": true,
-    "generated_at": "2026-12-05T19:14:03.081951+00:00",
+    "generated_at": "2026-12-06T19:15:56.234872+00:00",
     "feedback_records": 0,
     "latest_feedback_papers": 0,
     "labeled_papers": 0,
@@ -130,32 +130,29 @@
   "conference_source_status": {},
   "papers": [
     {
-      "id": "2612.04441",
-      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-      "abstract": "At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production. Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides. In this paper, we present SkillTide, which manages this platform agent by evolving its skills from production feedback. To address fragmented and unlabeled feedback, we use evidence-based case construction, which recovers task boundaries from multi-turn sessions and judges task completion from the execution records that confirm the requested outcome. To address unscoped skill edits, we use governed skill evolution, which standardizes skill structure, attributes each discrepancy to its cause, and applies localized corrections to skill specifications and code. To address evaluation sets that decay and cannot be replayed, we use continual evaluation, which replays read-only tasks against refreshed resources, simulates state-changing tasks from execution history, and checks regressions against historical behavior. Post-release executions then supply cases for the next round, forming a data flywheel. In a six-month deployment serving 1,277 monthly active users across 30 teams, tasks with skill-related deficiencies fall from 15.29% to 3.05% over the latest three months. Over the same period, the share of tasks handled without any deficiency rises from 68.75% to 89.19% within six weeks and stays above 87%. In a one-week comparison involving ten engineers, SkillTide reduces mean repair effort by 89.8%, with production-confirmed repair rates above 97%.",
+      "id": "2612.04985",
+      "title": "A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier",
+      "abstract": "Large language models (LLMs) exhibit increasingly complex reasoning and agentic capabilities, broadening their applicability to diverse real-world tasks. Their increasing model sizes and computational demands of inference make efficient deployment more challenging. Quantization enables efficient deployment by representing model weights and activations at lower numerical precision, but may degrade model quality. Effective quantization therefore requires balancing model quality and resource efficiency for the target hardware and workload. In this survey, we introduce a unified, design-oriented framework that characterizes the LLM quantization design space from three complementary perspectives: representation, optimization, and system. The representation perspective examines what is quantized and how tensors are transformed, partitioned, and encoded into low-bit formats. The optimization perspective investigates how quantization designs are selected or learned, encompassing calibration data, optimization objectives, adjustable variables and solution strategies. The system perspective examines how low-bit representations achieve practical execution efficiency through deployment integration, operator optimization, kernel implementation, and hardware support. By describing each method across all three perspectives, the framework provides a common design law for comparing design choices and assessing their implications for model quality and deployment efficiency. We then review evaluation metrics and benchmarks, discuss practical applications, and highlight challenges and future directions. We hope this survey serves as both a reference for existing quantization methods and a foundation for developing capable, efficient and deployable low-bit LLMs through joint algorithm and system design. The survey repository is available at https://github.com/DUT-General-AI-Lab/Awesome-LLM-Quantization.",
       "authors": [
-        "Xiaokai Zhou",
-        "Qihang He",
-        "Keyao Ding",
-        "Zhongtao He",
-        "Yiwu Ren",
-        "Xirui Li",
-        "Yang Li",
-        "Peng Chen",
-        "James Cheng",
-        "Xiao Yan",
-        "Jiawei Jiang"
+        "Haotian Gao",
+        "Feng Zhang",
+        "Changya Li",
+        "Guanghua Yu",
+        "Yutong Tian",
+        "Xiaotong Zhang",
+        "Hong Yu",
+        "Han Liu"
       ],
-      "published": "2026-12-02T09:35:41Z",
-      "updated": "2026-12-02T09:35:41Z",
+      "published": "2026-12-03T04:55:47Z",
+      "updated": "2026-12-03T04:55:47Z",
       "categories": [
-        "cs.AI",
-        "cs.SE"
+        "stat.ML",
+        "cs.LG"
       ],
-      "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.04441v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.04441v1",
-      "comment": "",
+      "primary_category": "stat.ML",
+      "abs_url": "https://arxiv.org/abs/2612.04985v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04985v1",
+      "comment": "81 pages, 20 figures, 5 tables",
       "journal_ref": "",
       "source": "arxiv",
       "venue": "",
@@ -164,78 +161,71 @@
       "lane": "llm",
       "scope_matches": [
         "large language model",
+        "large language models",
         "language model",
+        "language models",
         "llm"
       ],
       "topics": [
         {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.5551,
-          "matched": [
-            "learning",
-            "machine"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.3592,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
           "id": "conformal_prediction",
           "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.3005,
+          "score": 0.4519,
           "matched": [
             "evaluation"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.0349,
-          "matched": [
-            "data"
           ]
         },
         {
           "id": "time_series_inference",
           "name": "Time series inference",
           "status": "emerging",
-          "score": 0.0349,
+          "score": 0.0831,
+          "matched": [
+            "inference",
+            "data"
+          ]
+        },
+        {
+          "id": "functional_time_series",
+          "name": "Functional time series",
+          "status": "emerging",
+          "score": 0.0442,
           "matched": [
             "data"
+          ]
+        },
+        {
+          "id": "long_run_covariance_estimation",
+          "name": "Long-run covariance estimation",
+          "status": "emerging",
+          "score": 0.0442,
+          "matched": [
+            "operator"
           ]
         }
       ],
       "scores": {
-        "total": 0.6103,
-        "relevance": 0.576,
-        "quality": 0.61,
-        "novelty": 0.8816,
-        "freshness": 0.5141,
+        "total": 0.4996,
+        "relevance": 0.387,
+        "quality": 0.7,
+        "novelty": 0.8375,
+        "freshness": 0.4861,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
         "code available",
-        "formal bound",
-        "quantitative results"
+        "GitHub link",
+        "benchmark evaluation"
       ],
       "summary": {
-        "takeaway": "In this paper, we present SkillTide, which manages this platform agent by evolving its skills from production feedback.",
-        "problem": "At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform.",
-        "method": "Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production.",
-        "evidence": "Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides.",
+        "takeaway": "In this survey, we introduce a unified, design-oriented framework that characterizes the LLM quantization design space from three complementary perspectives: representation, optimization, and system.",
+        "problem": "Large language models (LLMs) exhibit increasingly complex reasoning and agentic capabilities, broadening their applicability to diverse real-world tasks.",
+        "method": "In this survey, we introduce a unified, design-oriented framework that characterizes the LLM quantization design space from three complementary perspectives: representation, optimization, and system.",
+        "evidence": "The system perspective examines how low-bit representations achieve practical execution efficiency through deployment integration, operator optimization, kernel implementation, and hardware support.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Time series inference.",
         "source": "abstract",
         "generated_by": "extractive",
         "language": "en",
@@ -244,35 +234,208 @@
       },
       "analysis_status": "pending",
       "recommendation_reason": {
-        "topic": "Trustworthy machine learning",
+        "topic": "Conformal prediction",
         "matched": [
-          "learning",
-          "machine"
+          "evaluation"
         ],
         "lane": "llm"
       }
     },
     {
-      "id": "2612.05583",
-      "title": "SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness",
-      "abstract": "Jailbreak attacks use crafted prompts or interactions to make large language models (LLMs) generate responses that violate their safety policies. Reliable evaluation is essential for comparing attack effectiveness and assessing defenses, yet existing methods differ in their criteria, judgment procedures, and definitions of success. These differences make it difficult to distinguish genuine attack improvements from inconsistent or unreliable evaluation. We systematically review 100 papers on methods and metrics for evaluating jailbreak attacks and develop a common framework that organizes what these evaluations assess, how they produce judgments, and how those judgments become reported results. Through diagnostic cases and experiments, we show that incomplete criteria and sensitivity to irrelevant text changes can lead existing evaluators to assign favorable judgments and scores without corresponding improvements in the response's contribution to the original goal. We then derive evaluation requirements and propose a mixed evaluation procedure that links success judgments to task-specific evidence. Our systematization provides a common basis for interpreting jailbreak results and designing more comprehensive and reliable evaluations of attacks and defenses.",
+      "id": "2612.06192",
+      "title": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
+      "abstract": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence. We introduce Mask-Driven Speech Multi-Token Prediction (MSMTP), which replaces contiguous spans of speech tokens with masks at their original positions. The decoder learns to predict the next real token even where part of its acoustic history is missing. At inference, its native output head predicts up to K+1 tokens from the final real position and K appended masks. The decoder commits those predictions directly and removes the masks from its cache. On VocalNet-8B, four epochs took 116 GPU-hours for MSMTP, 161 for the TiDAR speech adaptation and 467 for the YLKF adaptation (seed 2026). On SEED-TTS English and Chinese, generating up to three speech tokens per forward pass (K=2) accelerated waveform synthesis by 1.34-1.77x over matched autoregressive baselines on an NVIDIA H800. English word and Chinese character error rates rose by 0.25 and 0.10 percentage points on CosyVoice 2, respectively, and by 1.23 and 1.38 points on CosyVoice 3. Mean naturalness scores from five listeners ranged from 4.40 to 4.95 out of five at this setting. MSMTP thus combines lower training cost with faster speech generation in a single model, without a separate draft model or verification stage.",
       "authors": [
-        "Yuanwei Wu",
-        "Kanye Ye Wang",
-        "Yicheng Li",
-        "Nanjun Zhou",
-        "Yunlong Mao",
-        "Sheng Zhong"
+        "Haoning Xu",
+        "Zhaoqing Li",
+        "Shuang Liu",
+        "Huimeng Wang",
+        "Youjun Chen",
+        "Wenqian Cui",
+        "Jiajun Deng",
+        "Tianzi Wang",
+        "Wang Geng",
+        "Xiang Wen",
+        "Xunying Liu"
       ],
-      "published": "2026-12-03T12:33:39Z",
-      "updated": "2026-12-03T12:33:39Z",
+      "published": "2026-12-03T18:12:36Z",
+      "updated": "2026-12-03T18:12:36Z",
       "categories": [
-        "cs.CR",
+        "eess.AS",
+        "cs.AI"
+      ],
+      "primary_category": "eess.AS",
+      "abs_url": "https://arxiv.org/abs/2612.06192v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06192v1",
+      "comment": "Accepted at AAAI 2027. Extended version including the technical appendix. 16 pages, 6 figures",
+      "journal_ref": "",
+      "source": "arxiv",
+      "venue": "",
+      "presentation": "",
+      "conference_year": null,
+      "lane": "llm",
+      "scope_matches": [
+        "language model",
+        "language models",
+        "llms"
+      ],
+      "topics": [
+        {
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
+          "status": "emerging",
+          "score": 0.4659,
+          "matched": [
+            "prediction"
+          ]
+        },
+        {
+          "id": "time_series_inference",
+          "name": "Time series inference",
+          "status": "emerging",
+          "score": 0.1188,
+          "matched": [
+            "inference"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.494,
+        "relevance": 0.3965,
+        "quality": 0.62,
+        "novelty": 0.8407,
+        "freshness": 0.5651,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "code available",
+        "baseline comparison",
+        "quantitative results"
+      ],
+      "summary": {
+        "takeaway": "We introduce Mask-Driven Speech Multi-Token Prediction (MSMTP), which replaces contiguous spans of speech tokens with masks at their original positions.",
+        "problem": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens.",
+        "method": "We introduce Mask-Driven Speech Multi-Token Prediction (MSMTP), which replaces contiguous spans of speech tokens with masks at their original positions.",
+        "evidence": "We introduce Mask-Driven Speech Multi-Token Prediction (MSMTP), which replaces contiguous spans of speech tokens with masks at their original positions.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Time series inference.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Conformal prediction",
+        "matched": [
+          "prediction"
+        ],
+        "lane": "llm"
+      }
+    },
+    {
+      "id": "2612.04571",
+      "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+      "abstract": "An LLM agent can report success even when a database update, shell command, or online purchase falls short of the user's request. We introduce TURF (Trajectory Uncertainty via Risk Fusion), a training-free method for ranking the failure risk of aggregated task results. TURF combines two complementary signals from repeated tool-use rollouts of the same task: dispersion across observable execution outcomes and semantic disagreement among final responses or execution summaries. To accommodate different compute budgets, TURF supports two sampling policies: TURF-Fixed scores a prescribed number of executions, whereas TURF-Adaptive uses a Bayesian stopping rule to halt early when subsequent executions consistently agree with the first. We evaluate TURF on 6,854 matched task-setting records across four tool-use environments, three LLM backbones, and three seeds. Averaged over the six rollout budgets shared by all 15 baselines (2, 3, 4, 6, 8, and 12 rollouts), TURF-Fixed exceeds SGD by 5.14 percentage points in AUROC and 2.94 percentage points in AUPR. SGD has the highest mean AUROC and AUPR among the baselines over these budgets. In replay at a cap of 16 trajectories, TURF-Adaptive inspects 24.00 percent fewer rollouts than TURF-Fixed at the same cap; its AUROC and AUPR point estimates are lower by 0.56 and 0.28 percentage points, respectively. Together, these results highlight the complementary value of observable execution outcomes and semantic disagreement for uncertainty quantification in tool-interacting LLM agents.",
+      "authors": [
+        "Tianhao Wang",
+        "Yuzhe Ou",
+        "Feng Chen"
+      ],
+      "published": "2026-12-02T19:51:03Z",
+      "updated": "2026-12-02T19:51:03Z",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "primary_category": "cs.AI",
+      "abs_url": "https://arxiv.org/abs/2612.04571v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04571v1",
+      "comment": "99 pages, 51 figures, including appendices. Tianhao Wang and Yuzhe Ou contributed equally and share first authorship",
+      "journal_ref": "",
+      "source": "arxiv",
+      "venue": "",
+      "presentation": "",
+      "conference_year": null,
+      "lane": "llm",
+      "scope_matches": [
+        "llm"
+      ],
+      "topics": [
+        {
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
+          "status": "emerging",
+          "score": 0.555,
+          "matched": [
+            "uncertainty"
+          ]
+        },
+        {
+          "id": "bandwidth_selection",
+          "name": "Bandwidth selection",
+          "status": "emerging",
+          "score": 0.0582,
+          "matched": [
+            "adaptive"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.4926,
+        "relevance": 0.4556,
+        "quality": 0.48,
+        "novelty": 0.7888,
+        "freshness": 0.4321,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "baseline comparison",
+        "quantitative results"
+      ],
+      "summary": {
+        "takeaway": "We introduce TURF (Trajectory Uncertainty via Risk Fusion), a training-free method for ranking the failure risk of aggregated task results.",
+        "problem": "An LLM agent can report success even when a database update, shell command, or online purchase falls short of the user's request.",
+        "method": "We introduce TURF (Trajectory Uncertainty via Risk Fusion), a training-free method for ranking the failure risk of aggregated task results.",
+        "evidence": "TURF combines two complementary signals from repeated tool-use rollouts of the same task: dispersion across observable execution outcomes and semantic disagreement among final responses or execution summaries.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Bandwidth selection.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Conformal prediction",
+        "matched": [
+          "uncertainty"
+        ],
+        "lane": "llm"
+      }
+    },
+    {
+      "id": "2612.05492",
+      "title": "Learning to Understand In-Group Language through Simulation",
+      "abstract": "Community-specific (or in-group) language remains challenging for large language models (LLMs) to understand, as annotated data is scarce and such expressions are underrepresented in both models' training data and the broader population of language. This narrows the utility of LLMs, particularly in the fragmented and dynamic world of online communication. In this work, we explore whether training on simulated lexical innovations can improve LLMs' understanding of in-group language. We investigate two simulation methods, namely, instruction-based simulation and language game-based simulation, to synthesise community-specific lexical innovations with LLMs, and use the simulated data for fine-tuning. Using data from a real-world in-group language glossary, we evaluate the models in two meaning inference tasks: explanation generation and word sense disambiguation. Experimental results suggest that fine-tuning LLMs on simulated data improves model performance in these tasks. Our findings indicate that simulation-based learning serves as a promising approach in a domain where data is scarce and expensive.",
+      "authors": [
+        "Ne Luo",
+        "Lea Frermann",
+        "Feng Liu",
+        "Christine de Kock"
+      ],
+      "published": "2026-12-03T11:16:26Z",
+      "updated": "2026-12-03T11:16:26Z",
+      "categories": [
         "cs.CL"
       ],
-      "primary_category": "cs.CR",
-      "abs_url": "https://arxiv.org/abs/2612.05583v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.05583v1",
+      "primary_category": "cs.CL",
+      "abs_url": "https://arxiv.org/abs/2612.05492v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05492v1",
       "comment": "",
       "journal_ref": "",
       "source": "arxiv",
@@ -289,205 +452,10 @@
       ],
       "topics": [
         {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.675,
-          "matched": [
-            "evaluation",
-            "evaluations"
-          ]
-        },
-        {
           "id": "trustworthy_machine_learning",
           "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.2595,
-          "matched": [
-            "reliable"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.5959,
-        "relevance": 0.5919,
-        "quality": 0.47,
-        "novelty": 0.8339,
-        "freshness": 0.6746,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "experiments",
-        "quantitative results"
-      ],
-      "summary": {
-        "takeaway": "Through diagnostic cases and experiments, we show that incomplete criteria and sensitivity to irrelevant text changes can lead existing evaluators to assign favorable judgments and scores without corresponding improvements in the response's contribution to the original goal.",
-        "problem": "Jailbreak attacks use crafted prompts or interactions to make large language models (LLMs) generate responses that violate their safety policies.",
-        "method": "We systematically review 100 papers on methods and metrics for evaluating jailbreak attacks and develop a common framework that organizes what these evaluations assess, how they produce judgments, and how those judgments become reported results.",
-        "evidence": "These differences make it difficult to distinguish genuine attack improvements from inconsistent or unreliable evaluation.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction, Trustworthy machine learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Conformal prediction",
-        "matched": [
-          "evaluation",
-          "evaluations"
-        ],
-        "lane": "llm"
-      }
-    },
-    {
-      "id": "2612.05014",
-      "title": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
-      "abstract": "Identifying comparable firms for relative valuation using financial similarity rather than industry similarity increases out-of-sample $R^2$ for valuation multiples from below 33% to 69%. We devise a transformer-based deep learning model, Forma-Comps, and train it to predict similarity in valuation ratios given a pair of quarterly histories for 78 financial statement items and industry indicators. Forma-Comps outperforms other machine learning approaches using the same features; previous academic approaches to identifying comps; text-based similarity measures; and frontier large language models. Forma-Comps chooses same-industry comps only 11% of the time, and increases its out-of-sample $R^2$ by 0.3pp when forced to ignore industry.",
-      "authors": [
-        "Jiannan Jiang",
-        "Travis L. Johnson",
-        "Donal O'Cofaigh"
-      ],
-      "published": "2026-12-03T05:19:17Z",
-      "updated": "2026-12-03T05:19:17Z",
-      "categories": [
-        "cs.LG",
-        "cs.CE",
-        "q-fin.PR"
-      ],
-      "primary_category": "cs.LG",
-      "abs_url": "https://arxiv.org/abs/2612.05014v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.05014v1",
-      "comment": "",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "large language model",
-        "large language models",
-        "language model",
-        "language models",
-        "transformer"
-      ],
-      "topics": [
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.5813,
-          "matched": [
-            "learning",
-            "machine"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.5119,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.0451,
-          "matched": [
-            "time"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.0451,
-          "matched": [
-            "time"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.567,
-        "relevance": 0.5764,
-        "quality": 0.36,
-        "novelty": 0.8878,
-        "freshness": 0.6315,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "quantitative results"
-      ],
-      "summary": {
-        "takeaway": "Identifying comparable firms for relative valuation using financial similarity rather than industry similarity increases out-of-sample $R^2$ for valuation multiples from below 33% to 69%.",
-        "problem": "Identifying comparable firms for relative valuation using financial similarity rather than industry similarity increases out-of-sample $R^2$ for valuation multiples from below 33% to 69%.",
-        "method": "We devise a transformer-based deep learning model, Forma-Comps, and train it to predict similarity in valuation ratios given a pair of quarterly histories for 78 financial statement items and industry indicators.",
-        "evidence": "Forma-Comps outperforms other machine learning approaches using the same features; previous academic approaches to identifying comps; text-based similarity measures; and frontier large language models.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Trustworthy machine learning",
-        "matched": [
-          "learning",
-          "machine"
-        ],
-        "lane": "llm"
-      }
-    },
-    {
-      "id": "2612.03069",
-      "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
-      "abstract": "Recent advances in self-correction (SC) and recursive self-improvement (RSI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skills to guide subsequent problem solving. To this end, we propose SC2SE (Self-Correction to Self-Evolution), an agentic test-time learning framework for mathematical reasoning. With model parameters frozen and without requiring ground-truth answers as learning feedback, SC2SE learns from its own verification and revision experience through four collaborating agents for problem solving, stepwise correction, skill evolution, and role calibration. These agents distill correction experience into skills; role calibration checks each skill's suitability for the solver role before and after skill aggregation, turning diagnoses of existing solutions into actionable guidance for subsequent problem solving. Updated skills guide the next round of problem solving, and new answers undergo further verification and correction, forming a test-time self-evolution loop: correction $\\rightarrow$ skill accumulation $\\rightarrow$ skill-assisted answering $\\rightarrow$ further correction. We conduct same-pool evaluation on four mainstream large language models and five public mathematics datasets. The results show that skill-assisted initial answers achieve higher mean accuracy (ACC) than the compared RSI baselines; with further correction, SC2SE improves mean ACC by 14.3 percentage points over the highest mean ACC among the compared baselines. Together with component comparisons and process case studies, these results support the complementary roles of self-correction and skill accumulation: correction provides experience for skill learning, while accumulated skills support subsequent problem solving and revision.",
-      "authors": [
-        "Rui Zou",
-        "Yutao Zhu",
-        "Mengqi Wei",
-        "Ji-Rong Wen"
-      ],
-      "published": "2026-12-02T03:27:36Z",
-      "updated": "2026-12-02T03:27:36Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.03069v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.03069v1",
-      "comment": "31 pages, 11 figures",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "large language model",
-        "large language models",
-        "language model",
-        "language models"
-      ],
-      "topics": [
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.5257,
+          "score": 0.4345,
           "matched": [
             "learning"
           ]
@@ -496,58 +464,48 @@
           "id": "positive_unlabeled_learning",
           "name": "Positive-unlabeled learning",
           "status": "emerging",
-          "score": 0.5257,
+          "score": 0.4345,
           "matched": [
             "learning"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.139,
-          "matched": [
-            "time"
           ]
         },
         {
           "id": "time_series_inference",
           "name": "Time series inference",
           "status": "emerging",
-          "score": 0.139,
+          "score": 0.1359,
           "matched": [
-            "time"
+            "inference",
+            "data"
           ]
         },
         {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
+          "id": "functional_time_series",
+          "name": "Functional time series",
           "status": "emerging",
-          "score": 0.1283,
+          "score": 0.1084,
           "matched": [
-            "evaluation"
+            "data"
           ]
         }
       ],
       "scores": {
-        "total": 0.575,
-        "relevance": 0.5535,
-        "quality": 0.52,
-        "novelty": 0.8735,
-        "freshness": 0.4775,
+        "total": 0.4837,
+        "relevance": 0.4617,
+        "quality": 0.39,
+        "novelty": 0.7946,
+        "freshness": 0.5239,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "baseline comparison",
-        "dataset evidence",
-        "quantitative results"
+        "experiments"
       ],
       "summary": {
-        "takeaway": "To this end, we propose SC2SE (Self-Correction to Self-Evolution), an agentic test-time learning framework for mathematical reasoning.",
-        "problem": "Recent advances in self-correction (SC) and recursive self-improvement (RSI) offer new ways to improve large language models' reasoning.",
-        "method": "To this end, we propose SC2SE (Self-Correction to Self-Evolution), an agentic test-time learning framework for mathematical reasoning.",
-        "evidence": "The results show that skill-assisted initial answers achieve higher mean accuracy (ACC) than the compared RSI baselines; with further correction, SC2SE improves mean ACC by 14.3 percentage points over the highest mean ACC among the compared baselines.",
+        "takeaway": "Community-specific (or in-group) language remains challenging for large language models (LLMs) to understand, as annotated data is scarce and such expressions are underrepresented in both models' training data and the broader population of language.",
+        "problem": "Community-specific (or in-group) language remains challenging for large language models (LLMs) to understand, as annotated data is scarce and such expressions are underrepresented in both models' training data and the broader population of language.",
+        "method": "This narrows the utility of LLMs, particularly in the fragmented and dynamic world of online communication.",
+        "evidence": "In this work, we explore whether training on simulated lexical innovations can improve LLMs' understanding of in-group language.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
         "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
         "source": "abstract",
@@ -566,24 +524,22 @@
       }
     },
     {
-      "id": "2612.05780",
-      "title": "VALAA: Learning When to Trust Annotations in LLM-based Active Learning for Information Extraction",
-      "abstract": "Collecting high-quality labeled data remains a major bottleneck in training supervised NLP models. LLM-based Active Learning (AL) offers a promising approach to this problem by reducing the need for human annotation. However, noisy labels generated by LLMs often limit performance gains, particularly on challenging tasks such as sequence labeling. To address this issue, we introduce VALAA, a novel framework that helps select informative and reliable annotations and mitigate label noise. We further propose an in-depth analysis of the noise introduced by LLM annotations and show that VALAA effectively reduces the different types of noise. We demonstrate that our framework outperforms previous LLM-based AL frameworks with a large-scale evaluation across two information extraction tasks, Named Entity Recognition and Event Detection, on four datasets and for three open-weight LLMs.",
+      "id": "2612.05505",
+      "title": "Language Model Circuits Use Fewer Neurons at Higher Learning Rates",
+      "abstract": "Circuit sizes are often compared across models of different scales and families. These models also differ in how they were trained, and it is not known how much the training recipe alone changes a circuit's measured size. We train 35 Llama-style models at three sizes, from 90M to 371M parameters, which differ within a size only in the peak learning rate and the seed. For three grammatical rules, we count the fewest attribution-ranked MLP neurons at the deciding token that are both necessary and sufficient for half of the behavior. This neuron count falls roughly in inverse proportion to the learning rate, and faster in our largest models than in our smallest. At 153M parameters, a 16-fold rise in the learning rate cuts it 25-fold, from an average of 154 neurons per rule to 6. There, two learning rates reach the same loss, and the higher one gives a count 2.7 times smaller. When a learned mask ranks the neurons instead, the count still falls 14-fold. Yet at every learning rate, the rules at 153M need about three of the directions that the MLPs write to the residual stream. This suggests that a higher learning rate does not simplify a rule but writes it in fewer neurons. A comparison between sizes can even reverse, since on average, our largest models need more neurons than our smallest at a low learning rate and fewer at a high one. In public models, the count also varies with training length and, in an OLMo-2 grid, with weight decay, whose effect reverses as the learning rate rises. A neuron count compared across models reflects the recipe as well as the behavior, so recipes should be matched or at least reported.",
       "authors": [
-        "Salim Abdou Daoura",
-        "Sondes Bannour Souihi",
-        "Romaric Besançon",
-        "Olivier Ferret"
+        "Marcos Hernanz"
       ],
-      "published": "2026-12-03T14:19:43Z",
-      "updated": "2026-12-03T14:19:43Z",
+      "published": "2026-12-03T11:27:18Z",
+      "updated": "2026-12-03T11:27:18Z",
       "categories": [
+        "cs.LG",
         "cs.CL"
       ],
-      "primary_category": "cs.CL",
-      "abs_url": "https://arxiv.org/abs/2612.05780v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.05780v1",
-      "comment": "",
+      "primary_category": "cs.LG",
+      "abs_url": "https://arxiv.org/abs/2612.05505v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05505v1",
+      "comment": "26 pages, 3 figures. Code and scores: https://github.com/marcoshernanz/circuits-fewer-neurons",
       "journal_ref": "",
       "source": "arxiv",
       "venue": "",
@@ -591,75 +547,45 @@
       "conference_year": null,
       "lane": "llm",
       "scope_matches": [
-        "llm",
-        "llms"
+        "language model"
       ],
       "topics": [
         {
           "id": "trustworthy_machine_learning",
           "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.5547,
+          "score": 0.4288,
           "matched": [
-            "learning",
-            "reliable"
+            "learning"
           ]
         },
         {
           "id": "positive_unlabeled_learning",
           "name": "Positive-unlabeled learning",
           "status": "emerging",
-          "score": 0.5141,
+          "score": 0.4288,
           "matched": [
             "learning"
-          ]
-        },
-        {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.1165,
-          "matched": [
-            "evaluation"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.0648,
-          "matched": [
-            "analysis",
-            "data"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.0349,
-          "matched": [
-            "data"
           ]
         }
       ],
       "scores": {
-        "total": 0.5586,
-        "relevance": 0.5699,
-        "quality": 0.37,
-        "novelty": 0.7991,
-        "freshness": 0.6851,
+        "total": 0.473,
+        "relevance": 0.4288,
+        "quality": 0.41,
+        "novelty": 0.86,
+        "freshness": 0.5249,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "dataset evidence"
+        "quantitative results"
       ],
       "summary": {
-        "takeaway": "To address this issue, we introduce VALAA, a novel framework that helps select informative and reliable annotations and mitigate label noise.",
-        "problem": "Collecting high-quality labeled data remains a major bottleneck in training supervised NLP models.",
-        "method": "To address this issue, we introduce VALAA, a novel framework that helps select informative and reliable annotations and mitigate label noise.",
-        "evidence": "We demonstrate that our framework outperforms previous LLM-based AL frameworks with a large-scale evaluation across two information extraction tasks, Named Entity Recognition and Event Detection, on four datasets and for three open-weight LLMs.",
+        "takeaway": "Circuit sizes are often compared across models of different scales and families.",
+        "problem": "Circuit sizes are often compared across models of different scales and families.",
+        "method": "These models also differ in how they were trained, and it is not known how much the training recipe alone changes a circuit's measured size.",
+        "evidence": "We train 35 Llama-style models at three sizes, from 90M to 371M parameters, which differ within a size only in the peak learning rate and the seed.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
         "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
         "source": "abstract",
@@ -672,31 +598,32 @@
       "recommendation_reason": {
         "topic": "Trustworthy machine learning",
         "matched": [
-          "learning",
-          "reliable"
+          "learning"
         ],
         "lane": "llm"
       }
     },
     {
-      "id": "2612.06243",
-      "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
-      "abstract": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model selects tokens and thereby alters the signals that UQ methods rely on. We evaluate UQ on watermarked LLMs and find that its performance can drop considerably when confidence scores are computed from watermarked token probabilities or from repeated generations that share the same watermark key, two settings that users of commercial APIs may face. Under SynthID and GumbelSoft, mean AUROC over models and datasets decreases by 0.05--0.09 for token-probability-based scorers and by 0.10--0.15 for self-consistency scorers. To recover the performance of self-consistency scorers, the conventional approach when token probabilities are unavailable, we propose \\emph{echoed-salt generation}, a black-box method that prompts the model to begin each sampled response with a distinct random string and discards the string before scoring. Across four watermarking schemes, five open-weight LLMs and four short-form datasets, echoed-salt generation restores the AUROC of self-consistency scorers to within 0.01 of standard sampling without a watermark and recovers most of the lost AUROC on two commercial LLMs.",
+      "id": "2612.04853",
+      "title": "Beyond Artifact Fidelity: Measuring Epistemic Drift in LLM-Assisted Digital Forensics",
+      "abstract": "Large language models (LLMs) can reproduce digital-forensic artifacts while generating conclusions that exceed their evidentiary support. We characterize such changes in evidentiary status as \\emph{epistemic drift}, including turning a planned action into a completed action, an unresolved question into an observed fact, or temporal proximity into causality. We propose a three-level evaluation framework separating artifact fidelity, relationship grounding, and epistemic fidelity. We assess forensic claims as Supported, Reasonable Inference, Unsupported, or Contradicted, with a separate epistemic-drift label. Using Gemini 3.6 Flash, we analyze three forensic scenarios under four prompting conditions with ten repetitions each, yielding 120 model outputs and 1,256 audited claims. All conditions achieved 100\\% recall of the predefined target artifacts, but the full study contained 26 unsupported claims and 21 drift events. Schema-only one-shot prompting produced 320 supported and nine reasonable-inference claims among 329 claims, with no observed unsupported claims or drift events. The drift rates for zero-shot, content-rich one-shot, and evidence-constrained prompting were 2.28\\%, 2.24\\%, and 2.28\\%, respectively. Explicit epistemic-status labels exposed uncertainty but did not eliminate epistemic overreach. These findings demonstrate an artifact--reasoning gap in this controlled, single-model study and motivate claim-level, evidence-grounded evaluation alongside artifact-level correctness.",
       "authors": [
-        "Mohit Singh Chauhan",
-        "Dylan Bouchard"
+        "Damodar Dhital",
+        "Himal Aryal",
+        "Abishek Pokhrel",
+        "Mukesh Mani Tripathi"
       ],
-      "published": "2026-12-03T18:39:41Z",
-      "updated": "2026-12-03T18:39:41Z",
+      "published": "2026-12-03T02:35:13Z",
+      "updated": "2026-12-03T02:35:13Z",
       "categories": [
-        "cs.CL",
         "cs.AI",
-        "cs.LG"
+        "cs.CL",
+        "cs.CR"
       ],
-      "primary_category": "cs.CL",
-      "abs_url": "https://arxiv.org/abs/2612.06243v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.06243v1",
-      "comment": "",
+      "primary_category": "cs.AI",
+      "abs_url": "https://arxiv.org/abs/2612.04853v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04853v1",
+      "comment": "Accepted as a full research paper at IEEE CSTA 2026",
       "journal_ref": "",
       "source": "arxiv",
       "venue": "",
@@ -704,40 +631,53 @@
       "conference_year": null,
       "lane": "llm",
       "scope_matches": [
-        "llm",
-        "llms"
+        "large language model",
+        "large language models",
+        "language model",
+        "language models",
+        "llm"
       ],
       "topics": [
         {
           "id": "conformal_prediction",
           "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.6087,
+          "score": 0.4717,
           "matched": [
-            "uncertainty"
+            "uncertainty",
+            "evaluation"
+          ]
+        },
+        {
+          "id": "time_series_inference",
+          "name": "Time series inference",
+          "status": "emerging",
+          "score": 0.0833,
+          "matched": [
+            "inference"
           ]
         }
       ],
       "scores": {
-        "total": 0.5296,
-        "relevance": 0.487,
-        "quality": 0.45,
-        "novelty": 0.875,
-        "freshness": 0.7109,
+        "total": 0.4633,
+        "relevance": 0.394,
+        "quality": 0.49,
+        "novelty": 0.8556,
+        "freshness": 0.4722,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "dataset evidence",
+        "reproducibility",
         "quantitative results"
       ],
       "summary": {
-        "takeaway": "To recover the performance of self-consistency scorers, the conventional approach when token probabilities are unavailable, we propose \\emph{echoed-salt generation}, a black-box method that prompts the model to begin each sampled response with a distinct random string and discards the string before scoring.",
-        "problem": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment.",
-        "method": "To recover the performance of self-consistency scorers, the conventional approach when token probabilities are unavailable, we propose \\emph{echoed-salt generation}, a black-box method that prompts the model to begin each sampled response with a distinct random string and discards the string before scoring.",
-        "evidence": "We evaluate UQ on watermarked LLMs and find that its performance can drop considerably when confidence scores are computed from watermarked token probabilities or from repeated generations that share the same watermark key, two settings that users of commercial APIs may face.",
+        "takeaway": "We propose a three-level evaluation framework separating artifact fidelity, relationship grounding, and epistemic fidelity.",
+        "problem": "Large language models (LLMs) can reproduce digital-forensic artifacts while generating conclusions that exceed their evidentiary support.",
+        "method": "We propose a three-level evaluation framework separating artifact fidelity, relationship grounding, and epistemic fidelity.",
+        "evidence": "All conditions achieved 100\\% recall of the predefined target artifacts, but the full study contained 26 unsupported claims and 21 drift events.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Time series inference.",
         "source": "abstract",
         "generated_by": "extractive",
         "language": "en",
@@ -748,7 +688,8 @@
       "recommendation_reason": {
         "topic": "Conformal prediction",
         "matched": [
-          "uncertainty"
+          "uncertainty",
+          "evaluation"
         ],
         "lane": "llm"
       }
