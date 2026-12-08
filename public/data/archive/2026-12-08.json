@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "demo": false,
-  "generated_at": "2026-12-08T01:29:42.096403+00:00",
+  "generated_at": "2026-12-08T22:22:31.914820+00:00",
   "profile_updated_at": "2026-08-23",
   "content_language": "zh",
   "source_count": 0,
@@ -14,7 +14,7 @@
   "feedback_count": 0,
   "topic_feedback": {
     "enabled": true,
-    "generated_at": "2026-12-08T01:29:42.096403+00:00",
+    "generated_at": "2026-12-08T22:22:31.914820+00:00",
     "feedback_records": 0,
     "latest_feedback_papers": 0,
     "labeled_papers": 0,
@@ -125,7 +125,7 @@
   "minimum_daily_target": 3,
   "minimum_daily_met": true,
   "conference_supplement_count": 3,
-  "conference_eligible_count": 94,
+  "conference_eligible_count": 91,
   "conference_pool_updated_at": "2026-12-04T19:42:16.357540+00:00",
   "conference_source_status": {
     "ICLR:2026": "ok:223",
@@ -141,95 +141,98 @@
   },
   "papers": [
     {
-      "id": "conf:acl:2026:1556-main",
-      "title": "ZARA: Training-Free Motion Time-Series Reasoning via Evidence-Grounded LLM Agents",
-      "abstract": "Motion sensor time-series are central to Human Activity Recognition (HAR), yet conventional approaches are constrained to fixed activity sets and typically require costly parameter retraining to adapt to new behaviors. While Large Language Models (LLMs) offer promising open-set reasoning capabilities, applying them directly to numerical time-series often leads to hallucinations and weak grounding. To address this challenge, we propose ZARA (Zero-training Activity Reasoning Agents), a knowledge- and retrieval-augmented agentic framework for motion time-series reasoning in a training-free inference setting. Rather than relying on black-box projections, ZARA distills reference data into a statistically grounded textual knowledge base that transforms implicit signal patterns into verifiable natural-language priors. Guided by retrieved evidence, ZARA iteratively selects discriminative cues and performs grounded reasoning over candidate activities. Extensive experiments on eight benchmarks show that ZARA generalizes robustly to unseen subjects and across datasets, demonstrating strong transferability across heterogeneous sensor domains. These results mark a step toward trustworthy, plug-and-play motion understanding beyond dataset-specific artifacts. Our code is available at https://github.com/zechenli03/ZARA.",
+      "id": "conf:neurips:2026:140098",
+      "title": "Language Models Can Benefit from Domain-Specific Inductive Biases",
+      "abstract": "Language models are typically trained with a single choice of architecture on diverse domains and data sources. Modern transformers have been extensively refined for such general-purpose learning, but are they equally effective across different subsets of the pretraining data? **Methods.** We investigate this question by training small language models from scratch on representative subsets of pretraining data such as web text, code, and mathematics. We introduce variants of transformers in which standard activation functions are replaced with learned splines tuned on specific datasets, providing a simple way to modify their inductive biases. Using a mix-and-match of architectures and datasets, we evaluate cross-domain transfer, i.e. how well does an architecture tuned for one domain perform on data from another? **Findings.** The tuned transformer variants improve training efficiency or generalization on all seven of our tested datasets, but the gains are often domain-specific. For example, architectures tuned on a natural language dataset such as FineWeb perform well on TinyStories, whereas those tuned on mathematics perform poorly on natural language. We identify several mechanisms underlying these improvements, including wider loss basins and more abundant \"lottery tickets\". **Implications.** Our results show that different subsets of pretraining data can benefit from different learning mechanisms, highlighting a limitation of the prevailing trend towards a small set of general-purpose architectures and optimizers. This points to an opportunity to improve data efficiency by developing domain-specific learning strategies that retain the ability to train general-purpose models.",
       "authors": [
-        "Zechen Li",
-        "Baiyu Chen",
-        "Hao Xue",
-        "Flora D. Salim"
+        "Damien Teney",
+        "Liangze Jiang",
+        "Zachary Shinnick",
+        "Hemanth Saratchandran",
+        "Simon Lucey"
       ],
       "published": "2026-01-01T00:00:00Z",
       "updated": "2026-01-01T00:00:00Z",
       "categories": [
-        "ACL 2026",
-        "Oral"
+        "NeurIPS 2026",
+        "Spotlight"
       ],
-      "primary_category": "ACL 2026",
-      "abs_url": "https://2026.aclweb.org/program/",
-      "pdf_url": "https://2026.aclweb.org/program/",
+      "primary_category": "NeurIPS 2026",
+      "abs_url": "https://neurips.cc/virtual/2026/poster/140098",
+      "pdf_url": "https://neurips.cc/virtual/2026/poster/140098",
       "comment": "",
-      "journal_ref": "ACL 2026 Oral",
+      "journal_ref": "NeurIPS 2026 Spotlight",
       "source": "conference",
-      "venue": "ACL",
-      "presentation": "Oral",
+      "venue": "NeurIPS",
+      "presentation": "Spotlight",
       "conference_year": 2026,
       "lane": "llm",
       "scope_matches": [
-        "large language model",
-        "large language models",
         "language model",
         "language models",
-        "llm"
+        "transformer",
+        "transformers"
       ],
       "topics": [
         {
-          "id": "time_series_inference",
-          "name": "Time series inference",
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.2656,
+          "score": 0.3841,
           "matched": [
-            "inference",
-            "series",
-            "time",
-            "data"
+            "learning"
+          ]
+        },
+        {
+          "id": "positive_unlabeled_learning",
+          "name": "Positive-unlabeled learning",
+          "status": "emerging",
+          "score": 0.3841,
+          "matched": [
+            "learning"
           ]
         },
         {
           "id": "functional_time_series",
           "name": "Functional time series",
           "status": "emerging",
-          "score": 0.2594,
+          "score": 0.1141,
           "matched": [
-            "series",
-            "time",
             "data"
           ]
         },
         {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
+          "id": "time_series_inference",
+          "name": "Time series inference",
           "status": "emerging",
-          "score": 0.1526,
+          "score": 0.1141,
           "matched": [
-            "trustworthy"
+            "data"
           ]
         }
       ],
       "scores": {
-        "total": 0.5258,
-        "relevance": 0.2949,
-        "quality": 1.0,
-        "novelty": 0.8413,
+        "total": 0.5417,
+        "relevance": 0.4069,
+        "quality": 0.71,
+        "novelty": 0.8516,
         "freshness": 1.0,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
         "code available",
-        "GitHub link",
-        "benchmark evaluation",
-        "experiments",
-        "dataset evidence"
+        "dataset evidence",
+        "publication metadata",
+        "conference spotlight"
       ],
       "summary": {
-        "takeaway": "To address this challenge, we propose ZARA (Zero-training Activity Reasoning Agents), a knowledge- and retrieval-augmented agentic framework for motion time-series reasoning in a training-free inference setting.",
-        "problem": "Motion sensor time-series are central to Human Activity Recognition (HAR), yet conventional approaches are constrained to fixed activity sets and typically require costly parameter retraining to adapt to new behaviors.",
-        "method": "To address this challenge, we propose ZARA (Zero-training Activity Reasoning Agents), a knowledge- and retrieval-augmented agentic framework for motion time-series reasoning in a training-free inference setting.",
-        "evidence": "Extensive experiments on eight benchmarks show that ZARA generalizes robustly to unseen subjects and across datasets, demonstrating strong transferability across heterogeneous sensor domains.",
+        "takeaway": "We introduce variants of transformers in which standard activation functions are replaced with learned splines tuned on specific datasets, providing a simple way to modify their inductive biases.",
+        "problem": "Language models are typically trained with a single choice of architecture on diverse domains and data sources.",
+        "method": "We introduce variants of transformers in which standard activation functions are replaced with learned splines tuned on specific datasets, providing a simple way to modify their inductive biases.",
+        "evidence": "Using a mix-and-match of architectures and datasets, we evaluate cross-domain transfer, i.e. how well does an architecture tuned for one domain perform on data from another? **Findings.** The tuned transformer variants improve training efficiency or generalization on all seven of our tested datasets, but the gains are often domain-specific.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Time series inference, Functional time series.",
+        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
         "source": "abstract",
         "generated_by": "extractive",
         "language": "en",
@@ -238,44 +241,147 @@
       },
       "analysis_status": "pending",
       "recommendation_reason": {
-        "topic": "Time series inference",
+        "topic": "Trustworthy machine learning",
         "matched": [
-          "inference",
-          "series",
-          "time",
-          "data"
+          "learning"
         ],
         "lane": "llm"
       }
     },
     {
-      "id": "conf:acl:2026:1439-main",
-      "title": "Prune as You Generate: Online Rollout Pruning for Faster and Better RLVR",
-      "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced the reasoning capabilities of Large Language Models (LLMs). However, methods such as GRPO and DAPO suffer from substantial computational cost, since they rely on sampling many rollouts for each prompt. Moreover, in RLVR the relative advantage is often sparse: many samples become nearly all-correct or all-incorrect, yielding low within-group reward variance and thus weak learning signals. In this paper, we introduce ARRoL (**A**ccelerating **R**LV**R** via **o**nline Ro**L**lout Pruning), an online rollout pruning method that prunes rollouts during generation while explicitly steering the surviving ones more correctness-balanced to enhance learning signals. Specifically, ARRoL trains a lightweight quality head on-the-fly to predict the success probability of partial rollouts and uses it to make early pruning decisions. The learned quality head can further weigh candidates to improve inference accuracy during test-time voting. To improve efficiency, we present a system design that prunes rollouts inside the inference engine and re-batches the remaining ones for log-probability computation and policy updates. Across GRPO and DAPO on Qwen-3 and LLaMA-3.2 models (1B-8B), ARRoL improves average accuracy by +2.30 to +2.99 while achieving up to 1.7× training speedup, and yielding up to +8.33 additional gains in average accuracy in test-time voting.",
+      "id": "conf:icml:2026:65791",
+      "title": "MASPOB: Bandit-Based Prompt Optimization for Multi-Agent Systems with Graph Neural Networks",
+      "abstract": "Large Language Models (LLMs) have achieved significant success across a wide range of tasks, serving as the cognitive backbone for Multi-Agent Systems (MAS) designed to orchestrate complex practical workflows. Given that MAS performance is highly sensitive to input prompts and many deployment scenarios preclude MAS architecture modifications, prompt optimization emerges as a critical strategy for performance enhancement. However, real-world deployment is impeded by three key challenges: (1) the need for high sample efficiency due to prohibitive evaluation costs, (2) topology-induced coupling among prompts, and (3) the combinatorial explosion of the search space. To address these challenges, we introduce **MASPOB** (**M**ulti-**A**gent **S**ystem **P**rompt **O**ptimization via **B**andits), a novel sample-efficient framework based on bandits. By leveraging Upper Confidence Bound (UCB) to quantify uncertainty, the bandit framework balances exploration and exploitation, maximizing gains within a strictly limited budget. To handle topology-induced coupling, MASPOB integrates Graph Neural Networks (GNNs) to capture structural priors, learning topology-aware representations of prompt semantics. Furthermore, it employs coordinate ascent to decompose the optimization into univariate sub-problems, reducing search complexity from exponential to linear. Extensive experiments across diverse benchmarks demonstrate that MASPOB achieves state-of-the-art performance, consistently outperforming existing baselines.",
       "authors": [
-        "Haobo Xu",
-        "Sirui Chen",
-        "Ruizhong Qiu",
-        "Yuchen Yan",
-        "Chen Luo",
-        "Monica Cheng",
-        "Jingrui He",
-        "Hanghang Tong"
+        "Zhi Hong",
+        "Qian Zhang",
+        "Jiahang Sun",
+        "Zhiwei Shang",
+        "Mingze Kong",
+        "Xiangyi Wang",
+        "Yao Shu",
+        "Zhongxiang Dai"
       ],
       "published": "2026-01-01T00:00:00Z",
       "updated": "2026-01-01T00:00:00Z",
       "categories": [
-        "ACL 2026",
-        "Oral"
+        "ICML 2026",
+        "Spotlight"
       ],
-      "primary_category": "ACL 2026",
-      "abs_url": "https://2026.aclweb.org/program/",
-      "pdf_url": "https://2026.aclweb.org/program/",
+      "primary_category": "ICML 2026",
+      "abs_url": "https://icml.cc/virtual/2026/poster/65791",
+      "pdf_url": "https://icml.cc/virtual/2026/poster/65791",
       "comment": "",
-      "journal_ref": "ACL 2026 Oral",
+      "journal_ref": "ICML 2026 Spotlight",
       "source": "conference",
-      "venue": "ACL",
-      "presentation": "Oral",
+      "venue": "ICML",
+      "presentation": "Spotlight",
+      "conference_year": 2026,
+      "lane": "llm",
+      "scope_matches": [
+        "large language model",
+        "large language models",
+        "language model",
+        "language models",
+        "llms"
+      ],
+      "topics": [
+        {
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
+          "status": "emerging",
+          "score": 0.3614,
+          "matched": [
+            "uncertainty",
+            "evaluation"
+          ]
+        },
+        {
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
+          "status": "emerging",
+          "score": 0.1447,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "positive_unlabeled_learning",
+          "name": "Positive-unlabeled learning",
+          "status": "emerging",
+          "score": 0.1447,
+          "matched": [
+            "learning"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.5365,
+        "relevance": 0.347,
+        "quality": 0.87,
+        "novelty": 0.8692,
+        "freshness": 1.0,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "baseline comparison",
+        "benchmark evaluation",
+        "experiments",
+        "formal bound",
+        "quantitative results"
+      ],
+      "summary": {
+        "takeaway": "To address these challenges, we introduce **MASPOB** (**M**ulti-**A**gent **S**ystem **P**rompt **O**ptimization via **B**andits), a novel sample-efficient framework based on bandits.",
+        "problem": "Large Language Models (LLMs) have achieved significant success across a wide range of tasks, serving as the cognitive backbone for Multi-Agent Systems (MAS) designed to orchestrate complex practical workflows.",
+        "method": "To address these challenges, we introduce **MASPOB** (**M**ulti-**A**gent **S**ystem **P**rompt **O**ptimization via **B**andits), a novel sample-efficient framework based on bandits.",
+        "evidence": "Extensive experiments across diverse benchmarks demonstrate that MASPOB achieves state-of-the-art performance, consistently outperforming existing baselines.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Trustworthy machine learning.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Conformal prediction",
+        "matched": [
+          "uncertainty",
+          "evaluation"
+        ],
+        "lane": "llm"
+      }
+    },
+    {
+      "id": "conf:icml:2026:66494",
+      "title": "h1: Bootstrapping LLMs to Reason over Longer Horizons via Reinforcement Learning",
+      "abstract": "Large language models excel at short-horizon reasoning tasks, but performance drops as reasoning horizon lengths increase. Existing approaches to combat this rely on inference-time scaffolding or step-level supervision, neither of which scales easily. In this work, we introduce a scalable method to bootstrap long-horizon reasoning capabilities using only existing, abundant short-horizon data. Our approach synthetically composes simple problems into complex, multi-step dependency chains of arbitrary length. We train models on this data using outcome-only rewards under a curriculum that automatically increases in complexity, allowing RL training to be scaled much further without saturating. Empirically, our method generalizes remarkably well: curriculum training on composed 6th-grade level math problems (GSM8K) improves accuracy on longer, competition-level benchmarks (GSM-Symbolic, MATH-500, AIME). It also transfers significantly to diverse out-of-distribution ReasoningGym domains and long-context benchmarks, indicating broader generalization. Importantly, our long-horizon improvements are significantly higher than baselines even at high pass@k, showing that models can learn new reasoning paths under RL. Theoretically, we show that curriculum RL with outcome rewards could achieve an exponential improvement in sample complexity over full-horizon training, providing training signal comparable to dense supervision. h1 therefore introduces an efficient path towards scaling RL for long-horizon problems using only existing data.",
+      "authors": [
+        "Alesia Ivanova",
+        "Sumeet Motwani",
+        "Jack Cai",
+        "Phil Torr",
+        "Riashat Islam",
+        "Shital Shah",
+        "Christian Schroeder de Witt",
+        "Charles London"
+      ],
+      "published": "2026-01-01T00:00:00Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "categories": [
+        "ICML 2026",
+        "Spotlight"
+      ],
+      "primary_category": "ICML 2026",
+      "abs_url": "https://icml.cc/virtual/2026/poster/66494",
+      "pdf_url": "https://icml.cc/virtual/2026/poster/66494",
+      "comment": "",
+      "journal_ref": "ICML 2026 Spotlight",
+      "source": "conference",
+      "venue": "ICML",
+      "presentation": "Spotlight",
       "conference_year": 2026,
       "lane": "llm",
       "scope_matches": [
@@ -290,7 +396,7 @@
           "id": "positive_unlabeled_learning",
           "name": "Positive-unlabeled learning",
           "status": "emerging",
-          "score": 0.3649,
+          "score": 0.3608,
           "matched": [
             "learning"
           ]
@@ -299,7 +405,7 @@
           "id": "trustworthy_machine_learning",
           "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.3648,
+          "score": 0.3607,
           "matched": [
             "learning"
           ]
@@ -308,41 +414,45 @@
           "id": "time_series_inference",
           "name": "Time series inference",
           "status": "emerging",
-          "score": 0.1354,
+          "score": 0.1649,
           "matched": [
             "inference",
-            "time"
+            "time",
+            "data"
           ]
         },
         {
           "id": "functional_time_series",
           "name": "Functional time series",
           "status": "emerging",
-          "score": 0.0779,
+          "score": 0.1415,
           "matched": [
-            "time"
+            "time",
+            "data"
           ]
         }
       ],
       "scores": {
-        "total": 0.519,
-        "relevance": 0.392,
-        "quality": 0.65,
-        "novelty": 0.8422,
+        "total": 0.5404,
+        "relevance": 0.3938,
+        "quality": 0.75,
+        "novelty": 0.8443,
         "freshness": 1.0,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
+        "baseline comparison",
+        "benchmark evaluation",
         "quantitative results",
         "publication metadata",
-        "conference oral"
+        "conference spotlight"
       ],
       "summary": {
-        "takeaway": "In this paper, we introduce ARRoL (**A**ccelerating **R**LV**R** via **o**nline Ro**L**lout Pruning), an online rollout pruning method that prunes rollouts during generation while explicitly steering the surviving ones more correctness-balanced to enhance learning signals.",
-        "problem": "Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced the reasoning capabilities of Large Language Models (LLMs).",
-        "method": "In this paper, we introduce ARRoL (**A**ccelerating **R**LV**R** via **o**nline Ro**L**lout Pruning), an online rollout pruning method that prunes rollouts during generation while explicitly steering the surviving ones more correctness-balanced to enhance learning signals.",
-        "evidence": "The learned quality head can further weigh candidates to improve inference accuracy during test-time voting.",
+        "takeaway": "In this work, we introduce a scalable method to bootstrap long-horizon reasoning capabilities using only existing, abundant short-horizon data.",
+        "problem": "Large language models excel at short-horizon reasoning tasks, but performance drops as reasoning horizon lengths increase.",
+        "method": "In this work, we introduce a scalable method to bootstrap long-horizon reasoning capabilities using only existing, abundant short-horizon data.",
+        "evidence": "Empirically, our method generalizes remarkably well: curriculum training on composed 6th-grade level math problems (GSM8K) improves accuracy on longer, competition-level benchmarks (GSM-Symbolic, MATH-500, AIME).",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
         "why_for_you": "Matches your research profile: Positive-unlabeled learning, Trustworthy machine learning.",
         "source": "abstract",
@@ -358,145 +468,6 @@
           "learning"
         ],
         "lane": "llm"
-      }
-    },
-    {
-      "id": "conf:neurips:2026:151482",
-      "title": "Can In-Context Learning Support Intrinsic Curiosity?",
-      "abstract": "Effective machine learning depends not only on how we model data, but also on what data we choose to collect. While large sequence models have revolutionized data modeling, the problem of automated data selection, or \"intrinsic curiosity\", remains a significant challenge. Classic approaches incentivize exploration by rewarding an agent based on its \"learning progress\", which measures how much a newly acquired observation improves a world model's predictive ability. However, evaluating these rewards traditionally requires expensive inner loops of gradient descent updates within each trajectory, rendering them computationally impractical at scale. In this work, we investigate whether the emergent in-context learning (ICL) capabilities of sequence models can eliminate this bottleneck by serving as immediate, update-free world models. Specifically, we evaluate whether an exploration policy can be trained to maximize learning progress, using solely the prediction errors and counterfactual context manipulations of an in-context learner. We first prove that in general Markov decision processes, this is in fact impossible in an unbiased way: the resulting intrinsic rewards either suffer from nuisance terms that bias their estimation of true learning progress, or they cannot be implemented using an in-context learner's prediction errors. Conversely, we prove a positive result for a broad subclass of non-temporal settings, encompassing active learning and Bayesian Experimental Design: here, ICL-derived rewards successfully bound and asymptotically converge to the true learning progress. We corroborate our theory with controlled experiments across continuous and symbolic environments, demonstrating that our ICL-driven framework successfully trains curious data-collection policies that explore optimally.",
-      "authors": [
-        "Eric Elmoznino",
-        "Sangnie Bhardwaj",
-        "Johannes von Oswald",
-        "Rajai Nasser",
-        "Blaise Aguera y Arcas",
-        "João Sacramento",
-        "Rif A. Saurous",
-        "Guillaume Lajoie"
-      ],
-      "published": "2026-01-01T00:00:00Z",
-      "updated": "2026-01-01T00:00:00Z",
-      "categories": [
-        "NeurIPS 2026",
-        "Oral"
-      ],
-      "primary_category": "NeurIPS 2026",
-      "abs_url": "https://neurips.cc/virtual/2026/oral/151482",
-      "pdf_url": "https://neurips.cc/virtual/2026/oral/151482",
-      "comment": "",
-      "journal_ref": "NeurIPS 2026 Oral",
-      "source": "conference",
-      "venue": "NeurIPS",
-      "presentation": "Oral",
-      "conference_year": 2026,
-      "lane": "transferable",
-      "scope_matches": [
-        "data selection"
-      ],
-      "topics": [
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.3186,
-          "matched": [
-            "learning",
-            "machine"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.2897,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.1329,
-          "matched": [
-            "prediction"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.0679,
-          "matched": [
-            "data",
-            "estimation"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.0548,
-          "matched": [
-            "data"
-          ]
-        },
-        {
-          "id": "long_run_covariance_estimation",
-          "name": "Long-run covariance estimation",
-          "status": "emerging",
-          "score": 0.0218,
-          "matched": [
-            "estimation"
-          ]
-        },
-        {
-          "id": "bandwidth_selection",
-          "name": "Bandwidth selection",
-          "status": "emerging",
-          "score": 0.0218,
-          "matched": [
-            "selection"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.5122,
-        "relevance": 0.3394,
-        "quality": 0.79,
-        "novelty": 0.8358,
-        "freshness": 1.0,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "experiments",
-        "proof",
-        "formal bound",
-        "publication metadata",
-        "conference oral"
-      ],
-      "summary": {
-        "takeaway": "Effective machine learning depends not only on how we model data, but also on what data we choose to collect.",
-        "problem": "Effective machine learning depends not only on how we model data, but also on what data we choose to collect.",
-        "method": "We corroborate our theory with controlled experiments across continuous and symbolic environments, demonstrating that our ICL-driven framework successfully trains curious data-collection policies that explore optimally.",
-        "evidence": "Classic approaches incentivize exploration by rewarding an agent based on its \"learning progress\", which measures how much a newly acquired observation improves a world model's predictive ability.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Trustworthy machine learning",
-        "matched": [
-          "learning",
-          "machine"
-        ],
-        "lane": "transferable"
       }
     }
   ]
