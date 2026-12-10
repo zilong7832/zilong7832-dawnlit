@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "demo": false,
-  "generated_at": "2026-12-08T22:22:31.914820+00:00",
+  "generated_at": "2026-12-10T01:28:46.170797+00:00",
   "profile_updated_at": "2026-08-23",
   "content_language": "zh",
   "source_count": 0,
@@ -9,12 +9,12 @@
   "source_lookback_days": 1,
   "source_truncated": false,
   "unseen_source_count": 0,
-  "previously_recommended_count": 562,
+  "previously_recommended_count": 568,
   "eligible_count": 0,
   "feedback_count": 0,
   "topic_feedback": {
     "enabled": true,
-    "generated_at": "2026-12-08T22:22:31.914820+00:00",
+    "generated_at": "2026-12-10T01:28:46.170797+00:00",
     "feedback_records": 0,
     "latest_feedback_papers": 0,
     "labeled_papers": 0,
@@ -125,7 +125,7 @@
   "minimum_daily_target": 3,
   "minimum_daily_met": true,
   "conference_supplement_count": 3,
-  "conference_eligible_count": 91,
+  "conference_eligible_count": 88,
   "conference_pool_updated_at": "2026-12-04T19:42:16.357540+00:00",
   "conference_source_status": {
     "ICLR:2026": "ok:223",
@@ -141,62 +141,49 @@
   },
   "papers": [
     {
-      "id": "conf:neurips:2026:140098",
-      "title": "Language Models Can Benefit from Domain-Specific Inductive Biases",
-      "abstract": "Language models are typically trained with a single choice of architecture on diverse domains and data sources. Modern transformers have been extensively refined for such general-purpose learning, but are they equally effective across different subsets of the pretraining data? **Methods.** We investigate this question by training small language models from scratch on representative subsets of pretraining data such as web text, code, and mathematics. We introduce variants of transformers in which standard activation functions are replaced with learned splines tuned on specific datasets, providing a simple way to modify their inductive biases. Using a mix-and-match of architectures and datasets, we evaluate cross-domain transfer, i.e. how well does an architecture tuned for one domain perform on data from another? **Findings.** The tuned transformer variants improve training efficiency or generalization on all seven of our tested datasets, but the gains are often domain-specific. For example, architectures tuned on a natural language dataset such as FineWeb perform well on TinyStories, whereas those tuned on mathematics perform poorly on natural language. We identify several mechanisms underlying these improvements, including wider loss basins and more abundant \"lottery tickets\". **Implications.** Our results show that different subsets of pretraining data can benefit from different learning mechanisms, highlighting a limitation of the prevailing trend towards a small set of general-purpose architectures and optimizers. This points to an opportunity to improve data efficiency by developing domain-specific learning strategies that retain the ability to train general-purpose models.",
+      "id": "conf:acl:2026:1376-main",
+      "title": "FinCall-Surprise: A Large Scale Multi-modal Benchmark for Earning Surprise Prediction",
+      "abstract": "Predicting corporate earnings surprises is a profitable yet challenging task, as accurate forecasts can inform significant investment decisions. However, progress in this domain has been constrained by a reliance on expensive, proprietary, and text-only data, limiting the development of advanced models. To address this gap, we introduce \\textbf{FinCall-Surprise} (Financial Conference Call for Earning Surprise Prediction), the first large-scale, open-source, and multi-modal dataset for earnings surprise prediction. Comprising 2,688 unique corporate conference calls from 2019 to 2021, our dataset features word-to-word conference call textual transcripts, full audio recordings, and corresponding presentation slides. We establish a comprehensive benchmark by evaluating 26 state-of-the-art unimodal and multi-modal LLMs. Our findings reveal that (1) while many models achieve high accuracy, this performance is often an illusion caused by significant class imbalance in the real-world data. (2) Some specialized financial models demonstrate unexpected weaknesses in instruction-following and language generation. (3) Although incorporating audio and visual modalities provides some performance gains, current models still struggle to leverage these signals effectively. These results highlight critical limitations in the financial reasoning capabilities of existing LLMs and establish a challenging new baseline for future research.",
       "authors": [
-        "Damien Teney",
-        "Liangze Jiang",
-        "Zachary Shinnick",
-        "Hemanth Saratchandran",
-        "Simon Lucey"
+        "Dong Shu",
+        "Yanguang Liu",
+        "Huopu Zhang",
+        "Mengnan Du"
       ],
       "published": "2026-01-01T00:00:00Z",
       "updated": "2026-01-01T00:00:00Z",
       "categories": [
-        "NeurIPS 2026",
-        "Spotlight"
+        "ACL 2026",
+        "Oral"
       ],
-      "primary_category": "NeurIPS 2026",
-      "abs_url": "https://neurips.cc/virtual/2026/poster/140098",
-      "pdf_url": "https://neurips.cc/virtual/2026/poster/140098",
+      "primary_category": "ACL 2026",
+      "abs_url": "https://2026.aclweb.org/program/",
+      "pdf_url": "https://2026.aclweb.org/program/",
       "comment": "",
-      "journal_ref": "NeurIPS 2026 Spotlight",
+      "journal_ref": "ACL 2026 Oral",
       "source": "conference",
-      "venue": "NeurIPS",
-      "presentation": "Spotlight",
+      "venue": "ACL",
+      "presentation": "Oral",
       "conference_year": 2026,
       "lane": "llm",
       "scope_matches": [
-        "language model",
-        "language models",
-        "transformer",
-        "transformers"
+        "llms"
       ],
       "topics": [
         {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.3841,
+          "score": 0.3376,
           "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.3841,
-          "matched": [
-            "learning"
+            "prediction"
           ]
         },
         {
           "id": "functional_time_series",
           "name": "Functional time series",
           "status": "emerging",
-          "score": 0.1141,
+          "score": 0.0517,
           "matched": [
             "data"
           ]
@@ -205,32 +192,127 @@
           "id": "time_series_inference",
           "name": "Time series inference",
           "status": "emerging",
-          "score": 0.1141,
+          "score": 0.0517,
           "matched": [
             "data"
           ]
         }
       ],
       "scores": {
-        "total": 0.5417,
-        "relevance": 0.4069,
-        "quality": 0.71,
-        "novelty": 0.8516,
+        "total": 0.5057,
+        "relevance": 0.2908,
+        "quality": 0.91,
+        "novelty": 0.8466,
         "freshness": 1.0,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "code available",
+        "baseline comparison",
+        "benchmark evaluation",
         "dataset evidence",
-        "publication metadata",
-        "conference spotlight"
+        "open source",
+        "quantitative results"
       ],
       "summary": {
-        "takeaway": "We introduce variants of transformers in which standard activation functions are replaced with learned splines tuned on specific datasets, providing a simple way to modify their inductive biases.",
-        "problem": "Language models are typically trained with a single choice of architecture on diverse domains and data sources.",
-        "method": "We introduce variants of transformers in which standard activation functions are replaced with learned splines tuned on specific datasets, providing a simple way to modify their inductive biases.",
-        "evidence": "Using a mix-and-match of architectures and datasets, we evaluate cross-domain transfer, i.e. how well does an architecture tuned for one domain perform on data from another? **Findings.** The tuned transformer variants improve training efficiency or generalization on all seven of our tested datasets, but the gains are often domain-specific.",
+        "takeaway": "To address this gap, we introduce \\textbf{FinCall-Surprise} (Financial Conference Call for Earning Surprise Prediction), the first large-scale, open-source, and multi-modal dataset for earnings surprise prediction.",
+        "problem": "Predicting corporate earnings surprises is a profitable yet challenging task, as accurate forecasts can inform significant investment decisions.",
+        "method": "To address this gap, we introduce \\textbf{FinCall-Surprise} (Financial Conference Call for Earning Surprise Prediction), the first large-scale, open-source, and multi-modal dataset for earnings surprise prediction.",
+        "evidence": "Our findings reveal that (1) while many models achieve high accuracy, this performance is often an illusion caused by significant class imbalance in the real-world data. (2) Some specialized financial models demonstrate unexpected weaknesses in instruction-following and language generation. (3) Although incorporating audio and visual modalities provides some performance gains, current models still struggle to leverage these signals effectively.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Functional time series.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Conformal prediction",
+        "matched": [
+          "prediction"
+        ],
+        "lane": "llm"
+      }
+    },
+    {
+      "id": "conf:acl:2026:6248-main",
+      "title": "Knowledge without Wisdom: Measuring Misalignment between LLMs and Intended Impact",
+      "abstract": "LLMs increasingly excel on AI benchmarks, but doing so does not guarantee validity for downstream tasks. This study contrasts LLM alignment on benchmarks, downstream tasks, and, importantly the intended impact of those tasks. We evaluate the performance of leading LLMs (i.e., generative pre-trained base models) on difficult-to-verify tasks of the teaching and learning of schoolchildren. Across all LLMs, inter-model behaviors on disparate tasks correlate higher than they do with expert human behaviors on target tasks. These biases shared across LLMs are poorly aligned with downstream measures of teaching quality and often \\textit{negatively aligned with the intended impact} of student learning outcomes. Further, we find multi-model ensembles, both unanimous model voting and expert-weighting by benchmark performance, further exacerbate misalignment with learning. We measure that selection of LLM and/or prompting strategy only reliably accounts for 15\\% of all measured misalignment error and that variation in misalignment error is shared across LLMs, suggesting that common pretraining accounts for much of the misalignment in these tasks. We demonstrate methods for robustly measuring alignment of complex tasks and provide unique insights into practical applications of LLMs in high-noise contexts.",
+      "authors": [
+        "Michael Hardy",
+        "Yunsung Kim"
+      ],
+      "published": "2026-01-01T00:00:00Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "categories": [
+        "ACL 2026",
+        "Oral"
+      ],
+      "primary_category": "ACL 2026",
+      "abs_url": "https://2026.aclweb.org/program/",
+      "pdf_url": "https://2026.aclweb.org/program/",
+      "comment": "",
+      "journal_ref": "ACL 2026 Oral",
+      "source": "conference",
+      "venue": "ACL",
+      "presentation": "Oral",
+      "conference_year": 2026,
+      "lane": "llm",
+      "scope_matches": [
+        "llm",
+        "llms"
+      ],
+      "topics": [
+        {
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
+          "status": "emerging",
+          "score": 0.335,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "positive_unlabeled_learning",
+          "name": "Positive-unlabeled learning",
+          "status": "emerging",
+          "score": 0.335,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "bandwidth_selection",
+          "name": "Bandwidth selection",
+          "status": "emerging",
+          "score": 0.0402,
+          "matched": [
+            "selection"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.5001,
+        "relevance": 0.343,
+        "quality": 0.72,
+        "novelty": 0.8315,
+        "freshness": 1.0,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "benchmark evaluation",
+        "quantitative results",
+        "publication metadata",
+        "conference oral"
+      ],
+      "summary": {
+        "takeaway": "Further, we find multi-model ensembles, both unanimous model voting and expert-weighting by benchmark performance, further exacerbate misalignment with learning.",
+        "problem": "LLMs increasingly excel on AI benchmarks, but doing so does not guarantee validity for downstream tasks.",
+        "method": "This study contrasts LLM alignment on benchmarks, downstream tasks, and, importantly the intended impact of those tasks.",
+        "evidence": "We demonstrate methods for robustly measuring alignment of complex tasks and provide unique insights into practical applications of LLMs in high-noise contexts.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
         "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
         "source": "abstract",
@@ -249,95 +331,127 @@
       }
     },
     {
-      "id": "conf:icml:2026:65791",
-      "title": "MASPOB: Bandit-Based Prompt Optimization for Multi-Agent Systems with Graph Neural Networks",
-      "abstract": "Large Language Models (LLMs) have achieved significant success across a wide range of tasks, serving as the cognitive backbone for Multi-Agent Systems (MAS) designed to orchestrate complex practical workflows. Given that MAS performance is highly sensitive to input prompts and many deployment scenarios preclude MAS architecture modifications, prompt optimization emerges as a critical strategy for performance enhancement. However, real-world deployment is impeded by three key challenges: (1) the need for high sample efficiency due to prohibitive evaluation costs, (2) topology-induced coupling among prompts, and (3) the combinatorial explosion of the search space. To address these challenges, we introduce **MASPOB** (**M**ulti-**A**gent **S**ystem **P**rompt **O**ptimization via **B**andits), a novel sample-efficient framework based on bandits. By leveraging Upper Confidence Bound (UCB) to quantify uncertainty, the bandit framework balances exploration and exploitation, maximizing gains within a strictly limited budget. To handle topology-induced coupling, MASPOB integrates Graph Neural Networks (GNNs) to capture structural priors, learning topology-aware representations of prompt semantics. Furthermore, it employs coordinate ascent to decompose the optimization into univariate sub-problems, reducing search complexity from exponential to linear. Extensive experiments across diverse benchmarks demonstrate that MASPOB achieves state-of-the-art performance, consistently outperforming existing baselines.",
+      "id": "conf:iclr:2026:10011092",
+      "title": "Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments",
+      "abstract": "We introduce **Gaia2**, a benchmark for evaluating large language model agents in realistic, asynchronous environments. Unlike prior static or synchronous evaluations, Gaia2 introduces scenarios where environments evolve independently of agent actions, requiring agents to operate under temporal constraints, adapt to noisy and dynamic events, resolve ambiguity, and collaborate with other agents. Each scenario is paired with a write-action verifier, enabling fine-grained, action-level evaluation and making Gaia2 directly usable for reinforcement learning from verifiable rewards. Our evaluation of state-of-the-art proprietary and open-source models shows that no model dominates across capabilities: GPT-5 (high) reaches the strongest overall score of 42% pass@1 but fails on time-sensitive tasks, Claude-4 Sonnet trades accuracy and speed for cost, Kimi-K2 leads among open-source models with 21% pass@1. These results highlight fundamental trade-offs between reasoning, efficiency, robustness, and expose challenges in closing the “sim2real” gap. Gaia2 is built on a consumer environment with the open-source **Agents Research Environments** platform and designed to be easy to extend. By releasing Gaia2 alongside the foundational ARE framework, we aim to provide the community with a flexible infrastructure for developing, benchmarking, and training the next generation of practical agent systems.",
       "authors": [
-        "Zhi Hong",
-        "Qian Zhang",
-        "Jiahang Sun",
-        "Zhiwei Shang",
-        "Mingze Kong",
-        "Xiangyi Wang",
-        "Yao Shu",
-        "Zhongxiang Dai"
+        "Romain Froger",
+        "Pierre Andrews",
+        "Matteo Bettini",
+        "Amar Budhiraja",
+        "Ricardo Cabral",
+        "Virginie Do",
+        "Emilien Garreau",
+        "Jean-Baptiste Gaya",
+        "Hugo Laurençon",
+        "Maxime Lecanu",
+        "Kunal Malkan",
+        "Dheeraj Mekala",
+        "Pierre Ménard",
+        "Gerard Bertran",
+        "Ulyana Piterbarg",
+        "Mikhail Plekhanov",
+        "Mathieu Rita",
+        "Andrey Rusakov",
+        "Vladislav Vorotilov",
+        "Mengjuew Wang",
+        "Ian Yu",
+        "Amine Benhalloum",
+        "Grégoire Mialon",
+        "Thomas Scialom"
       ],
       "published": "2026-01-01T00:00:00Z",
       "updated": "2026-01-01T00:00:00Z",
       "categories": [
-        "ICML 2026",
-        "Spotlight"
+        "ICLR 2026",
+        "Oral"
       ],
-      "primary_category": "ICML 2026",
-      "abs_url": "https://icml.cc/virtual/2026/poster/65791",
-      "pdf_url": "https://icml.cc/virtual/2026/poster/65791",
+      "primary_category": "ICLR 2026",
+      "abs_url": "https://iclr.cc/virtual/2026/oral/10011092",
+      "pdf_url": "https://iclr.cc/virtual/2026/oral/10011092",
       "comment": "",
-      "journal_ref": "ICML 2026 Spotlight",
+      "journal_ref": "ICLR 2026 Oral",
       "source": "conference",
-      "venue": "ICML",
-      "presentation": "Spotlight",
+      "venue": "ICLR",
+      "presentation": "Oral",
       "conference_year": 2026,
       "lane": "llm",
       "scope_matches": [
         "large language model",
-        "large language models",
         "language model",
-        "language models",
-        "llms"
+        "llm"
       ],
       "topics": [
         {
           "id": "conformal_prediction",
           "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.3614,
+          "score": 0.3309,
           "matched": [
-            "uncertainty",
-            "evaluation"
-          ]
-        },
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.1447,
-          "matched": [
-            "learning"
+            "evaluation",
+            "evaluations"
           ]
         },
         {
           "id": "positive_unlabeled_learning",
           "name": "Positive-unlabeled learning",
           "status": "emerging",
-          "score": 0.1447,
+          "score": 0.1329,
           "matched": [
             "learning"
+          ]
+        },
+        {
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
+          "status": "emerging",
+          "score": 0.1328,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "functional_time_series",
+          "name": "Functional time series",
+          "status": "emerging",
+          "score": 0.0385,
+          "matched": [
+            "time"
+          ]
+        },
+        {
+          "id": "time_series_inference",
+          "name": "Time series inference",
+          "status": "emerging",
+          "score": 0.0385,
+          "matched": [
+            "time"
           ]
         }
       ],
       "scores": {
-        "total": 0.5365,
-        "relevance": 0.347,
-        "quality": 0.87,
-        "novelty": 0.8692,
+        "total": 0.5008,
+        "relevance": 0.3179,
+        "quality": 0.8,
+        "novelty": 0.842,
         "freshness": 1.0,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "baseline comparison",
         "benchmark evaluation",
-        "experiments",
-        "formal bound",
-        "quantitative results"
+        "open source",
+        "quantitative results",
+        "publication metadata",
+        "conference oral"
       ],
       "summary": {
-        "takeaway": "To address these challenges, we introduce **MASPOB** (**M**ulti-**A**gent **S**ystem **P**rompt **O**ptimization via **B**andits), a novel sample-efficient framework based on bandits.",
-        "problem": "Large Language Models (LLMs) have achieved significant success across a wide range of tasks, serving as the cognitive backbone for Multi-Agent Systems (MAS) designed to orchestrate complex practical workflows.",
-        "method": "To address these challenges, we introduce **MASPOB** (**M**ulti-**A**gent **S**ystem **P**rompt **O**ptimization via **B**andits), a novel sample-efficient framework based on bandits.",
-        "evidence": "Extensive experiments across diverse benchmarks demonstrate that MASPOB achieves state-of-the-art performance, consistently outperforming existing baselines.",
+        "takeaway": "We introduce **Gaia2**, a benchmark for evaluating large language model agents in realistic, asynchronous environments.",
+        "problem": "We introduce **Gaia2**, a benchmark for evaluating large language model agents in realistic, asynchronous environments.",
+        "method": "We introduce **Gaia2**, a benchmark for evaluating large language model agents in realistic, asynchronous environments.",
+        "evidence": "Each scenario is paired with a write-action verifier, enabling fine-grained, action-level evaluation and making Gaia2 directly usable for reinforcement learning from verifiable rewards.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction, Trustworthy machine learning.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Positive-unlabeled learning.",
         "source": "abstract",
         "generated_by": "extractive",
         "language": "en",
@@ -348,124 +462,8 @@
       "recommendation_reason": {
         "topic": "Conformal prediction",
         "matched": [
-          "uncertainty",
-          "evaluation"
-        ],
-        "lane": "llm"
-      }
-    },
-    {
-      "id": "conf:icml:2026:66494",
-      "title": "h1: Bootstrapping LLMs to Reason over Longer Horizons via Reinforcement Learning",
-      "abstract": "Large language models excel at short-horizon reasoning tasks, but performance drops as reasoning horizon lengths increase. Existing approaches to combat this rely on inference-time scaffolding or step-level supervision, neither of which scales easily. In this work, we introduce a scalable method to bootstrap long-horizon reasoning capabilities using only existing, abundant short-horizon data. Our approach synthetically composes simple problems into complex, multi-step dependency chains of arbitrary length. We train models on this data using outcome-only rewards under a curriculum that automatically increases in complexity, allowing RL training to be scaled much further without saturating. Empirically, our method generalizes remarkably well: curriculum training on composed 6th-grade level math problems (GSM8K) improves accuracy on longer, competition-level benchmarks (GSM-Symbolic, MATH-500, AIME). It also transfers significantly to diverse out-of-distribution ReasoningGym domains and long-context benchmarks, indicating broader generalization. Importantly, our long-horizon improvements are significantly higher than baselines even at high pass@k, showing that models can learn new reasoning paths under RL. Theoretically, we show that curriculum RL with outcome rewards could achieve an exponential improvement in sample complexity over full-horizon training, providing training signal comparable to dense supervision. h1 therefore introduces an efficient path towards scaling RL for long-horizon problems using only existing data.",
-      "authors": [
-        "Alesia Ivanova",
-        "Sumeet Motwani",
-        "Jack Cai",
-        "Phil Torr",
-        "Riashat Islam",
-        "Shital Shah",
-        "Christian Schroeder de Witt",
-        "Charles London"
-      ],
-      "published": "2026-01-01T00:00:00Z",
-      "updated": "2026-01-01T00:00:00Z",
-      "categories": [
-        "ICML 2026",
-        "Spotlight"
-      ],
-      "primary_category": "ICML 2026",
-      "abs_url": "https://icml.cc/virtual/2026/poster/66494",
-      "pdf_url": "https://icml.cc/virtual/2026/poster/66494",
-      "comment": "",
-      "journal_ref": "ICML 2026 Spotlight",
-      "source": "conference",
-      "venue": "ICML",
-      "presentation": "Spotlight",
-      "conference_year": 2026,
-      "lane": "llm",
-      "scope_matches": [
-        "large language model",
-        "large language models",
-        "language model",
-        "language models",
-        "llms"
-      ],
-      "topics": [
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.3608,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.3607,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.1649,
-          "matched": [
-            "inference",
-            "time",
-            "data"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.1415,
-          "matched": [
-            "time",
-            "data"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.5404,
-        "relevance": 0.3938,
-        "quality": 0.75,
-        "novelty": 0.8443,
-        "freshness": 1.0,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "baseline comparison",
-        "benchmark evaluation",
-        "quantitative results",
-        "publication metadata",
-        "conference spotlight"
-      ],
-      "summary": {
-        "takeaway": "In this work, we introduce a scalable method to bootstrap long-horizon reasoning capabilities using only existing, abundant short-horizon data.",
-        "problem": "Large language models excel at short-horizon reasoning tasks, but performance drops as reasoning horizon lengths increase.",
-        "method": "In this work, we introduce a scalable method to bootstrap long-horizon reasoning capabilities using only existing, abundant short-horizon data.",
-        "evidence": "Empirically, our method generalizes remarkably well: curriculum training on composed 6th-grade level math problems (GSM8K) improves accuracy on longer, competition-level benchmarks (GSM-Symbolic, MATH-500, AIME).",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Positive-unlabeled learning, Trustworthy machine learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Positive-unlabeled learning",
-        "matched": [
-          "learning"
+          "evaluation",
+          "evaluations"
         ],
         "lane": "llm"
       }
