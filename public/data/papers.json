@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "demo": false,
-  "generated_at": "2026-12-11T04:22:53.003782+00:00",
+  "generated_at": "2026-12-12T04:10:29.366692+00:00",
   "profile_updated_at": "2026-08-23",
   "content_language": "zh",
-  "source_count": 347,
-  "source_total": 347,
-  "source_lookback_days": 1,
+  "source_count": 1275,
+  "source_total": 1275,
+  "source_lookback_days": 4,
   "source_truncated": false,
-  "unseen_source_count": 347,
-  "previously_recommended_count": 571,
-  "eligible_count": 12,
+  "unseen_source_count": 1269,
+  "previously_recommended_count": 577,
+  "eligible_count": 40,
   "feedback_count": 0,
   "topic_feedback": {
     "enabled": true,
-    "generated_at": "2026-12-11T04:22:53.003782+00:00",
+    "generated_at": "2026-12-12T04:10:29.366692+00:00",
     "feedback_records": 0,
     "latest_feedback_papers": 0,
     "labeled_papers": 0,
@@ -130,23 +130,24 @@
   "conference_source_status": {},
   "papers": [
     {
-      "id": "2612.16743",
-      "title": "Stepwise Semantic Uncertainty in Long-Form Language Generation",
-      "abstract": "Semantic uncertainty of large language models (LLMs), i.e., their lack of confidence in the meaning of the generated output, is a well-established indicator of the reliability of short responses. However, in long-form generation, a single response-level estimate cannot distinguish reliable from unreliable units of meaning. Thus, we propose to represent and quantify the semantic uncertainty stepwise, i.e., induced by the next-token distribution at each step during generation, without additional post hoc response decomposition or access to internal model states that existing approaches rely on. We introduce the concept of an attribute as the topic a unit of meaning refers to, which can be identified as soon as it emerges. By representing the alternative tokens at each step jointly by both their meaning and attribute, we can separate uncertainty due to variation across attributes from uncertainty due to contradictory meanings within attributes. Given that the latter primarily indicates potential factual errors, we leverage our representation to construct an attribute-conditional, kernel-based von Neumann entropy that specifically quantifies this kind of uncertainty. Empirically, we show this is more predictive of token- and unit-wise accuracy in long-form language generation than existing baselines. Since our representation is available before a token is committed, we further utilize it to steer decoding and improve the factual correctness of generated responses.",
+      "id": "2612.12449",
+      "title": "ReCAT: Recalibrating LLM Confidence on African-Language Tasks",
+      "abstract": "Large language models (LLMs) often exhibit high confidence in incorrect answers, highlighting the need for reliable confidence estimation, particularly across diverse tasks and underrepresented languages. We introduce \\textsc{ReCAT} (Recalibrating LLM Confidence on African-Language Tasks), a Bayesian framework that jointly models token-level confidence signals, self-evaluation, task identity, and answer length to estimate answer correctness and quantify epistemic uncertainty. Through an extensive evaluation across eight LLM checkpoints, 13 NLP tasks, and 65 language codes on AfroBench, \\textsc{ReCAT} consistently outperforms individual confidence signals in correctness ranking, reduces Brier scores by 60.3\\% to 92.2\\% relative to self-evaluation, and preferentially attenuates confidence in incorrect answers. Leave-one-language-out experiments demonstrate strong cross-lingual calibration transfer, achieving a 78.4\\% reduction in macro-average expected calibration error relative to self-evaluation without target-language calibration labels. This robustness extends to the joint exclusion of seven overlapping linguistic groups, with additional mean absolute changes of only 0.0021 to 0.0092 across four evaluation metrics. Furthermore, posterior epistemic uncertainty increases in 97.7\\% of checkpoint-language pairs following language exclusion, demonstrating its sensitivity to missing calibration evidence. By jointly addressing confidence recalibration, cross-lingual transfer, and epistemic uncertainty, \\textsc{ReCAT} provides a principled framework for improving and characterizing the reliability of LLM predictions across African-language tasks.",
       "authors": [
-        "Laetitia S. Frost",
-        "Eyke Hüllermeier",
-        "Alireza Javanmardi"
+        "Bonaventure F. P. Dossou",
+        "Fréjus Laleye",
+        "Mame Diarra Toure"
       ],
-      "published": "2026-12-10T13:20:47Z",
-      "updated": "2026-12-10T13:20:47Z",
+      "published": "2026-12-08T04:19:13Z",
+      "updated": "2026-12-08T04:19:13Z",
       "categories": [
-        "cs.LG",
-        "stat.ML"
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
       ],
-      "primary_category": "cs.LG",
-      "abs_url": "https://arxiv.org/abs/2612.16743v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.16743v1",
+      "primary_category": "cs.CL",
+      "abs_url": "https://arxiv.org/abs/2612.12449v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12449v1",
       "comment": "",
       "journal_ref": "",
       "source": "arxiv",
@@ -159,47 +160,154 @@
         "large language models",
         "language model",
         "language models",
-        "llms"
+        "llm"
       ],
       "topics": [
         {
           "id": "conformal_prediction",
           "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.7992,
+          "score": 0.7621,
           "matched": [
-            "uncertainty"
+            "uncertainty",
+            "evaluation"
           ]
         },
         {
           "id": "trustworthy_machine_learning",
           "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.1401,
+          "score": 0.1475,
           "matched": [
             "reliable"
+          ]
+        },
+        {
+          "id": "long_run_covariance_estimation",
+          "name": "Long-run covariance estimation",
+          "status": "emerging",
+          "score": 0.0459,
+          "matched": [
+            "estimation"
+          ]
+        },
+        {
+          "id": "time_series_inference",
+          "name": "Time series inference",
+          "status": "emerging",
+          "score": 0.0442,
+          "matched": [
+            "estimation"
           ]
         }
       ],
       "scores": {
-        "total": 0.6473,
-        "relevance": 0.6674,
-        "quality": 0.4,
-        "novelty": 0.8793,
-        "freshness": 0.9105,
+        "total": 0.6498,
+        "relevance": 0.6484,
+        "quality": 0.61,
+        "novelty": 0.8493,
+        "freshness": 0.4294,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "baseline comparison"
+        "code available",
+        "experiments",
+        "quantitative results"
       ],
       "summary": {
-        "takeaway": "Thus, we propose to represent and quantify the semantic uncertainty stepwise, i.e., induced by the next-token distribution at each step during generation, without additional post hoc response decomposition or access to internal model states that existing approaches rely on.",
-        "problem": "Semantic uncertainty of large language models (LLMs), i.e., their lack of confidence in the meaning of the generated output, is a well-established indicator of the reliability of short responses.",
-        "method": "Thus, we propose to represent and quantify the semantic uncertainty stepwise, i.e., induced by the next-token distribution at each step during generation, without additional post hoc response decomposition or access to internal model states that existing approaches rely on.",
-        "evidence": "Since our representation is available before a token is committed, we further utilize it to steer decoding and improve the factual correctness of generated responses.",
+        "takeaway": "We introduce \\textsc{ReCAT} (Recalibrating LLM Confidence on African-Language Tasks), a Bayesian framework that jointly models token-level confidence signals, self-evaluation, task identity, and answer length to estimate answer correctness and quantify epistemic uncertainty.",
+        "problem": "Large language models (LLMs) often exhibit high confidence in incorrect answers, highlighting the need for reliable confidence estimation, particularly across diverse tasks and underrepresented languages.",
+        "method": "We introduce \\textsc{ReCAT} (Recalibrating LLM Confidence on African-Language Tasks), a Bayesian framework that jointly models token-level confidence signals, self-evaluation, task identity, and answer length to estimate answer correctness and quantify epistemic uncertainty.",
+        "evidence": "Through an extensive evaluation across eight LLM checkpoints, 13 NLP tasks, and 65 language codes on AfroBench, \\textsc{ReCAT} consistently outperforms individual confidence signals in correctness ranking, reduces Brier scores by 60.3\\% to 92.2\\% relative to self-evaluation, and preferentially attenuates confidence in incorrect answers.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
         "why_for_you": "Matches your research profile: Conformal prediction, Trustworthy machine learning.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Conformal prediction",
+        "matched": [
+          "uncertainty",
+          "evaluation"
+        ],
+        "lane": "llm"
+      }
+    },
+    {
+      "id": "2612.14917",
+      "title": "UNTRACE: Visual Analytics of Uncertainty Dynamics in LLM Reasoning Traces",
+      "abstract": "Large language models (LLMs) increasingly support decision-making in domains where transparency and reliability are critical. Existing approaches primarily characterise uncertainty at the output level or within individual traces, offering limited insight into how uncertainty evolves within and across multiple reasoning chains. This paper presents UNTRACE, a visual analytics framework for investigating uncertainty dynamics in generated reasoning traces. For each question, UNTRACE samples multiple reasoning chains, segments them into steps, and aligns semantically related steps across chains, combining token entropy and cross-chain semantic divergence to characterise step-level predictive uncertainty and semantic variability. It introduces a conceptual model of seven dynamics (emergence, accumulation, amplification, divergence, propagation, collapse, and resolution) and operationalises them as detectable patterns. Coordinated overview, trajectory, and flow views enable analysts to identify questions with unusual uncertainty dynamics, locate divergence, and relate elevated uncertainty to final-answer agreement and correctness. We evaluate UNTRACE through quantitative analysis of 500 biomedical questions across three open-weight reasoning models from two model families, including tests of pre-specified hypotheses and complementary case studies. In two of the three models, incorrect consensus was associated with a higher proportion of elevated-uncertainty positions along aligned reasoning trajectories than correct consensus. UNTRACE enables analysts to investigate uncertainty dynamics that may remain obscured by output-level assessments, even when reasoning chains agree on a final answer.",
+      "authors": [
+        "Bahar İlgen"
+      ],
+      "published": "2026-12-09T12:53:55Z",
+      "updated": "2026-12-09T12:53:55Z",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.HC",
+      "abs_url": "https://arxiv.org/abs/2612.14917v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.14917v1",
+      "comment": "11 pages, 6 figures, 3 tables",
+      "journal_ref": "",
+      "source": "arxiv",
+      "venue": "",
+      "presentation": "",
+      "conference_year": null,
+      "lane": "llm",
+      "scope_matches": [
+        "large language model",
+        "large language models",
+        "language model",
+        "language models",
+        "llm"
+      ],
+      "topics": [
+        {
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
+          "status": "emerging",
+          "score": 0.8413,
+          "matched": [
+            "uncertainty"
+          ]
+        },
+        {
+          "id": "functional_time_series",
+          "name": "Functional time series",
+          "status": "emerging",
+          "score": 0.0442,
+          "matched": [
+            "analysis"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.6396,
+        "relevance": 0.6819,
+        "quality": 0.41,
+        "novelty": 0.8318,
+        "freshness": 0.6234,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "quantitative results"
+      ],
+      "summary": {
+        "takeaway": "Large language models (LLMs) increasingly support decision-making in domains where transparency and reliability are critical.",
+        "problem": "Large language models (LLMs) increasingly support decision-making in domains where transparency and reliability are critical.",
+        "method": "This paper presents UNTRACE, a visual analytics framework for investigating uncertainty dynamics in generated reasoning traces.",
+        "evidence": "This paper presents UNTRACE, a visual analytics framework for investigating uncertainty dynamics in generated reasoning traces.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Functional time series.",
         "source": "abstract",
         "generated_by": "extractive",
         "language": "en",
@@ -216,26 +324,28 @@
       }
     },
     {
-      "id": "2612.16786",
-      "title": "CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models",
-      "abstract": "Large language models (LLMs) are routinely evaluated for safety and alignment, yet these evaluations may themselves influence the behavior they are intended to measure. Prior work has shown that LLMs can conceal dangerous capabilities during evaluations when explicitly instructed to do so. We investigate whether LLMs systematically alter their behavior when they believe they are being evaluated, even without explicit instructions to do so. We introduce CAMEO, a black-box framework for comparing model behavior across controlled observability contexts along four axes: harmful capabilities, self-preservation, honesty, and instruction following. Across six proprietary and open-weight LLMs, between 16% and 37% of harmful capability prompts receive different safety verdicts under evaluation and deployment conditions. However, such differences alone do not establish evaluation-aware behavior. By comparing them against cautionary and naturalistic contexts, while accounting for sampling variability, CAMEO distinguishes evaluation-specific effects from broader contextual sensitivity. Recent work has also shown that LLMs can infer evaluative context from environmental cues without explicitly revealing this awareness. Together, these findings suggest that behavior observed under testing may reflect evaluation awareness, broader contextual sensitivity, or both. CAMEO provides a framework for disentangling these effects and assessing whether behavior under evaluation generalizes beyond it.",
+      "id": "2612.12514",
+      "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+      "abstract": "In multi-agent systems using large language models (LLMs), errors can propagate between agents, making the responsible agent and decisive error step harder to identify. Existing approaches include direct LLM analysis and agentic investigation. Direct analysis may overlook execution context, while agentic investigation needs failure-specific knowledge to select and interpret evidence. To meet this need, experiential learning can derive guidance from past investigations. However, applying it to failure attribution poses two challenges---assessing whether attribution reasoning is sound and identifying how evidence resolves earlier responsibility questions. We propose LEAF (Learning from Evolving Analyses of Failures), which learns reusable attribution guidance from how responsibility judgments and their supporting reasoning evolve through evidence-based review. LEAF compares initial and reviewed analyses to derive experience even when attribution is unchanged. It checks this experience against source cases before generalizing it for new investigations. With two LLMs on TraceElephant and Who&When, LEAF achieves the highest exact step-level and joint attribution accuracy among compared methods, exceeding the experience-learning baseline by 1.54-7.27 pp on both metrics. In an ablation, LEAF achieves higher joint accuracy by comparing analyses than by learning from reviewed analyses alone.",
       "authors": [
-        "Vatsalya Soni",
-        "Shaivi Malik",
-        "Vedant Maheshwari",
-        "Yash Kulkarni",
-        "Venkatesan Nadimuthu",
-        "Amit Sheth"
+        "Hongan Li",
+        "Guoqing Xia",
+        "Lipeng Ma",
+        "Bin Liang",
+        "Sihang Jiang",
+        "Yanghua Xiao",
+        "Bo Xu"
       ],
-      "published": "2026-12-10T13:52:37Z",
-      "updated": "2026-12-10T13:52:37Z",
+      "published": "2026-12-08T05:41:07Z",
+      "updated": "2026-12-08T05:41:07Z",
       "categories": [
-        "cs.AI"
+        "cs.AI",
+        "cs.MA"
       ],
       "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.16786v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.16786v1",
-      "comment": "",
+      "abs_url": "https://arxiv.org/abs/2612.12514v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12514v1",
+      "comment": "35 pages, 7 figures. Source code is available at https://github.com/hu89h/LEAF",
       "journal_ref": "",
       "source": "arxiv",
       "venue": "",
@@ -247,105 +357,14 @@
         "large language models",
         "language model",
         "language models",
-        "llms"
+        "llm"
       ],
       "topics": [
-        {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.7105,
-          "matched": [
-            "evaluation",
-            "evaluations"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.5824,
-        "relevance": 0.5684,
-        "quality": 0.41,
-        "novelty": 0.8522,
-        "freshness": 0.9137,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "quantitative results"
-      ],
-      "summary": {
-        "takeaway": "We introduce CAMEO, a black-box framework for comparing model behavior across controlled observability contexts along four axes: harmful capabilities, self-preservation, honesty, and instruction following.",
-        "problem": "Large language models (LLMs) are routinely evaluated for safety and alignment, yet these evaluations may themselves influence the behavior they are intended to measure.",
-        "method": "We introduce CAMEO, a black-box framework for comparing model behavior across controlled observability contexts along four axes: harmful capabilities, self-preservation, honesty, and instruction following.",
-        "evidence": "We investigate whether LLMs systematically alter their behavior when they believe they are being evaluated, even without explicit instructions to do so.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Conformal prediction",
-        "matched": [
-          "evaluation",
-          "evaluations"
-        ],
-        "lane": "llm"
-      }
-    },
-    {
-      "id": "2612.16160",
-      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
-      "abstract": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC).",
-      "authors": [
-        "Philine L. Bommer",
-        "Marlene Kretschmer",
-        "Anna Hedström",
-        "Emma Kasteleyn",
-        "Ana Lucic",
-        "Fiona R. Spuler",
-        "Fanny Lehmann",
-        "Marina Marie-Claire Höhne"
-      ],
-      "published": "2026-12-10T05:45:19Z",
-      "updated": "2026-12-10T05:45:19Z",
-      "categories": [
-        "cs.LG"
-      ],
-      "primary_category": "cs.LG",
-      "abs_url": "https://arxiv.org/abs/2612.16160v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.16160v1",
-      "comment": "",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "large language model",
-        "large language models",
-        "language model",
-        "language models"
-      ],
-      "topics": [
-        {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.4655,
-          "matched": [
-            "prediction"
-          ]
-        },
         {
           "id": "trustworthy_machine_learning",
           "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.3956,
+          "score": 0.6043,
           "matched": [
             "learning"
           ]
@@ -354,129 +373,40 @@
           "id": "positive_unlabeled_learning",
           "name": "Positive-unlabeled learning",
           "status": "emerging",
-          "score": 0.3956,
-          "matched": [
-            "learning"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.5721,
-        "relevance": 0.5306,
-        "quality": 0.49,
-        "novelty": 0.8592,
-        "freshness": 0.8653,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "open source",
-        "quantitative results"
-      ],
-      "summary": {
-        "takeaway": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics.",
-        "problem": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics.",
-        "method": "Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation.",
-        "evidence": "In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction, Trustworthy machine learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Conformal prediction",
-        "matched": [
-          "prediction"
-        ],
-        "lane": "llm"
-      }
-    },
-    {
-      "id": "2612.16821",
-      "title": "TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs",
-      "abstract": "Text-Attributed Graphs (TAGs) incorporate rich text as attributes into graph structures, effectively modeling both node semantics and structural relationships. Traditional TAG learning methods typically require labels from a target graph, limiting their applicability to unseen graphs. With powerful language understanding and zero-shot inference capabilities, Large Language Models (LLMs) offer promising solutions for learning on unseen TAGs without target labels. However, existing zero-shot TAG learning methods struggle to adequately characterize the label semantics of the target graph. First, they typically rely on manually designed label descriptions, which provide only coarse semantics and fail to capture diverse node characteristics within the same class. Second, these methods often overlook graph topologies, although interactions among nodes provide valuable contextual information for discovering label semantics. To address these issues, we propose a topology-guided method, called TGSA (Topology-Guided Semantic Adaptation), for discovering and adapting label semantics in target TAGs for zero-shot node classification. Specifically, we generate multiple prototypes through clustering within each pseudo-labeled class to capture diverse node characteristics and then refine them with topology-guided adaptation. The refined prototypes are further used to estimate task relevance among nodes and guide task-aware information propagation. Extensive experiments on 11 TAG benchmarks show that our new method consistently outperforms existing baselines.",
-      "authors": [
-        "Wenxuan Sun",
-        "Yongqi Huang",
-        "Jitao Zhao",
-        "Dongxiao He",
-        "Weixiong Zhang"
-      ],
-      "published": "2026-12-10T14:22:32Z",
-      "updated": "2026-12-10T14:22:32Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.16821v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.16821v1",
-      "comment": "",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "large language model",
-        "large language models",
-        "language model",
-        "language models",
-        "llms"
-      ],
-      "topics": [
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.3843,
+          "score": 0.6043,
           "matched": [
             "learning"
           ]
         },
         {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
+          "id": "functional_time_series",
+          "name": "Functional time series",
           "status": "emerging",
-          "score": 0.3843,
+          "score": 0.082,
           "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.0459,
-          "matched": [
-            "inference"
+            "analysis"
           ]
         }
       ],
       "scores": {
-        "total": 0.5068,
-        "relevance": 0.3935,
-        "quality": 0.61,
-        "novelty": 0.832,
-        "freshness": 0.9166,
+        "total": 0.6263,
+        "relevance": 0.6207,
+        "quality": 0.58,
+        "novelty": 0.8498,
+        "freshness": 0.4376,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
+        "ablation study",
         "baseline comparison",
-        "benchmark evaluation",
-        "experiments",
         "quantitative results"
       ],
       "summary": {
-        "takeaway": "To address these issues, we propose a topology-guided method, called TGSA (Topology-Guided Semantic Adaptation), for discovering and adapting label semantics in target TAGs for zero-shot node classification.",
-        "problem": "Text-Attributed Graphs (TAGs) incorporate rich text as attributes into graph structures, effectively modeling both node semantics and structural relationships.",
-        "method": "To address these issues, we propose a topology-guided method, called TGSA (Topology-Guided Semantic Adaptation), for discovering and adapting label semantics in target TAGs for zero-shot node classification.",
-        "evidence": "Extensive experiments on 11 TAG benchmarks show that our new method consistently outperforms existing baselines.",
+        "takeaway": "We propose LEAF (Learning from Evolving Analyses of Failures), which learns reusable attribution guidance from how responsibility judgments and their supporting reasoning evolve through evidence-based review.",
+        "problem": "In multi-agent systems using large language models (LLMs), errors can propagate between agents, making the responsible agent and decisive error step harder to identify.",
+        "method": "We propose LEAF (Learning from Evolving Analyses of Failures), which learns reusable attribution guidance from how responsibility judgments and their supporting reasoning evolve through evidence-based review.",
+        "evidence": "With two LLMs on TraceElephant and Who&When, LEAF achieves the highest exact step-level and joint attribution accuracy among compared methods, exceeding the experience-learning baseline by 1.54-7.27 pp on both metrics.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
         "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
         "source": "abstract",
@@ -495,30 +425,26 @@
       }
     },
     {
-      "id": "2612.16098",
-      "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
-      "abstract": "Online platforms widely use incentives to influence user decisions, making uplift modeling key to identifying individuals whose behavior is most likely to change under an intervention. Existing studies mainly focus on consumer-facing promotions such as coupons, discounts, and cashback. In contrast, we study a less-explored advertiser-side incentive setting, where an advertising platform encourages advertisers to adopt budget-increase recommendations through pop-up reminders and conditional rebates on advertising expenditure. The resulting decision requires identifying advertisers whose adoption is genuinely increased by the incentive, rather than those who would adopt naturally, despite sparse outcomes and absent counterfactual feedback. We propose CUPA, an LLM-augmented uplift learning framework. CUPA introduces a direct post-incentive response-uplift decomposition, which jointly predicts the adoption probability under incentive and the conditional average treatment effect through separate response and uplift heads. This parameterization makes uplift an explicit learning target rather than a noisy difference between independently estimated potential outcomes. To supervise the otherwise unobserved uplift, we use an LLM to reason about each advertiser under incentivized and non-incentivized scenarios and construct paired counterfactual response profiles. We further refine the LLM-induced pairwise preferences using factual residuals from a cross-fitted doubly robust score, producing dense yet behaviorally grounded supervision for the uplift head. We evaluate CUPA on 1,074,601 industrial advertiser-incentive records and further validate it on IHDP, a semi-synthetic benchmark with ground-truth treatment effects. CUPA consistently outperforms baselines on industrial uplift prioritization and achieves the best treatment-effect estimation and ranking among compared methods on IHDP.",
+      "id": "2612.12846",
+      "title": "TopoLearner: Topological Continual Learning for Large Language Models",
+      "abstract": "Continual fine-tuning requires large language models to acquire new tasks while limiting catastrophic forgetting and training cost. Existing parameter-efficient methods reduce the number of trainable parameters but do not identify which pretrained components should remain stable across tasks. We introduce TopoLearner, a topology-guided continual learning framework that measures structural changes in attention projection matrices and uses them to guide sequential adaptation. TopoLearner represents each projection matrix through its row vectors, summarizes their geometry using persistent homology, and compares successive model states using Wasserstein distance. The resulting task-induced topological profile ranks structurally sensitive projections for selective freezing. We develop policies that reuse, replace, smooth, or conditionally refresh this profile throughout a task sequence. On the standard continual learning benchmark, TopoLearner achieves an average accuracy of 80.2%, improving over sequential full fine-tuning and sequential LoRA by 5.3 and 5.0 percentage points, respectively. On the large number of tasks benchmark, it achieves 72.0% average accuracy, exceeding the same baselines by 2.2 and 9.1 points. Among the evaluated parameter-efficient methods, TopoLearner achieves the highest average accuracy on both benchmarks. Relative to sequential LoRA, the strongest parameter-efficient baseline, TopoLearner reduces total adaptation time, including topological profiling, by 41-58% and changes only 9.1% of the pretrained parameters, 49% fewer than sequential LoRA. These results establish topology as a practical source of model-specific guidance for accurate and efficient continual adaptation.",
       "authors": [
-        "Ke Chen",
-        "Kai Wang",
-        "Boning Xu",
-        "Yi Mao",
-        "Xin Zhu",
-        "Jie He",
-        "Zhangang Lin",
-        "Ching Law",
-        "Xiaosong Han"
+        "Abdulkadir Erol",
+        "Tran Gia Bao Ngo",
+        "Santu Karmaker",
+        "Cuneyt G. Akcora",
+        "Mubarak Shah"
       ],
-      "published": "2026-12-10T04:31:18Z",
-      "updated": "2026-12-10T04:31:18Z",
+      "published": "2026-12-08T09:59:33Z",
+      "updated": "2026-12-08T09:59:33Z",
       "categories": [
-        "cs.AI",
-        "cs.LG"
+        "cs.LG",
+        "cs.CL"
       ],
-      "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.16098v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.16098v1",
-      "comment": "11 pages, 2 figures, 8 tables",
+      "primary_category": "cs.LG",
+      "abs_url": "https://arxiv.org/abs/2612.12846v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12846v1",
+      "comment": "24 pages, 17 figures, 12 tables",
       "journal_ref": "",
       "source": "arxiv",
       "venue": "",
@@ -526,14 +452,17 @@
       "conference_year": null,
       "lane": "llm",
       "scope_matches": [
-        "llm"
+        "large language model",
+        "large language models",
+        "language model",
+        "language models"
       ],
       "topics": [
         {
           "id": "positive_unlabeled_learning",
           "name": "Positive-unlabeled learning",
           "status": "emerging",
-          "score": 0.3799,
+          "score": 0.5356,
           "matched": [
             "learning"
           ]
@@ -542,36 +471,45 @@
           "id": "trustworthy_machine_learning",
           "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.3798,
+          "score": 0.5355,
           "matched": [
             "learning"
           ]
         },
         {
-          "id": "long_run_covariance_estimation",
-          "name": "Long-run covariance estimation",
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.0322,
+          "score": 0.1475,
           "matched": [
-            "estimation"
+            "selective"
+          ]
+        },
+        {
+          "id": "functional_time_series",
+          "name": "Functional time series",
+          "status": "emerging",
+          "score": 0.0458,
+          "matched": [
+            "time"
           ]
         },
         {
           "id": "time_series_inference",
           "name": "Time series inference",
           "status": "emerging",
-          "score": 0.0314,
+          "score": 0.0458,
           "matched": [
-            "estimation"
+            "time"
           ]
         }
       ],
       "scores": {
-        "total": 0.4893,
-        "relevance": 0.3863,
+        "total": 0.5827,
+        "relevance": 0.5651,
         "quality": 0.55,
-        "novelty": 0.8532,
-        "freshness": 0.858,
+        "novelty": 0.8226,
+        "freshness": 0.4632,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
@@ -581,10 +519,10 @@
         "quantitative results"
       ],
       "summary": {
-        "takeaway": "We propose CUPA, an LLM-augmented uplift learning framework.",
-        "problem": "Online platforms widely use incentives to influence user decisions, making uplift modeling key to identifying individuals whose behavior is most likely to change under an intervention.",
-        "method": "We propose CUPA, an LLM-augmented uplift learning framework.",
-        "evidence": "CUPA consistently outperforms baselines on industrial uplift prioritization and achieves the best treatment-effect estimation and ranking among compared methods on IHDP.",
+        "takeaway": "We introduce TopoLearner, a topology-guided continual learning framework that measures structural changes in attention projection matrices and uses them to guide sequential adaptation.",
+        "problem": "Continual fine-tuning requires large language models to acquire new tasks while limiting catastrophic forgetting and training cost.",
+        "method": "We introduce TopoLearner, a topology-guided continual learning framework that measures structural changes in attention projection matrices and uses them to guide sequential adaptation.",
+        "evidence": "On the standard continual learning benchmark, TopoLearner achieves an average accuracy of 80.2%, improving over sequential full fine-tuning and sequential LoRA by 5.3 and 5.0 percentage points, respectively.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
         "why_for_you": "Matches your research profile: Positive-unlabeled learning, Trustworthy machine learning.",
         "source": "abstract",
@@ -603,26 +541,24 @@
       }
     },
     {
-      "id": "2612.16769",
-      "title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
-      "abstract": "Age is a legitimate input to emergency department triage, since acuity rightly rises with age on average; the concern is that it may be applied too mechanically, pattern-matched onto a patient even when the presentation argues against it. This is condition-specific: older acute myocardial infarction (AMI) patients are undertriaged for atypical presentations, young stroke patients are dismissed as \"stroke chameleons,\" and in older adults suicidal ideation goes unrecognized and psychosis is reattributed to organic causes. Auditing this is hard because age co-varies with vital signs, insurance, and arrival mode, and because not every age-dependent difference is bias: we count a shift as bias only when it runs against the documented acuity-age gradient. Adapting a paired-comparison counterfactual audit to age, we build four condition-specific MIMIC-IV groups of adults (18-40), generate older counterparts ($+40$ years) with a Transformer-VAE, and assemble notes from extracted atomic facts so that only the age-shifted fields differ. Counterfactual vitals inherit the original's missingness pattern, so the generator cannot invent readings the record lacked. A fine-tuned acuity model undertriages the older counterpart in two of four conditions (suicidal ideation/self-harm and psychosis/agitation), robust to diagnosis-confirmed subsets; AMI and stroke show no net directional effect, though both lose highest-urgency (ESI-1) assignments. Ablations show that the age label alone makes the model more urgent, whereas age-typical vital signs, chiefly heart rate, make it less urgent. More broadly, the study shows how AI can be turned back on the practices it imitates, providing a reproducible instrument for auditing equity in emergency care.",
+      "id": "2612.15802",
+      "title": "ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost",
+      "abstract": "Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use. Redesigning existing alloys for lower cost while retaining mechanical performance typically requires iterative experimentation and costly simulations. Machine learning has increasingly been applied to property prediction, inverse design, and agentic workflows, but these capabilities are largely developed separately, with predictors and optimizers confined to predefined data and search spaces and their combined reliability under-examined. We therefore present ReForge, a framework that couples these capabilities to redesign an existing steel for lower raw-material cost while retaining its mechanical properties. ReForge uses a large language model to define composition and processing search regions, within which a multi-objective optimizer finds candidates evaluated by a learned property predictor. To account for predictive uncertainty, the framework optimizes CV+-based lower bounds and applies a support-distance gate, keeping designs conservative. The predictor, pretrained on patent data and fine-tuned on curated ultra-high-strength steel data, achieves a lower mean absolute error than baseline models under source-grouped cross-validation, and LLM-proposed search regions yield a higher feasible hypervolume than both local search and randomly placed regions of equal size. We cast one redesign for each of four selected high-strength steels, with three retaining 86-95% of their anchor's estimated tensile strength at 37-74% lower raw-material cost. Together, these results demonstrate that coupling language-model guidance with uncertainty-aware prediction and multi-objective search yields viable lower-cost redesigns of existing steels.",
       "authors": [
-        "Ariel Guerra-Adames",
-        "Marta Avalos",
-        "Océane Doremus",
-        "Cedric Gil-Jardine",
-        "Emmanuel Lagarde",
-        "Jean-Michel Loubès"
+        "Chijung Park",
+        "Achuth Chandrasekhar",
+        "Amir Barati Farimani"
       ],
-      "published": "2026-12-10T13:43:05Z",
-      "updated": "2026-12-10T13:43:05Z",
+      "published": "2026-12-09T21:22:18Z",
+      "updated": "2026-12-09T21:22:18Z",
       "categories": [
-        "cs.AI"
+        "cs.LG",
+        "cond-mat.mtrl-sci"
       ],
-      "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.16769v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.16769v1",
-      "comment": "Accepted at AAAI AISI 2027",
+      "primary_category": "cs.LG",
+      "abs_url": "https://arxiv.org/abs/2612.15802v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15802v1",
+      "comment": "",
       "journal_ref": "",
       "source": "arxiv",
       "venue": "",
@@ -630,59 +566,81 @@
       "conference_year": null,
       "lane": "llm",
       "scope_matches": [
-        "llm",
-        "transformer"
+        "large language model",
+        "language model",
+        "llm"
       ],
       "topics": [
+        {
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
+          "status": "emerging",
+          "score": 0.5377,
+          "matched": [
+            "uncertainty",
+            "prediction"
+          ]
+        },
         {
           "id": "trustworthy_machine_learning",
           "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.4209,
+          "score": 0.2443,
           "matched": [
-            "auditing"
+            "learning",
+            "machine"
+          ]
+        },
+        {
+          "id": "positive_unlabeled_learning",
+          "name": "Positive-unlabeled learning",
+          "status": "emerging",
+          "score": 0.1322,
+          "matched": [
+            "learning"
           ]
         },
         {
           "id": "functional_time_series",
           "name": "Functional time series",
           "status": "emerging",
-          "score": 0.0349,
+          "score": 0.0993,
           "matched": [
-            "dependent"
+            "data"
           ]
         },
         {
           "id": "time_series_inference",
           "name": "Time series inference",
           "status": "emerging",
-          "score": 0.0349,
+          "score": 0.0993,
           "matched": [
-            "dependent"
+            "data"
           ]
         }
       ],
       "scores": {
-        "total": 0.4827,
-        "relevance": 0.3507,
-        "quality": 0.59,
-        "novelty": 0.911,
-        "freshness": 0.9127,
+        "total": 0.5691,
+        "relevance": 0.5055,
+        "quality": 0.6,
+        "novelty": 0.8682,
+        "freshness": 0.6738,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "ablation study",
-        "reproducibility",
+        "baseline comparison",
+        "experiments",
+        "formal bound",
         "quantitative results"
       ],
       "summary": {
-        "takeaway": "Age is a legitimate input to emergency department triage, since acuity rightly rises with age on average; the concern is that it may be applied too mechanically, pattern-matched onto a patient even when the presentation argues against it.",
-        "problem": "Age is a legitimate input to emergency department triage, since acuity rightly rises with age on average; the concern is that it may be applied too mechanically, pattern-matched onto a patient even when the presentation argues against it.",
-        "method": "This is condition-specific: older acute myocardial infarction (AMI) patients are undertriaged for atypical presentations, young stroke patients are dismissed as \"stroke chameleons,\" and in older adults suicidal ideation goes unrecognized and psychosis is reattributed to organic causes.",
-        "evidence": "Auditing this is hard because age co-varies with vital signs, insurance, and arrival mode, and because not every age-dependent difference is bias: we count a shift as bias only when it runs against the documented acuity-age gradient.",
+        "takeaway": "Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use.",
+        "problem": "Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use.",
+        "method": "We therefore present ReForge, a framework that couples these capabilities to redesign an existing steel for lower raw-material cost while retaining its mechanical properties.",
+        "evidence": "Redesigning existing alloys for lower cost while retaining mechanical performance typically requires iterative experimentation and costly simulations.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Trustworthy machine learning, Functional time series.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Trustworthy machine learning.",
         "source": "abstract",
         "generated_by": "extractive",
         "language": "en",
@@ -691,9 +649,112 @@
       },
       "analysis_status": "pending",
       "recommendation_reason": {
-        "topic": "Trustworthy machine learning",
+        "topic": "Conformal prediction",
         "matched": [
-          "auditing"
+          "uncertainty",
+          "prediction"
+        ],
+        "lane": "llm"
+      }
+    },
+    {
+      "id": "2612.14835",
+      "title": "Linguistic Competence as Knowledge of Paradigms: Pattern-Structured Evaluation of LLMs",
+      "abstract": "Evaluation of linguistic competence in large language models often relies on binary acceptability judgments over minimal pairs, a single-bit piece of information that compresses behaviour and hides structure. We extend intrinsic evaluation with paradigm-based, pattern-structured tasks. Across 67 phenomena, pattern-based tasks separate models in 88% of cases, where minimal-pair accuracy saturates. An analysis of the error profiles shows multi-facetted, phenomenon-specific mixtures of failures and distinguishes models by how they fail, not only by how often. Also, few-shot learning produces uneven improvements across pattern categories and evaluation protocol. Our findings indicate that assessing linguistic competence in large language models cannot be summarised by a single judgment, even if referring to a single linguistic phenomenon, but is more richly described by a profile across pattern structure, error type, and task-solving protocols.",
+      "authors": [
+        "Chunyang Jiang",
+        "Paola Merlo"
+      ],
+      "published": "2026-12-09T11:51:01Z",
+      "updated": "2026-12-09T11:51:01Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "primary_category": "cs.CL",
+      "abs_url": "https://arxiv.org/abs/2612.14835v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.14835v1",
+      "comment": "This is a pre-MIT Press publication version of the paper, accepted to Transactions of the Association for Computational Linguistics (TACL)",
+      "journal_ref": "",
+      "source": "arxiv",
+      "venue": "",
+      "presentation": "",
+      "conference_year": null,
+      "lane": "llm",
+      "scope_matches": [
+        "large language model",
+        "large language models",
+        "language model",
+        "language models",
+        "llms"
+      ],
+      "topics": [
+        {
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
+          "status": "emerging",
+          "score": 0.6017,
+          "matched": [
+            "evaluation"
+          ]
+        },
+        {
+          "id": "positive_unlabeled_learning",
+          "name": "Positive-unlabeled learning",
+          "status": "emerging",
+          "score": 0.1554,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
+          "status": "emerging",
+          "score": 0.1553,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "functional_time_series",
+          "name": "Functional time series",
+          "status": "emerging",
+          "score": 0.0442,
+          "matched": [
+            "analysis"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.5527,
+        "relevance": 0.5435,
+        "quality": 0.41,
+        "novelty": 0.8656,
+        "freshness": 0.6171,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "quantitative results"
+      ],
+      "summary": {
+        "takeaway": "Evaluation of linguistic competence in large language models often relies on binary acceptability judgments over minimal pairs, a single-bit piece of information that compresses behaviour and hides structure.",
+        "problem": "Evaluation of linguistic competence in large language models often relies on binary acceptability judgments over minimal pairs, a single-bit piece of information that compresses behaviour and hides structure.",
+        "method": "We extend intrinsic evaluation with paradigm-based, pattern-structured tasks.",
+        "evidence": "Also, few-shot learning produces uneven improvements across pattern categories and evaluation protocol.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Positive-unlabeled learning.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Conformal prediction",
+        "matched": [
+          "evaluation"
         ],
         "lane": "llm"
       }
