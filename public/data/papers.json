@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "demo": false,
-  "generated_at": "2026-12-15T08:38:13.632441+00:00",
+  "generated_at": "2026-12-16T05:01:12.353626+00:00",
   "profile_updated_at": "2026-08-23",
   "content_language": "zh",
-  "source_count": 254,
-  "source_total": 254,
+  "source_count": 261,
+  "source_total": 261,
   "source_lookback_days": 1,
   "source_truncated": false,
-  "unseen_source_count": 254,
-  "previously_recommended_count": 595,
-  "eligible_count": 9,
+  "unseen_source_count": 261,
+  "previously_recommended_count": 601,
+  "eligible_count": 7,
   "feedback_count": 0,
   "topic_feedback": {
     "enabled": true,
-    "generated_at": "2026-12-15T08:38:13.632441+00:00",
+    "generated_at": "2026-12-16T05:01:12.353626+00:00",
     "feedback_records": 0,
     "latest_feedback_papers": 0,
     "labeled_papers": 0,
@@ -130,252 +130,25 @@
   "conference_source_status": {},
   "papers": [
     {
-      "id": "2612.21772",
-      "title": "Subset Selection Techniques for Robust and Efficient Machine Learning",
-      "abstract": "This thesis develops principled subset selection techniques for robust and efficient machine learning across three major domains: federated learning, neural network compression, and in-context learning. Motivated by increasing computational demands, model redundancy, and adversarial vulnerabilities, the thesis explores adaptive subset selection, sparse approximation, model-based exploration, and stochastic linear bandits. For robust federated learning, the thesis introduces DataDefense, a data-driven defense against edge-case model poisoning attacks that jointly learns a poisoned data detector and a client importance model through alternating minimization, reducing attack success rates while preserving model utility. For model compression, it proposes HBGTS-B, a hierarchical whole-network filter pruning framework that combines sparse approximation-based filter selection with greedy layer selection, achieving substantial compression while maintaining predictive accuracy. For in-context learning with large language models (LLMs), the thesis introduces EXPLORA, a static exemplar subset selection method that learns a surrogate scoring function to identify informative exemplar subsets for complex reasoning without relying on model confidence scores. It further proposes CASE, which formulates exemplar subset selection as a top-m arm identification problem in stochastic linear bandits and selectively explores promising subsets through challenger arm sampling, significantly reducing expensive LLM evaluations. Overall, the thesis establishes subset selection as a unifying principle for robust and efficient machine learning, demonstrating how selecting trustworthy client updates, representative filters, and informative exemplars can enhance model robustness, computational efficiency, and scalability.",
+      "id": "2612.24203",
+      "title": "AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity",
+      "abstract": "Uncertainty in Language Model (LM) answers is commonly decomposed into aleatoric uncertainty, arising from ambiguity in the question, and epistemic uncertainty, arising from missing model knowledge. Evaluating such decompositions requires a benchmark on which the two sources can be measured separately. Existing ambiguous-question datasets do not allow this: at best, they provide ground truth for ambiguity, and they lack an independent measure of knowledge difficulty for each clarification, so a method's aleatoric and epistemic estimates cannot be checked against separate references. We introduce Ambiguity and Uncertainty Benchmarking Wiki (AUB-Wiki), a benchmark of referentially ambiguous questions generated deterministically from Wikidata without any language model in the loop. Each question is paired with the complete set of clarifications implied by the knowledge graph, and each clarification has a verified answer and a model-independent coverage score. Most questions also have a matched unambiguous control. The number of clarifications and their coverage form two near-independent axes of ambiguity and knowledge difficulty. We use AUB-Wiki to benchmark uncertainty quantification and uncertainty decomposition methods across several open-weight language models, evaluating whether they attribute uncertainty to ambiguity or to incomplete knowledge. The benchmark and generation pipeline are released to support controlled evaluation of uncertainty decomposition.",
       "authors": [
-        "Kiran Purohit"
+        "Azza Jenane",
+        "Nassim Walha",
+        "Florian Buettner"
       ],
-      "published": "2026-12-14T08:46:57Z",
-      "updated": "2026-12-14T08:46:57Z",
-      "categories": [
-        "cs.LG"
-      ],
-      "primary_category": "cs.LG",
-      "abs_url": "https://arxiv.org/abs/2612.21772v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.21772v1",
-      "comment": "",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "large language model",
-        "large language models",
-        "language model",
-        "language models",
-        "llm"
-      ],
-      "topics": [
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.844,
-          "matched": [
-            "learning",
-            "machine",
-            "trustworthy"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.6039,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "bandwidth_selection",
-          "name": "Bandwidth selection",
-          "status": "emerging",
-          "score": 0.1987,
-          "matched": [
-            "selection",
-            "adaptive"
-          ]
-        },
-        {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.1475,
-          "matched": [
-            "evaluations"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.082,
-          "matched": [
-            "data"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.082,
-          "matched": [
-            "data"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.7397,
-        "relevance": 0.8357,
-        "quality": 0.33,
-        "novelty": 0.8756,
-        "freshness": 0.858,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [],
-      "summary": {
-        "takeaway": "This thesis develops principled subset selection techniques for robust and efficient machine learning across three major domains: federated learning, neural network compression, and in-context learning.",
-        "problem": "This thesis develops principled subset selection techniques for robust and efficient machine learning across three major domains: federated learning, neural network compression, and in-context learning.",
-        "method": "For model compression, it proposes HBGTS-B, a hierarchical whole-network filter pruning framework that combines sparse approximation-based filter selection with greedy layer selection, achieving substantial compression while maintaining predictive accuracy.",
-        "evidence": "For robust federated learning, the thesis introduces DataDefense, a data-driven defense against edge-case model poisoning attacks that jointly learns a poisoned data detector and a client importance model through alternating minimization, reducing attack success rates while preserving model utility.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Trustworthy machine learning",
-        "matched": [
-          "learning",
-          "machine",
-          "trustworthy"
-        ],
-        "lane": "llm"
-      }
-    },
-    {
-      "id": "2612.22670",
-      "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
-      "abstract": "Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a critical bottleneck. Left unchecked, flawed environments distort evaluation signals and corrupt RL training rewards, misdirecting self-improvement. We introduce RSI-Audit to measure autonomous auditing of benchmarks and training environments, curating 40 long-horizon software engineering environments where grader rejections can be verified by code execution and an LLM agent is tasked with outputting the exact set of unfair tests: tests that pass under one reference solution yet falsely reject other valid solutions with zero reward. Every unfair-test label is backed by a concrete valid solution that satisfies the prompt, codebase, and domain conventions yet fails the test, without relying on LLM-judge prompts or cross-model voting. Across 26 frontier LLMs paired with their agent harnesses, Claude Fable 5.2 (max) reaches 57.5% Pass@1 but costs $111 per audit (1.27M output tokens), followed by Claude Opus 5.5 (max), Gemini 4 Neon (xhigh), and Gemini 4 Carbon (high) at 45.0%, 45.0%, and 43.3% Pass@1 (60.0%, 52.5%, and 52.5% Pass@3), seven models at 23.3%--30.0%, and fifteen models at 10.8%--22.5% (vs. 15.0% for an always-empty baseline). These results show that even today's frontier coding LLMs are not yet reliable environment auditors, motivating explicit methods and training to audit benchmarks and training environments as RSI scales across domains.",
-      "authors": [
-        "Zhengyan Shi",
-        "Yixuan Su",
-        "Anqing Zheng",
-        "Billy Porter",
-        "Jeonghye Kim",
-        "Yao Lu",
-        "Hyunwoo Kim",
-        "Qiang Zhang",
-        "Xingdi Yuan"
-      ],
-      "published": "2026-12-14T16:49:03Z",
-      "updated": "2026-12-14T16:49:03Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.22670v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22670v1",
-      "comment": "",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "large language model",
-        "large language models",
-        "language model",
-        "language models",
-        "llm"
-      ],
-      "topics": [
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.6038,
-          "matched": [
-            "learning",
-            "auditing",
-            "reliable"
-          ]
-        },
-        {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.2732,
-          "matched": [
-            "evaluation"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.1521,
-          "matched": [
-            "learning"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.6358,
-        "relevance": 0.5681,
-        "quality": 0.69,
-        "novelty": 0.8324,
-        "freshness": 0.9058,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "code available",
-        "baseline comparison",
-        "benchmark evaluation",
-        "quantitative results"
-      ],
-      "summary": {
-        "takeaway": "We introduce RSI-Audit to measure autonomous auditing of benchmarks and training environments, curating 40 long-horizon software engineering environments where grader rejections can be verified by code execution and an LLM agent is tasked with outputting the exact set of unfair tests: tests that pass under one reference solution yet falsely reject other valid solutions with zero reward.",
-        "problem": "Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a critical bottleneck.",
-        "method": "We introduce RSI-Audit to measure autonomous auditing of benchmarks and training environments, curating 40 long-horizon software engineering environments where grader rejections can be verified by code execution and an LLM agent is tasked with outputting the exact set of unfair tests: tests that pass under one reference solution yet falsely reject other valid solutions with zero reward.",
-        "evidence": "Left unchecked, flawed environments distort evaluation signals and corrupt RL training rewards, misdirecting self-improvement.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Trustworthy machine learning, Conformal prediction.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Trustworthy machine learning",
-        "matched": [
-          "learning",
-          "auditing",
-          "reliable"
-        ],
-        "lane": "llm"
-      }
-    },
-    {
-      "id": "2612.22469",
-      "title": "QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance",
-      "abstract": "Knowledge graphs (KGs) support many applications, such as question answering, recommendation systems, and retrieval-augmented generation. However, they often contain semantic noise, which refers to incorrect but seemingly reasonable facts (triples). Detecting these errors at scale is difficult because manual verification requires significant time. Although tri-embedding ensembles such as TREND (Tri-embedding Noise Detection) improve automated detection, they have various limitations: (i) they rely only on structural embedding signals and overlook the world knowledge captured by large language models (LLMs); (ii) they produce uncalibrated scores and cannot express uncertainty; and (iii) they require manual review of all flagged triples, keeping review costs proportional to the number of flagged triples. This study introduces QuERA, a neuro-symbolic detector that combines LLMs with KG reasoning. QuERA (a) combines KG embeddings with a retrieval-augmented LLM-based evidence verifier, (b) estimates the probability of noise and the level of uncertainty using a deep ensemble, and (c) uses a selective-routing strategy to forward only uncertain triples for further review. QuERA is evaluated on FB13 and WN11 using 10%, 20%, and 40% injected semantic noise. It achieves an average detection accuracy of 90.7%, outperforming TREND (87.1%) and KG-BERT (86.4%), with greater improvements at higher noise levels. It also reduces the Expected Reliability Error from 8.7% to 2.3%, nearly halves the Area Under the Risk-Coverage Curve (AURC) from 0.062 to 0.030 compared with a confidence-based approach, and reduces the number of triples requiring review by 60-68% while maintaining high KG accuracy after review. QuERA thus advances cost-aware, trustworthy KG quality assurance and operationalizes the LLM-based validation direction that prior work identified as future research.",
-      "authors": [
-        "Haji Gul",
-        "Piotr Koniusz"
-      ],
-      "published": "2026-12-14T15:20:49Z",
-      "updated": "2026-12-14T15:20:49Z",
+      "published": "2026-12-15T10:45:13Z",
+      "updated": "2026-12-15T10:45:13Z",
       "categories": [
         "cs.LG",
-        "cs.AI"
+        "cs.AI",
+        "cs.CL"
       ],
       "primary_category": "cs.LG",
-      "abs_url": "https://arxiv.org/abs/2612.22469v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22469v1",
-      "comment": "Accepted by ACML 2026",
+      "abs_url": "https://arxiv.org/abs/2612.24203v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24203v1",
+      "comment": "",
       "journal_ref": "",
       "source": "arxiv",
       "venue": "",
@@ -383,70 +156,41 @@
       "conference_year": null,
       "lane": "llm",
       "scope_matches": [
-        "large language model",
-        "large language models",
         "language model",
-        "language models",
-        "llm"
+        "language models"
       ],
       "topics": [
         {
           "id": "conformal_prediction",
           "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.7105,
+          "score": 0.7523,
           "matched": [
             "uncertainty",
-            "selective"
-          ]
-        },
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.1518,
-          "matched": [
-            "trustworthy"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.0455,
-          "matched": [
-            "time"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.0455,
-          "matched": [
-            "time"
+            "evaluation"
           ]
         }
       ],
       "scores": {
-        "total": 0.6057,
-        "relevance": 0.6079,
-        "quality": 0.41,
-        "novelty": 0.8371,
-        "freshness": 0.8971,
+        "total": 0.6079,
+        "relevance": 0.6018,
+        "quality": 0.44,
+        "novelty": 0.8417,
+        "freshness": 0.8913,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "quantitative results"
+        "benchmark evaluation",
+        "dataset evidence"
       ],
       "summary": {
-        "takeaway": "Knowledge graphs (KGs) support many applications, such as question answering, recommendation systems, and retrieval-augmented generation.",
-        "problem": "Knowledge graphs (KGs) support many applications, such as question answering, recommendation systems, and retrieval-augmented generation.",
-        "method": "However, they often contain semantic noise, which refers to incorrect but seemingly reasonable facts (triples).",
-        "evidence": "Although tri-embedding ensembles such as TREND (Tri-embedding Noise Detection) improve automated detection, they have various limitations: (i) they rely only on structural embedding signals and overlook the world knowledge captured by large language models (LLMs); (ii) they produce uncalibrated scores and cannot express uncertainty; and (iii) they require manual review of all flagged triples, keeping review costs proportional to the number of flagged triples.",
+        "takeaway": "We introduce Ambiguity and Uncertainty Benchmarking Wiki (AUB-Wiki), a benchmark of referentially ambiguous questions generated deterministically from Wikidata without any language model in the loop.",
+        "problem": "Uncertainty in Language Model (LM) answers is commonly decomposed into aleatoric uncertainty, arising from ambiguity in the question, and epistemic uncertainty, arising from missing model knowledge.",
+        "method": "We introduce Ambiguity and Uncertainty Benchmarking Wiki (AUB-Wiki), a benchmark of referentially ambiguous questions generated deterministically from Wikidata without any language model in the loop.",
+        "evidence": "Existing ambiguous-question datasets do not allow this: at best, they provide ground truth for ambiguity, and they lack an independent measure of knowledge difficulty for each clarification, so a method's aleatoric and epistemic estimates cannot be checked against separate references.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction, Trustworthy machine learning.",
+        "why_for_you": "Matches your research profile: Conformal prediction.",
         "source": "abstract",
         "generated_by": "extractive",
         "language": "en",
@@ -458,30 +202,29 @@
         "topic": "Conformal prediction",
         "matched": [
           "uncertainty",
-          "selective"
+          "evaluation"
         ],
         "lane": "llm"
       }
     },
     {
-      "id": "2612.22542",
-      "title": "Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering",
-      "abstract": "Enterprise machine learning (ML) governance requires interpreting thousands of monitoring signals to assess release readiness. Although metric generation is increasingly automated, evidence interpretation, diagnosis, and release decisions remain largely dependent on human expertise. We present a hierarchical LLM-as-a-Judge framework for risk-aware ML release governance, representing, to our knowledge, one of the first reported industrial deployments of this approach across a portfolio of predictive ML models. A deterministic context-engineering layer calibrates approximately 1,000 signals per model against historical behavior and prioritizes them into structured scorecards. Three LLM stages perform model-level evidence synthesis, cross-model portfolio reasoning, and diagnostic assessment, incorporating portfolio-level findings into individual Go, Conditional-Go, or No-Go recommendations. Human reviewers retain final release authority. Across the same approximately 200 release decisions evaluated under three configurations, the full framework improves Go precision from 57% to 96% and Go recall from 17% to 80%, while reducing deferrals from 65% to 11% relative to naive prompting, with only one incorrect Go recommendation where the relevant evidence was available to the agent. In an enterprise deployment spanning approximately 40 models, committed portfolio review turnaround decreased from weeks to days with the same review team. We provide a statistical formulation, a hierarchical governance algorithm, an evaluation protocol, and safeguards designed to mitigate automation bias and preserve localized exceptions. The framework extends LLM-as-a-Judge to quantitative ML lifecycle management and demonstrates the potential of context engineering for scalable, human-supervised model governance.",
+      "id": "2612.24168",
+      "title": "Learning Notions of Responsibility: From PAC Learnability to Neural Networks and LLMs",
+      "abstract": "Responsibility is one of the more pivotal notions that AI systems must understand to be able to assess the ethical implications of their own and others' behaviors. Yet, in spite of its importance, the computational and learning-theoretic properties of responsibility attribution remain less understood. We study three formal notions of responsibility in Boolean games and ask whether these notions can be learned from labeled examples. We define an embedding of Boolean game instances into fixed-dimensional binary vectors and establish a precise (PAC) learnability landscape across goal formula classes of differing logical complexity. Our results suggest that structural restrictions on goal formulas is not only a modeling convenience but a necessary condition for tractability. On the empirical side, we compare a lightweight feedforward neural network against fine-tuned large language models on a responsibility classification task. Our experimental results align with our theoretical findings on the PAC learnability regarding each notion of responsibility by lightweight models, while best-performing open-source LLMs struggle to achieve any comparatively meaningful results.",
       "authors": [
-        "Sumit Wadhwa",
-        "Victor Caetano",
-        "Ehsan Davani",
-        "Hemant Deshpande"
+        "Emiliano Lorini",
+        "Van-Duy Ngo",
+        "Joel Saarinen"
       ],
-      "published": "2026-12-14T15:47:37Z",
-      "updated": "2026-12-14T15:47:37Z",
+      "published": "2026-12-15T10:25:00Z",
+      "updated": "2026-12-15T10:25:00Z",
       "categories": [
-        "cs.LG"
+        "cs.AI"
       ],
-      "primary_category": "cs.LG",
-      "abs_url": "https://arxiv.org/abs/2612.22542v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22542v1",
-      "comment": "18 pages, 1 figure, 8 tables, 1 algorithm",
+      "primary_category": "cs.AI",
+      "abs_url": "https://arxiv.org/abs/2612.24168v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24168v1",
+      "comment": "",
       "journal_ref": "",
       "source": "arxiv",
       "venue": "",
@@ -489,74 +232,50 @@
       "conference_year": null,
       "lane": "llm",
       "scope_matches": [
-        "llm"
+        "large language model",
+        "large language models",
+        "language model",
+        "language models",
+        "llms"
       ],
       "topics": [
         {
           "id": "trustworthy_machine_learning",
           "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.5985,
+          "score": 0.4559,
           "matched": [
-            "llm-as-a-judge",
-            "learning",
-            "machine"
+            "learning"
           ]
         },
         {
           "id": "positive_unlabeled_learning",
           "name": "Positive-unlabeled learning",
           "status": "emerging",
-          "score": 0.108,
+          "score": 0.4559,
           "matched": [
             "learning"
-          ]
-        },
-        {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.1047,
-          "matched": [
-            "evaluation"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.0314,
-          "matched": [
-            "dependent"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.0314,
-          "matched": [
-            "dependent"
           ]
         }
       ],
       "scores": {
-        "total": 0.5503,
-        "relevance": 0.5213,
-        "quality": 0.41,
-        "novelty": 0.8449,
-        "freshness": 0.8997,
+        "total": 0.5205,
+        "relevance": 0.4559,
+        "quality": 0.47,
+        "novelty": 0.8571,
+        "freshness": 0.8893,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "quantitative results"
+        "experiments",
+        "open source"
       ],
       "summary": {
-        "takeaway": "We present a hierarchical LLM-as-a-Judge framework for risk-aware ML release governance, representing, to our knowledge, one of the first reported industrial deployments of this approach across a portfolio of predictive ML models.",
-        "problem": "Enterprise machine learning (ML) governance requires interpreting thousands of monitoring signals to assess release readiness.",
-        "method": "We present a hierarchical LLM-as-a-Judge framework for risk-aware ML release governance, representing, to our knowledge, one of the first reported industrial deployments of this approach across a portfolio of predictive ML models.",
-        "evidence": "Across the same approximately 200 release decisions evaluated under three configurations, the full framework improves Go precision from 57% to 96% and Go recall from 17% to 80%, while reducing deferrals from 65% to 11% relative to naive prompting, with only one incorrect Go recommendation where the relevant evidence was available to the agent.",
+        "takeaway": "Responsibility is one of the more pivotal notions that AI systems must understand to be able to assess the ethical implications of their own and others' behaviors.",
+        "problem": "Responsibility is one of the more pivotal notions that AI systems must understand to be able to assess the ethical implications of their own and others' behaviors.",
+        "method": "Yet, in spite of its importance, the computational and learning-theoretic properties of responsibility attribution remain less understood.",
+        "evidence": "Our experimental results align with our theoretical findings on the PAC learnability regarding each notion of responsibility by lightweight models, while best-performing open-source LLMs struggle to achieve any comparatively meaningful results.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
         "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
         "source": "abstract",
@@ -569,31 +288,134 @@
       "recommendation_reason": {
         "topic": "Trustworthy machine learning",
         "matched": [
-          "llm-as-a-judge",
-          "learning",
+          "learning"
+        ],
+        "lane": "llm"
+      }
+    },
+    {
+      "id": "2612.24264",
+      "title": "An LLM agent harness for plan-execution question answering in STEP-NC-based CNC machining",
+      "abstract": "Conversational machine monitoring lets operators query the data of computer numerical control (CNC) machine tools in natural language. Current systems work on time-stamped execution data. Adding the machining plan would let operators also ask which workingstep is running, what was planned for it, and how execution compared with the plan. This paper presents a large language model (LLM) agent harness for plan-execution question answering in STEP-NC-based CNC machining. The harness is the program around the LLM. It processes and checks the data, while the model only interprets the question and writes the answer. The harness links the STEP-NC plan and the execution data through the workingstep. It gives the agent typed query tools that return evidence, reports data availability and checks the numbers in each answer. We evaluated it on 1245 automatically scored questions over 24 machining tasks from four production machine tools with different CNC systems. The harness answered 97.5% correctly, against 27.1% for a re-implemented CNC-Talks baseline. With the same execution data, it already reached 40.4%, mainly on abstention and out-of-scope questions. Accuracy on questions about workingsteps, the plan and plan deviations rose from at most 13% for the baseline to above 95%. Ablations show that unit normalisation in the semantic layer is essential. In stress tests, asking the model to revise unsupported numbers did not remove them. The gains hold across five LLMs from three vendors, which all exceed 92%. Thus, the harness connects conversational monitoring with the machining plan.",
+      "authors": [
+        "Mingkang Zhang",
+        "Wenlei Xiao",
+        "Songyuan Xue"
+      ],
+      "published": "2026-12-15T11:27:09Z",
+      "updated": "2026-12-15T11:27:09Z",
+      "categories": [
+        "cs.CE",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CE",
+      "abs_url": "https://arxiv.org/abs/2612.24264v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24264v1",
+      "comment": "17 pages, 10 figures, 11 tables. Under review at Robotics and Computer-Integrated Manufacturing",
+      "journal_ref": "",
+      "source": "arxiv",
+      "venue": "",
+      "presentation": "",
+      "conference_year": null,
+      "lane": "llm",
+      "scope_matches": [
+        "large language model",
+        "language model",
+        "llm",
+        "llms"
+      ],
+      "topics": [
+        {
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
+          "status": "emerging",
+          "score": 0.3651,
+          "matched": [
+            "machine"
+          ]
+        },
+        {
+          "id": "functional_time_series",
+          "name": "Functional time series",
+          "status": "emerging",
+          "score": 0.1344,
+          "matched": [
+            "time",
+            "data"
+          ]
+        },
+        {
+          "id": "time_series_inference",
+          "name": "Time series inference",
+          "status": "emerging",
+          "score": 0.1344,
+          "matched": [
+            "time",
+            "data"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.4703,
+        "relevance": 0.3458,
+        "quality": 0.58,
+        "novelty": 0.8475,
+        "freshness": 0.8954,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "ablation study",
+        "baseline comparison",
+        "quantitative results"
+      ],
+      "summary": {
+        "takeaway": "Conversational machine monitoring lets operators query the data of computer numerical control (CNC) machine tools in natural language.",
+        "problem": "Conversational machine monitoring lets operators query the data of computer numerical control (CNC) machine tools in natural language.",
+        "method": "Current systems work on time-stamped execution data.",
+        "evidence": "Adding the machining plan would let operators also ask which workingstep is running, what was planned for it, and how execution compared with the plan.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Trustworthy machine learning, Functional time series.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Trustworthy machine learning",
+        "matched": [
           "machine"
         ],
         "lane": "llm"
       }
     },
     {
-      "id": "2612.22051",
-      "title": "Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models",
-      "abstract": "Hyper-relational knowledge graphs (HKGs) effectively represent complex facts. While inferring new knowledge in HKGs is a critical problem, current methods cast it as a simple link prediction, assuming that nearly all entities and relations within a fact are known, leaving only a single blank to be filled. However, this restricted assumption may not hold in real-world scenarios in which multiple, or even all, constituent components of a fact may be missing simultaneously. To bridge this gap, we introduce a task called fact generation: generating a valid hyper-relational fact from an arbitrarily masked query, i.e., completing a partially observed fact or generating a fact from scratch. We propose MUZE, the first generative representation learning method for HKGs that learns to model the probability distributions of missing components conditioned on the local fact components and global structure of HKGs via a masked discrete diffusion. MUZE models both the intra-fact dependencies by contextual message passing and inter-fact correlations by aggregating stochastically sampled contexts. MUZE seamlessly unifies link prediction and fact generation within a single training framework, achieving state-of-the-art performance on standard HKG link prediction benchmarks and outperforming LLM-based baselines in generating novel and correct facts.",
+      "id": "2612.24087",
+      "title": "Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation",
+      "abstract": "For enterprises to adopt LLMs, repeatable and explainable evaluation is critical. We study LLM-as-a-judge evaluation with binary criteria, and compare four mechanisms by which a judge can score the same checklist: Aggregated-Score, Aggregated-Count, Batched and Per-Criterion. All four are run against the same frozen answers on an anonymized proprietary dataset from Ocado production quality gate (63 question-answer pairs, 182 Subject Matter Expert (SME)-authored criteria), with 100 runs per mechanism and two judges from different providers, Gemini and Sonnet.",
       "authors": [
-        "Jaejun Lee",
-        "Joyce Jiyoung Whang"
+        "Adam Niedziałkowski",
+        "Patryk Skalski",
+        "Bartosz Ziółko",
+        "Konrad Wadas",
+        "Damian Jaglowski",
+        "Jakub Zawadzki",
+        "Jan Nowak",
+        "Mariusz Mikoszek",
+        "Michal Stadryniak",
+        "Amadeusz Hercog"
       ],
-      "published": "2026-12-14T11:48:20Z",
-      "updated": "2026-12-14T11:48:20Z",
+      "published": "2026-12-15T09:30:53Z",
+      "updated": "2026-12-15T09:30:53Z",
       "categories": [
-        "cs.LG",
-        "cs.AI"
+        "cs.CL"
       ],
-      "primary_category": "cs.LG",
-      "abs_url": "https://arxiv.org/abs/2612.22051v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22051v1",
-      "comment": "27 pages, 3 figures, 21 tables",
+      "primary_category": "cs.CL",
+      "abs_url": "https://arxiv.org/abs/2612.24087v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24087v1",
+      "comment": "",
       "journal_ref": "",
       "source": "arxiv",
       "venue": "",
@@ -602,57 +424,46 @@
       "lane": "llm",
       "scope_matches": [
         "llm",
-        "foundation model",
-        "foundation models"
+        "llms"
       ],
       "topics": [
         {
           "id": "conformal_prediction",
           "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.365,
+          "score": 0.4209,
           "matched": [
-            "prediction"
+            "evaluation"
           ]
         },
         {
           "id": "trustworthy_machine_learning",
           "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.1452,
+          "score": 0.2158,
           "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.1452,
-          "matched": [
-            "learning"
+            "llm-as-a-judge"
           ]
         }
       ],
       "scores": {
-        "total": 0.4806,
-        "relevance": 0.3501,
-        "quality": 0.61,
-        "novelty": 0.8721,
-        "freshness": 0.876,
+        "total": 0.458,
+        "relevance": 0.3799,
+        "quality": 0.4,
+        "novelty": 0.8689,
+        "freshness": 0.8839,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "code available",
-        "baseline comparison",
-        "benchmark evaluation"
+        "dataset evidence",
+        "quantitative results"
       ],
       "summary": {
-        "takeaway": "To bridge this gap, we introduce a task called fact generation: generating a valid hyper-relational fact from an arbitrarily masked query, i.e., completing a partially observed fact or generating a fact from scratch.",
-        "problem": "Hyper-relational knowledge graphs (HKGs) effectively represent complex facts.",
-        "method": "To bridge this gap, we introduce a task called fact generation: generating a valid hyper-relational fact from an arbitrarily masked query, i.e., completing a partially observed fact or generating a fact from scratch.",
-        "evidence": "MUZE seamlessly unifies link prediction and fact generation within a single training framework, achieving state-of-the-art performance on standard HKG link prediction benchmarks and outperforming LLM-based baselines in generating novel and correct facts.",
+        "takeaway": "For enterprises to adopt LLMs, repeatable and explainable evaluation is critical.",
+        "problem": "For enterprises to adopt LLMs, repeatable and explainable evaluation is critical.",
+        "method": "We study LLM-as-a-judge evaluation with binary criteria, and compare four mechanisms by which a judge can score the same checklist: Aggregated-Score, Aggregated-Count, Batched and Per-Criterion.",
+        "evidence": "All four are run against the same frozen answers on an anonymized proprietary dataset from Ocado production quality gate (63 question-answer pairs, 182 Subject Matter Expert (SME)-authored criteria), with 100 runs per mechanism and two judges from different providers, Gemini and Sonnet.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
         "why_for_you": "Matches your research profile: Conformal prediction, Trustworthy machine learning.",
         "source": "abstract",
@@ -665,120 +476,85 @@
       "recommendation_reason": {
         "topic": "Conformal prediction",
         "matched": [
-          "prediction"
+          "evaluation"
         ],
         "lane": "llm"
       }
     },
     {
-      "id": "2612.22380",
-      "title": "Assessing Distributional Neural Networks for Uncertainty-Aware Diffusion MRI Parameter Estimation",
-      "abstract": "Purpose: To systematically assess probabilistic deep learning approaches for uncertainty-aware diffusion MRI (dMRI) parameter estimation across biophysical models with different levels of complexity and parameter identifiability. Methods: Mixture Density Networks (MDNs) and Normalizing Flows (NFs) were systematically compared within a common experimental framework across five biophysical models: Ball-Ball-T2, Ball-Zeppelin- T2, Zeppelin-Zeppelin-T2, Ball-Stick, and SANDI. Models were trained on simulated data using systematic hyperparameter optimization with Optuna and evaluated on synthetic data and in vivo acquisitions of human muscle and brain. Performance was assessed using complementary metrics of parameter estimation accuracy, posterior calibration, sharpness, and overall probabilistic quality. Results: Probabilistic DNNs achieved parameter estimation accuracy comparable to deterministic networks while additionally providing uncertainty estimates. Across the investigated biophysical models, MDNs and NFs yielded similar performance in terms of marginal calibration, sharpness, and overall probabilistic quality, with differences depending on model complexity and parameter identifiability. Conclusion: This study provides a systematic cross-model assessment of probabilistic DNNs for uncertainty-aware dMRI parameter estimation. MDNs achieved comparable marginal uncertainty quantification to NFs at substantially lower computational cost, supporting their use as an efficient and practical choice for voxel-wise, parameter-wise uncertainty estimation.",
+      "id": "2612.24105",
+      "title": "KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU",
+      "abstract": "As AI workloads demand more computation, accelerating operators that account for a substantial share of runtime can reduce overall latency. Large language models (LLMs) can use hardware feedback to iteratively refine kernel implementations and adapt them to different accelerators. However, existing benchmarks provide limited insight into how effectively LLMs optimize performance-critical operators across diverse hardware platforms under a common evaluation protocol. We introduce KernelRank, a comprehensive benchmark for evaluating how LLMs optimize kernels through recursive self-improvement (RSI). Hotspot-20 covers 20 kernel optimization tasks from language, image, and video workloads with 114 test cases. We evaluate eight LLMs on an NVIDIA GPU, Zhenwu 810E, and Ascend 950PR, with 80 counted candidate evaluations per search trajectory. For each search with a valid candidate, we independently retest the fastest eligible implementation against device-local PyTorch eager. Our results reveal substantial differences in optimization difficulty across platforms, with models facing the greatest challenges on Ascend. On all three platforms, operators from language models in Hotspot-20 achieve greater average latency savings than those from image and video models. Across devices, the largest gains come early in the search. On Ascend, Model A leads at both 1M and 7M reported tokens per task, while Model N leads after 80 candidate evaluations. Model N also tops the cross-platform leaderboard with 57.83 points out of 100. Model A achieves a comparable overall speedup at about 40% of Model N's estimated API cost. These findings highlight the importance of evaluating both the performance gains and the resources required to achieve them across hardware platforms.",
       "authors": [
-        "Nicola Casali",
-        "Paddy J. Slator",
-        "Matteo Figini",
-        "Giovanna Rizzo",
-        "Giuseppe Baselli",
-        "Alessandro Brusaferri",
-        "Alfonso Mastropietro"
+        "Yuheng Si",
+        "Jiacheng Lu",
+        "Lingyi Du",
+        "Linye Lyu",
+        "Haoji Liu",
+        "Yuyue Huang",
+        "Weicheng Fang",
+        "Liangyu Wang",
+        "Kun Zhan",
+        "Nanfei Ye",
+        "Yu Liu",
+        "Cheng Zhuo",
+        "Xunzhao Yin",
+        "Yu Li"
       ],
-      "published": "2026-12-14T14:47:15Z",
-      "updated": "2026-12-14T14:47:15Z",
+      "published": "2026-12-15T09:43:57Z",
+      "updated": "2026-12-15T09:43:57Z",
       "categories": [
-        "eess.IV",
         "cs.AI"
       ],
-      "primary_category": "eess.IV",
-      "abs_url": "https://arxiv.org/abs/2612.22380v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.22380v1",
-      "comment": "",
+      "primary_category": "cs.AI",
+      "abs_url": "https://arxiv.org/abs/2612.24105v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24105v1",
+      "comment": "22 pages, 16 figures, 7 tables. Project website: https://kernelrank.github.io/",
       "journal_ref": "",
       "source": "arxiv",
       "venue": "",
       "presentation": "",
       "conference_year": null,
-      "lane": "transferable",
+      "lane": "llm",
       "scope_matches": [
-        "sharpness"
+        "large language model",
+        "large language models",
+        "language model",
+        "language models",
+        "llm"
       ],
       "topics": [
         {
           "id": "conformal_prediction",
           "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.4038,
+          "score": 0.3804,
           "matched": [
-            "uncertainty"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.1085,
-          "matched": [
-            "data",
-            "density",
-            "estimation"
-          ]
-        },
-        {
-          "id": "long_run_covariance_estimation",
-          "name": "Long-run covariance estimation",
-          "status": "emerging",
-          "score": 0.087,
-          "matched": [
-            "estimation"
-          ]
-        },
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.0736,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.0736,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.0394,
-          "matched": [
-            "data"
+            "evaluation",
+            "evaluations"
           ]
         }
       ],
       "scores": {
-        "total": 0.4447,
-        "relevance": 0.3621,
-        "quality": 0.39,
-        "novelty": 0.8666,
-        "freshness": 0.8938,
+        "total": 0.422,
+        "relevance": 0.3043,
+        "quality": 0.48,
+        "novelty": 0.8389,
+        "freshness": 0.8852,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "experiments"
+        "benchmark evaluation",
+        "quantitative results"
       ],
       "summary": {
-        "takeaway": "Purpose: To systematically assess probabilistic deep learning approaches for uncertainty-aware diffusion MRI (dMRI) parameter estimation across biophysical models with different levels of complexity and parameter identifiability.",
-        "problem": "Purpose: To systematically assess probabilistic deep learning approaches for uncertainty-aware diffusion MRI (dMRI) parameter estimation across biophysical models with different levels of complexity and parameter identifiability.",
-        "method": "Methods: Mixture Density Networks (MDNs) and Normalizing Flows (NFs) were systematically compared within a common experimental framework across five biophysical models: Ball-Ball-T2, Ball-Zeppelin- T2, Zeppelin-Zeppelin-T2, Ball-Stick, and SANDI.",
-        "evidence": "Methods: Mixture Density Networks (MDNs) and Normalizing Flows (NFs) were systematically compared within a common experimental framework across five biophysical models: Ball-Ball-T2, Ball-Zeppelin- T2, Zeppelin-Zeppelin-T2, Ball-Stick, and SANDI.",
+        "takeaway": "We introduce KernelRank, a comprehensive benchmark for evaluating how LLMs optimize kernels through recursive self-improvement (RSI).",
+        "problem": "As AI workloads demand more computation, accelerating operators that account for a substantial share of runtime can reduce overall latency.",
+        "method": "We introduce KernelRank, a comprehensive benchmark for evaluating how LLMs optimize kernels through recursive self-improvement (RSI).",
+        "evidence": "We introduce KernelRank, a comprehensive benchmark for evaluating how LLMs optimize kernels through recursive self-improvement (RSI).",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction, Time series inference.",
+        "why_for_you": "Matches your research profile: Conformal prediction.",
         "source": "abstract",
         "generated_by": "extractive",
         "language": "en",
@@ -789,9 +565,91 @@
       "recommendation_reason": {
         "topic": "Conformal prediction",
         "matched": [
-          "uncertainty"
+          "evaluation",
+          "evaluations"
         ],
-        "lane": "transferable"
+        "lane": "llm"
+      }
+    },
+    {
+      "id": "2612.23878",
+      "title": "Same Answer, Different Lesson: Defending On-Policy Distillation via Signal Decoupling",
+      "abstract": "On-policy distillation (OPD) poses a growing threat to proprietary large language models (LLMs), as a student can efficiently imitate the teacher under per-token supervision on its own trajectories. Yet existing anti-distillation defenses target teacher outputs, leaving OPD's student-conditioned supervision underexplored. In this work, we address OPD protection in two components: First, we formulate OPD protection as a constrained adversarial optimization problem that decouples the teacher's prediction decision from the supervision signal exposed to the student, allowing the latter to be weakened while preserving the former. Second, we propose Selective Asymmetric Supervision Reshaping (SASR) to realize this objective at the OPD scoring interface. SASR consists of two key designs: 1) selective intervention, which focuses protection on positions with large teacher-student disagreement, 2) asymmetric reshaping, which modifies supervision according to the direction of the teacher-student gap. A decision-preserving projection further constrains the reshaped distribution to retain the teacher decision while controlling supervision distortion. Experiments across different teacher--student capacity settings and multiple OPD variants show that SASR consistently suppresses student performance, reducing accuracy by up to $7.26$ percentage points compared with the evaluated state-of-the-art defense. To our knowledge, SASR is the first defense to explicitly target student-conditioned supervision in OPD, addressing a previously underexplored protection surface.",
+      "authors": [
+        "Yufan Zhou",
+        "Suyun Zhao",
+        "Hong Chen",
+        "Cuiping Li"
+      ],
+      "published": "2026-12-15T07:00:39Z",
+      "updated": "2026-12-15T07:00:39Z",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "primary_category": "cs.LG",
+      "abs_url": "https://arxiv.org/abs/2612.23878v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.23878v1",
+      "comment": "e.g.: 15 pages, 3 figures",
+      "journal_ref": "",
+      "source": "arxiv",
+      "venue": "",
+      "presentation": "",
+      "conference_year": null,
+      "lane": "llm",
+      "scope_matches": [
+        "large language model",
+        "large language models",
+        "language model",
+        "language models",
+        "llms"
+      ],
+      "topics": [
+        {
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
+          "status": "emerging",
+          "score": 0.365,
+          "matched": [
+            "prediction",
+            "selective"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.4122,
+        "relevance": 0.292,
+        "quality": 0.47,
+        "novelty": 0.8491,
+        "freshness": 0.869,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "experiments",
+        "quantitative results"
+      ],
+      "summary": {
+        "takeaway": "Second, we propose Selective Asymmetric Supervision Reshaping (SASR) to realize this objective at the OPD scoring interface.",
+        "problem": "On-policy distillation (OPD) poses a growing threat to proprietary large language models (LLMs), as a student can efficiently imitate the teacher under per-token supervision on its own trajectories.",
+        "method": "Second, we propose Selective Asymmetric Supervision Reshaping (SASR) to realize this objective at the OPD scoring interface.",
+        "evidence": "Experiments across different teacher--student capacity settings and multiple OPD variants show that SASR consistently suppresses student performance, reducing accuracy by up to $7.26$ percentage points compared with the evaluated state-of-the-art defense.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Conformal prediction.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Conformal prediction",
+        "matched": [
+          "prediction",
+          "selective"
+        ],
+        "lane": "llm"
       }
     }
   ]
