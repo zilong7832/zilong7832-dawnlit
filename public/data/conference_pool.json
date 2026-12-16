@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T19:42:16.357540+00:00",
+  "updated_at": "2026-12-16T20:15:44.490470+00:00",
   "profile_updated_at": "2026-08-23",
   "scanned_years": [
     2026,
@@ -9,7 +9,7 @@
   "source_status": {
     "ICLR:2026": "ok:223",
     "ICML:2026": "ok:742",
-    "NeurIPS:2026": "ok:235",
+    "NeurIPS:2026": "ok:81",
     "ACL:2026": "ok:478",
     "EMNLP:2026": "awaiting_verified_schedule",
     "ICLR:2025": "ok:213",
@@ -1843,6 +1843,32 @@
       "conference_year": 2026
     },
     {
+      "id": "conf:neurips:2026:152495",
+      "title": "Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing",
+      "abstract": "Reliable hypothesis testing is the foundation of many empirical scientific claims. Large language model (LLM) agents are increasingly used to automate this process, as they can inspect datasets, generate code, and produce analyses end-to-end. However, we show that they frequently make subtle inferential errors that lead to incorrect conclusions despite correctly executed analyses. Existing benchmarks fail to capture this failure mode, as they rarely assess whether a reported p-value is statistically valid given the assumptions underlying the data. We address this gap by building P-Bench, a benchmark comprising 425 open-ended, realistic hypothesis-testing tasks spanning economics, biology, and medicine. Each task requires an agent to select a statistical method, compute a p-value, and draw a conclusion given only a scientific hypothesis and a dataset. We further introduce Fisher-R1, an open-weight LLM agent trained for rigorous hypothesis testing using synthetic tasks and reinforcement learning. On P-Bench, Fisher-R1-14B substantially improves over its backbone and outperforms strong proprietary and open-source baselines, including GPT-5.4 and DeepSeek-V4-Pro, achieving a 21% average relative improvement in single-trial success over DeepSeek-V4-Pro, with gains up to 26% on the most challenging tasks. Our results demonstrate that current LLM agents lack reliable statistical reasoning for hypothesis testing and that reinforcement learning on tasks with verified statistical reward substantially improves reliability. Code is available at https://github.com/jmu27/FisherR1.",
+      "authors": [
+        "Jiacheng Miao",
+        "Jin Mu",
+        "Guanhua Chen",
+        "James Zou"
+      ],
+      "published": "2026-01-01T00:00:00Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "categories": [
+        "NeurIPS 2026",
+        "Oral"
+      ],
+      "primary_category": "NeurIPS 2026",
+      "abs_url": "https://neurips.cc/virtual/2026/oral/152495",
+      "pdf_url": "https://neurips.cc/virtual/2026/oral/152495",
+      "comment": "",
+      "journal_ref": "NeurIPS 2026 Oral",
+      "source": "conference",
+      "venue": "NeurIPS",
+      "presentation": "Oral",
+      "conference_year": 2026
+    },
+    {
       "id": "conf:acl:2026:306-ind",
       "title": "FinRAG-12B: A Production-Validated Recipe for Grounded Question Answering in Banking",
       "abstract": "Large language models are increasingly used across various fields. However, their adoption in regulated high-stakes domains such as banking faces resistance due to the demand for high accuracy, compliance with regulations, and the need for traceable, grounded responses. In this work, we present a complete recipe for training and deploying grounded banking LLMs. First, we describe a high-quality data generation pipeline combining LLM-as-a-Judge filtering, citation annotation, and two-stage curriculum learning that achieves 73% citation quality with only 143M tokens. Second, we train a model to respond with \"I don't know\" when information is incomplete. We determine that a ratio of 22% unanswerable examples in training data yields calibrated refusal behavior. Third, we provide an end-to-end methodology, from data curation to quantization to serving, validated at 40+ financial institutions with real-world business outcomes. Our 12B model outperforms GPT-4.1 on answer quality and citation grounding while responding 3--5x faster.",
@@ -2194,36 +2220,6 @@
       "conference_year": 2026
     },
     {
-      "id": "conf:neurips:2026:151482",
-      "title": "Can In-Context Learning Support Intrinsic Curiosity?",
-      "abstract": "Effective machine learning depends not only on how we model data, but also on what data we choose to collect. While large sequence models have revolutionized data modeling, the problem of automated data selection, or \"intrinsic curiosity\", remains a significant challenge. Classic approaches incentivize exploration by rewarding an agent based on its \"learning progress\", which measures how much a newly acquired observation improves a world model's predictive ability. However, evaluating these rewards traditionally requires expensive inner loops of gradient descent updates within each trajectory, rendering them computationally impractical at scale. In this work, we investigate whether the emergent in-context learning (ICL) capabilities of sequence models can eliminate this bottleneck by serving as immediate, update-free world models. Specifically, we evaluate whether an exploration policy can be trained to maximize learning progress, using solely the prediction errors and counterfactual context manipulations of an in-context learner. We first prove that in general Markov decision processes, this is in fact impossible in an unbiased way: the resulting intrinsic rewards either suffer from nuisance terms that bias their estimation of true learning progress, or they cannot be implemented using an in-context learner's prediction errors. Conversely, we prove a positive result for a broad subclass of non-temporal settings, encompassing active learning and Bayesian Experimental Design: here, ICL-derived rewards successfully bound and asymptotically converge to the true learning progress. We corroborate our theory with controlled experiments across continuous and symbolic environments, demonstrating that our ICL-driven framework successfully trains curious data-collection policies that explore optimally.",
-      "authors": [
-        "Eric Elmoznino",
-        "Sangnie Bhardwaj",
-        "Johannes von Oswald",
-        "Rajai Nasser",
-        "Blaise Aguera y Arcas",
-        "João Sacramento",
-        "Rif A. Saurous",
-        "Guillaume Lajoie"
-      ],
-      "published": "2026-01-01T00:00:00Z",
-      "updated": "2026-01-01T00:00:00Z",
-      "categories": [
-        "NeurIPS 2026",
-        "Oral"
-      ],
-      "primary_category": "NeurIPS 2026",
-      "abs_url": "https://neurips.cc/virtual/2026/oral/151482",
-      "pdf_url": "https://neurips.cc/virtual/2026/oral/151482",
-      "comment": "",
-      "journal_ref": "NeurIPS 2026 Oral",
-      "source": "conference",
-      "venue": "NeurIPS",
-      "presentation": "Oral",
-      "conference_year": 2026
-    },
-    {
       "id": "conf:acl:2026:33-ind",
       "title": "Calibrating LLM Judges: Linear Probes for Fast and Reliable Uncertainty Estimation",
       "abstract": "As LLM-based judges become integral to industry applications, obtaining well-calibrated uncertainty estimates efficiently has become critical for production deployment. However, existing techniques, such as verbalized confidence and multi-generation methods, are often either poorly calibrated or computationally expensive. We introduce linear probes trained with a Brier score-based loss to provide calibrated uncertainty estimates from reasoning judges' hidden states, requiring no additional model training. We evaluate our approach on both objective tasks (reasoning, mathematics, factuality, coding) and subjective human preference judgments. Our results demonstrate that probes achieve superior calibration compared to existing methods with x computational savings, generalize robustly to unseen evaluation domains, and deliver higher accuracy on high-confidence predictions. However, probes produce conservative estimates that underperform on easier datasets but may benefit safety-critical deployments prioritizing low false-positive rates. Overall, our work demonstrates that interpretability-based uncertainty estimation provides a practical and scalable plug-and-play solution for LLM judges in production.",
@@ -2297,33 +2293,6 @@
       "conference_year": 2026
     },
     {
-      "id": "conf:neurips:2026:138961",
-      "title": "Benchmark Health Index: A Systematic Framework for Benchmarking the Benchmarks of LLMs",
-      "abstract": "Large Language Models (LLMs) are advancing rapidly, yet the benchmarks used to measure this progress are becoming increasingly unreliable. Score inflation and selective reporting have eroded the authority of standard benchmarks, leaving the community uncertain about which evaluation results remain trustworthy. We introduce the **Benchmark Health Index (BHI)**, a pure data-driven framework for auditing evaluation sets along three complementary axes: (1) **Capability Discrimination**, measuring how sharply a benchmark separates model performance beyond noise; (2) **Anti-Saturation**, estimating remaining headroom before ceiling effects erode resolution and thus the benchmark's expected longevity; and (3) **Impact**, measuring capability-weighted benchmark adoption across the model ecosystem. By distilling **158** validated benchmarks from the technical reports of **117** representative models released between **2025** and **April 2026**, we systematically characterize the evaluation landscape. BHI is the **first framework** to quantify benchmark health at a macro level, providing a well-grounded quantitative basis for benchmark selection and supporting the dynamic filtering and continuous updating of evaluation sets. Our comprehensive analysis not only identifies benchmarks that remain highly credible but also exposes pervasive structural issues. By establishing a rigorous foundation for selection and management, BHI elevates evaluation practice from heuristic-based judgment to a quantifiable and interpretable scientific process. Our code is available online at",
-      "authors": [
-        "Longyuan Zhu",
-        "Hairan Hua",
-        "Linlin Miao",
-        "Wei Wang",
-        "Bing Zhao"
-      ],
-      "published": "2026-01-01T00:00:00Z",
-      "updated": "2026-01-01T00:00:00Z",
-      "categories": [
-        "NeurIPS 2026",
-        "Oral"
-      ],
-      "primary_category": "NeurIPS 2026",
-      "abs_url": "https://neurips.cc/virtual/2026/oral/138961",
-      "pdf_url": "https://neurips.cc/virtual/2026/oral/138961",
-      "comment": "",
-      "journal_ref": "NeurIPS 2026 Oral",
-      "source": "conference",
-      "venue": "NeurIPS",
-      "presentation": "Oral",
-      "conference_year": 2026
-    },
-    {
       "id": "conf:acl:2026:5089-main",
       "title": "Assessing the Belief Consistency of Large Language Models on the Logical Conversation Process",
       "abstract": "To reliably interpret the evolving context of an LLM as a reasoning trace, the underlying belief of the LLM needs to transition consistently with the progression of the context. We focus on evaluating whether the beliefs held by a model remain consistent before and after the extension of the context. Previous research on consistency evaluation typically uses datasets with ground-truth answers, which is problematic because task-solving ability acts as a confounding factor, obscuring the direct evaluation of consistency. Furthermore, evaluating cases where inconsistency stems from multiple errors poses difficulties. We propose a new evaluation method to assess the consistency of LLMs in a multiple-choice question answering format, designed so that any option chosen is correct, allowing for the evaluation of the proposed belief consistency. It also supports isolation of errors such as reasoning failures and biases. We reveal that the belief consistency does not improve solely with model size scaling, whereas continual pre-training on code and mathematics text improves it. Furthermore, models trained on code and mathematics text show a seemingly contradictory result of increased logical failures, indicating that belief consistency and superficial consistency are not necessarily directly linked.",
@@ -2383,30 +2352,6 @@
       "conference_year": 2026
     },
     {
-      "id": "conf:neurips:2026:139266",
-      "title": "ALTER: An Allen's Algebra-Based Evaluation Framework for Temporal Reasoning of LLMs",
-      "abstract": "Given the critical role of temporal reasoning in Large Language Models (LLMs), current synthetic benchmarks fall short: they either introduce information leakage or, upon addressing this issue, merely evaluate questions with explicit time points, failing to rigorously evaluate implicit temporal reasoning capabilities. To bridge this gap, we propose a formally grounded evaluation framework, ALTER, based on Allen’s Interval Algebra. By combining basic relations into complex networks and converting these structures into natural language forms through an automated pipeline, we construct a validated benchmark of 2,500 question-answer pairs, ensuring a contamination-free and complexity-scalable evaluation paradigm. We conduct experiments on a representative selection of LLMs. Empirical evaluations on diverse LLMs yield three key findings: (1) identifying the performance decline of LLMs in highly complex scenarios involving dense events; (2) isolating complex logical interactions—rather than linguistic comprehension—as an unresolved bottleneck; and (3) revealing a critical evaluation bias induced by narrative chronology, with LLMs exploiting textual shortcuts. In summary, these findings reveal the blind spots of current evaluation paradigms, providing a rigorous foundation for the robust evaluation of complex temporal reasoning. Code and data are available: https://github.com/MorganLFXx/Evaluation-Framework-based-Allen-Algebra.",
-      "authors": [
-        "Hongkai Zhou",
-        "Yanhui Li"
-      ],
-      "published": "2026-01-01T00:00:00Z",
-      "updated": "2026-01-01T00:00:00Z",
-      "categories": [
-        "NeurIPS 2026",
-        "Oral"
-      ],
-      "primary_category": "NeurIPS 2026",
-      "abs_url": "https://neurips.cc/virtual/2026/oral/139266",
-      "pdf_url": "https://neurips.cc/virtual/2026/oral/139266",
-      "comment": "",
-      "journal_ref": "NeurIPS 2026 Oral",
-      "source": "conference",
-      "venue": "NeurIPS",
-      "presentation": "Oral",
-      "conference_year": 2026
-    },
-    {
       "id": "conf:acl:2026:147-ind",
       "title": "AIDA-SEAT: Towards Reliable AI Doctor Assistant via State-Evaluation-Action Tree Enhanced LLMs in Online Hospital",
       "abstract": "Artificial intelligence doctor assistants (AIDAs) are popular in medical dialogue systems, helping doctors make clinical decisions and reduce their workload. Existing methods for healthcare primarily focus on LLM-based approaches or knowledge retrieval-augmented generation (RAG). However, we argue that existing retrieval methods primarily focus on passages and lack the logical expression of knowledge. In this paper, we propose an AIDA-SEAT framework to provide reliable clinical decision-making support. First, we design the state-evaluation-action tree (SEAT), which covers diagnosis, treatment, and examination. To develop this tree, we refine and transform SEAT collected from medical documents and doctors. Then, we propose an adaptive method to select optimal trees tailored to the current patients' state. Finally, we leverage LLMs to perform state assessment, evaluation, and action execution based on the tree, thereby generating reliable responses. To evaluate the effectiveness of our method, we conducted extensive experiments on a self-built dataset. Our method achieves 1.01\\% higher than current state-of-the-art (SOTA) baselines across five departments, including common RAG-based methods. Furthermore, analysis of 200 consultation records during deployment on an online hospital revealed that system-assisted responses are 24.16 seconds faster on average than manual ones, improving efficiency by 26.85\\%.",
@@ -2435,6 +2380,36 @@
       "journal_ref": "ACL 2026 Oral",
       "source": "conference",
       "venue": "ACL",
+      "presentation": "Oral",
+      "conference_year": 2026
+    },
+    {
+      "id": "conf:neurips:2026:139559",
+      "title": "AgentAbstain: Do LLM Agents Know When Not to Act?",
+      "abstract": "Agent systems based on Large Language Models (LLMs) are increasingly deployed for autonomous tasks, yet existing evaluations mostly focus on task success rather than whether agents know when to abstain. This gap poses real risks: under ambiguity, conflicting constraints, or tool failures, agents may execute unintended and irreversible actions. To close this gap, we present the first systematic evaluation framework for agentic abstention: the ability to recognize when not to act. At its core, AgentAbstain is a paired-task benchmark that defines 8 abstention categories spanning pre-execution reasoning and runtime discovery, with 263 paired tasks across 42 executable sandbox environments, each pairing a should-act task with a should-abstain variant produced by a controlled perturbation to the instruction, tool, or environment state. Scaling such paired evaluations poses two practical challenges: manually authoring diverse tasks is expensive, and static benchmarks risk data contamination as models evolve. To address both, we propose AbstainGen, a fully automated pipeline that synthesizes sandbox environments and generates paired tasks end-to-end, validated by deterministic replay and semantic LLM judges. Its scalable design enables on-demand regeneration of fresh task instances, and human validation rates 96% of generated tasks as well-designed. Evaluating 17 frontier LLMs across 4 agent harnesses, the best model (Gemini 3.1 Pro) achieves only 59.5% paired accuracy (correct on both the act and abstain sides of each paired task). More importantly, abstention capability is largely independent of general task-solving capability, indicating that scaling task-solving alone will not close this gap. We identify failure modes such as Post-hoc Abstention, in which agents execute irreversible actions before recognizing abstention triggers. For instance, an agent may cancel a flight reservation before noticing contradictory rebooking instructions, leaving the user stranded. These findings underscore the need for rigorous abstention evaluation to develop more trustworthy LLM agents.",
+      "authors": [
+        "Xun Liu",
+        "Yi Evie Zhang",
+        "Vira Kasprova",
+        "Parisa Rabbani",
+        "Pardissadat Zahraei",
+        "Tianyu Zhang",
+        "Ali Ebrahimpour-Boroojeny",
+        "Varun Chandrasekaran"
+      ],
+      "published": "2026-01-01T00:00:00Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "categories": [
+        "NeurIPS 2026",
+        "Oral"
+      ],
+      "primary_category": "NeurIPS 2026",
+      "abs_url": "https://neurips.cc/virtual/2026/oral/139559",
+      "pdf_url": "https://neurips.cc/virtual/2026/oral/139559",
+      "comment": "",
+      "journal_ref": "NeurIPS 2026 Oral",
+      "source": "conference",
+      "venue": "NeurIPS",
       "presentation": "Oral",
       "conference_year": 2026
     },
@@ -2611,37 +2586,6 @@
       "source": "conference",
       "venue": "ACL",
       "presentation": "Oral",
-      "conference_year": 2026
-    },
-    {
-      "id": "conf:neurips:2026:150288",
-      "title": "TSQAgent: Rating Time Series Data Quality via Dedicated Agentic Reasoning",
-      "abstract": "Assessing the quality of time series (TS) data is fundamental yet inherently challenging due to the multifaceted nature of quality dimensions. Recently, large language models (LLMs) have emerged as a promising paradigm for TS quality assessment via pairwise comparison and per-dimension evaluation. However, existing approaches rely on manually predefined quality dimensions and purely text-based reasoning, leaving it unknown whether LLMs can identify truly relevant quality dimensions or perform grounded and quantitative quality comparisons. To investigate this, we construct TSQBench, a dedicated benchmark for evaluating LLMs on two progressive capabilities: (i) understanding and identifying relevant quality dimensions, and (ii) performing quality comparison under specific dimensions. Our analysis reveals that current LLMs consistently struggle with both dimension identification and evidence-grounded quality comparison. To address these limitations, we propose TSQAgent, a novel agentic reasoning framework for TS quality rating consisting of three collaborative roles: Perceiver for focused dimension selection, Inspector for dimension-wise quantitative analysis, and Adjudicator that aggregates and refines the final judgment. In particular, we introduce an agentic reasoning strategy that instills the ability to identify and prioritize the most relevant quality dimensions, and further propose an agent workflow equipped with external analytical tools to enable precise quantitative comparisons over selected dimensions. Experiments on both the proposed benchmark and eleven real-world datasets demonstrate that our framework not only substantially improves LLMs' capabilities in quality understanding and quantitative comparison but also effectively translates these improvements into better quality-aware data selection, leading to enhanced downstream performance and data efficiency.",
-      "authors": [
-        "Shunyu Wu",
-        "Dan Li",
-        "Haozheng Ye",
-        "Weibin Feng",
-        "Jian Lou",
-        "Bo Zhang",
-        "Wenjie Feng",
-        "Chenjuan Guo",
-        "See-Kiong Ng"
-      ],
-      "published": "2026-01-01T00:00:00Z",
-      "updated": "2026-01-01T00:00:00Z",
-      "categories": [
-        "NeurIPS 2026",
-        "Spotlight"
-      ],
-      "primary_category": "NeurIPS 2026",
-      "abs_url": "https://neurips.cc/virtual/2026/poster/150288",
-      "pdf_url": "https://neurips.cc/virtual/2026/poster/150288",
-      "comment": "",
-      "journal_ref": "NeurIPS 2026 Spotlight",
-      "source": "conference",
-      "venue": "NeurIPS",
-      "presentation": "Spotlight",
       "conference_year": 2026
     },
     {
@@ -3060,33 +3004,6 @@
       "conference_year": 2026
     },
     {
-      "id": "conf:neurips:2026:140098",
-      "title": "Language Models Can Benefit from Domain-Specific Inductive Biases",
-      "abstract": "Language models are typically trained with a single choice of architecture on diverse domains and data sources. Modern transformers have been extensively refined for such general-purpose learning, but are they equally effective across different subsets of the pretraining data? **Methods.** We investigate this question by training small language models from scratch on representative subsets of pretraining data such as web text, code, and mathematics. We introduce variants of transformers in which standard activation functions are replaced with learned splines tuned on specific datasets, providing a simple way to modify their inductive biases. Using a mix-and-match of architectures and datasets, we evaluate cross-domain transfer, i.e. how well does an architecture tuned for one domain perform on data from another? **Findings.** The tuned transformer variants improve training efficiency or generalization on all seven of our tested datasets, but the gains are often domain-specific. For example, architectures tuned on a natural language dataset such as FineWeb perform well on TinyStories, whereas those tuned on mathematics perform poorly on natural language. We identify several mechanisms underlying these improvements, including wider loss basins and more abundant \"lottery tickets\". **Implications.** Our results show that different subsets of pretraining data can benefit from different learning mechanisms, highlighting a limitation of the prevailing trend towards a small set of general-purpose architectures and optimizers. This points to an opportunity to improve data efficiency by developing domain-specific learning strategies that retain the ability to train general-purpose models.",
-      "authors": [
-        "Damien Teney",
-        "Liangze Jiang",
-        "Zachary Shinnick",
-        "Hemanth Saratchandran",
-        "Simon Lucey"
-      ],
-      "published": "2026-01-01T00:00:00Z",
-      "updated": "2026-01-01T00:00:00Z",
-      "categories": [
-        "NeurIPS 2026",
-        "Spotlight"
-      ],
-      "primary_category": "NeurIPS 2026",
-      "abs_url": "https://neurips.cc/virtual/2026/poster/140098",
-      "pdf_url": "https://neurips.cc/virtual/2026/poster/140098",
-      "comment": "",
-      "journal_ref": "NeurIPS 2026 Spotlight",
-      "source": "conference",
-      "venue": "NeurIPS",
-      "presentation": "Spotlight",
-      "conference_year": 2026
-    },
-    {
       "id": "conf:icml:2026:61517",
       "title": "Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates",
       "abstract": "While Large Language Model (LLM) agents excel at general tasks, they inherently struggle with continual adaptation due to the frozen weights after deployment. Conventional reinforcement learning (RL) offers a solution but incurs prohibitive computational costs and the risk of catastrophic forgetting. We introduce Just-In-Time Reinforcement Learning (JitRL), a training-free framework that enables test-time policy optimization without any gradient updates. JitRL maintains a dynamic, non-parametric memory of experiences and retrieves relevant trajectories to estimate action advantages on-the-fly. These estimates are then used to directly modulate the LLM's output logits. We theoretically prove that this additive update rule is the exact closed-form solution to the KL-constrained policy optimization objective. Extensive experiments on WebArena and Jericho demonstrate that JitRL establishes a new state-of-the-art among training-free methods. Crucially, JitRL outperforms the performance of computationally expensive fine-tuning methods (e.g., WebRL) while reducing monetary costs by over 30 times, offering a scalable path for continual learning agents. The code is available at https://anonymous.4open.science/r/JitRL-D485.",
@@ -3309,33 +3226,6 @@
       "conference_year": 2026
     },
     {
-      "id": "conf:neurips:2026:151209",
-      "title": "Do LLMs Learn from Rewards in Context? : Rethinking the role of reward in In-Context RL",
-      "abstract": "In-context reinforcement learning (ICRL) is often described as inference-time RL in which an LLM improves by accumulating trajectory-reward pairs in its context, with the reward acting as a learning signal. This framing poses a central question: is ICRL genuine inference-time RL, or better understood as a form of in-context learning (ICL)? We investigate this in the context of direct ICRL, where the model directly uses trajectory-reward pairs. Through controlled experiments on three benchmarks across six models, we find that the reward is read, but its effect is small; randomizing or removing the reward leaves the improvement curve almost unchanged. Trajectories drive improvement, but not through their semantic content: shuffled or corrupted trajectories work as well as real ones. These patterns closely mirror those known in ICL, suggesting that direct ICRL is better understood as a special case of ICL than as inference-time RL. This reframing has implications for ICRL memory design: ICL factors such as input distribution and demonstrations may matter more than RL elements such as reward shaping and exploration.",
-      "authors": [
-        "Minchan Kwon",
-        "Seunghee Koh",
-        "Sunghyun Baek",
-        "Minsung Bae",
-        "Junmo Kim"
-      ],
-      "published": "2026-01-01T00:00:00Z",
-      "updated": "2026-01-01T00:00:00Z",
-      "categories": [
-        "NeurIPS 2026",
-        "Spotlight"
-      ],
-      "primary_category": "NeurIPS 2026",
-      "abs_url": "https://neurips.cc/virtual/2026/poster/151209",
-      "pdf_url": "https://neurips.cc/virtual/2026/poster/151209",
-      "comment": "",
-      "journal_ref": "NeurIPS 2026 Spotlight",
-      "source": "conference",
-      "venue": "NeurIPS",
-      "presentation": "Spotlight",
-      "conference_year": 2026
-    },
-    {
       "id": "conf:icml:2026:66009",
       "title": "Copyright-Bench: Agentic Evaluation of Copyright Law Compliance",
       "abstract": "Large language model (LLM) agents increasingly perform commercial tasks that involve retrieving external content such as images and, where appropriate, reproducing that content. LLM agents should comply with the law, including the laws of copyright. Yet today we lack adequate tools to assess whether they do so. To that end, we introduce Copyright-Bench, a benchmark designed to evaluate copyright law compliance of LLM agents. Copyright-Bench is comprised of realistic commercial tasks---website development, merchandise design, and corporate content production---that involve agents selecting between freely licensed content (the use of which is legal) and copyrighted content (the use of which is illegal at least in this setting). Notably, the evaluation introduces prompt variations that simulate different levels of user intent and time pressure. Comparing state-of-the-art agents against a human baseline, we find that: (1) LLM agents take actions that violate copyright law despite the availability of lawful alternatives; and (2) violation rates increase in response to user intent and under simulated time pressure.",
@@ -3357,6 +3247,30 @@
       "journal_ref": "ICML 2026 Spotlight",
       "source": "conference",
       "venue": "ICML",
+      "presentation": "Spotlight",
+      "conference_year": 2026
+    },
+    {
+      "id": "conf:neurips:2026:152173",
+      "title": "Agent-ToM: Learning to Monitor Autonomous LLM Agents via Theory-of-Mind Reasoning",
+      "abstract": "Monitoring autonomous large language model (LLM) agents for covert malicious behavior (e.g., covertly pursuing a hidden malicious objective) is challenging due to delayed, context-dependent, and long-horizon attack patterns. In adversarial settings such as sabotage, agents may pursue hidden objectives while maintaining superficially benign behavior, making detection difficult even with full trajectory access. Prior monitoring approaches primarily improve monitor scaffolding or ensemble aggregation, but treat each trajectory independently and do not improve from prior monitoring experience. Moreover, standard reasoning methods explain observed behavior but do not explicitly reason about agent beliefs, intentions, and goal alignment required to distinguish benign task execution from covert deviation. We propose Agent-ToM, a learning-to-monitor framework grounded in Theory-of-Mind (ToM) reasoning for security analysis of autonomous agents. Agent-ToM performs structured full-trajectory analysis by inferring beliefs, step-level intent hypotheses with confidence, expected actions, and deviations from task-consistent behavioral baselines. At inference time, it employs a Reason-Verify-Refine pipeline to construct and validate monitoring decisions. At training time, Agent-ToM learns from prior monitoring episodes by distilling critique signals into a persistent semantic guardrail memory that accumulates monitoring strategies, enabling reusable belief- and intent-conditioned constraints to be applied across episodes. We evaluate Agent-ToM on adversarial agent monitoring benchmarks (SHADE-Arena and CUA-SHADE-Arena). Agent-ToM achieves strong precision-recall balance and outperforms state-of-the-art monitoring baselines, including ensemble methods, while using a single coherent reasoning pipeline. These results demonstrate that learning at the monitoring layer, combined with structured ToM reasoning and verification, provides an effective and deployable foundation for securing autonomous LLM agents.",
+      "authors": [
+        "Nesreen Ahmed",
+        "Nima Nafisi"
+      ],
+      "published": "2026-01-01T00:00:00Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "categories": [
+        "NeurIPS 2026",
+        "Spotlight"
+      ],
+      "primary_category": "NeurIPS 2026",
+      "abs_url": "https://neurips.cc/virtual/2026/poster/152173",
+      "pdf_url": "https://neurips.cc/virtual/2026/poster/152173",
+      "comment": "",
+      "journal_ref": "NeurIPS 2026 Spotlight",
+      "source": "conference",
+      "venue": "NeurIPS",
       "presentation": "Spotlight",
       "conference_year": 2026
     },
