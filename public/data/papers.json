@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "demo": false,
-  "generated_at": "2026-12-17T17:12:45.052268+00:00",
+  "generated_at": "2026-12-18T16:45:34.801941+00:00",
   "profile_updated_at": "2026-08-23",
   "content_language": "zh",
-  "source_count": 51,
-  "source_total": 51,
+  "source_count": 88,
+  "source_total": 88,
   "source_lookback_days": 1,
   "source_truncated": false,
-  "unseen_source_count": 51,
-  "previously_recommended_count": 610,
-  "eligible_count": 2,
+  "unseen_source_count": 88,
+  "previously_recommended_count": 613,
+  "eligible_count": 3,
   "feedback_count": 0,
   "topic_feedback": {
     "enabled": true,
-    "generated_at": "2026-12-17T17:12:45.052268+00:00",
+    "generated_at": "2026-12-18T16:45:34.801941+00:00",
     "feedback_records": 0,
     "latest_feedback_papers": 0,
     "labeled_papers": 0,
@@ -124,41 +124,31 @@
   "semantic_feedback_count": 0,
   "minimum_daily_target": 3,
   "minimum_daily_met": true,
-  "conference_supplement_count": 1,
-  "conference_eligible_count": 83,
-  "conference_pool_updated_at": "2026-12-16T20:15:44.490470+00:00",
-  "conference_source_status": {
-    "ICLR:2026": "ok:223",
-    "ICML:2026": "ok:742",
-    "NeurIPS:2026": "ok:81",
-    "ACL:2026": "ok:478",
-    "EMNLP:2026": "awaiting_verified_schedule",
-    "ICLR:2025": "ok:213",
-    "ICML:2025": "ok:344",
-    "NeurIPS:2025": "ok:808",
-    "EMNLP:2025": "awaiting_verified_schedule",
-    "ACL:2025": "awaiting_verified_schedule"
-  },
+  "conference_supplement_count": 0,
+  "conference_eligible_count": 0,
+  "conference_pool_updated_at": null,
+  "conference_source_status": {},
   "papers": [
     {
-      "id": "2612.27189",
-      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-      "abstract": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spanning eight model-benchmark settings. By varying the calibration pool while holding the trained model and test questions fixed, we isolate the effect of calibration exposure on empirical coverage. Across three MMLU splits with Qwen2.5-1.5B, two epochs of answer-letter supervision reduce coverage from 90.0% with reserved calibration examples to 59.1% with exposed examples at a nominal 90% target. Mean prediction set size decreases from 2.28 to 0.98 options, with 8.2% of prediction sets empty under exposed calibration. Even when only half of the calibration examples are exposed, coverage averages 81.1%. The magnitude of coverage degradation varies across models, supervision strategies, nonconformity scores, and random seeds. In a retrospective comparison, a cumulative score improves exposed coverage to 85.3% on the reference task while increasing mean prediction set size to 2.54. We further examine which examples lose coverage, why text-based membership scores can fail to detect these effects, and whether pre-exposure checkpoints can help estimate replacement calibration thresholds. An observational analysis of DBpedia-14 illustrates the difficulty of attributing undercoverage to historical training exposure. Our findings highlight the importance of calibration data provenance for reliable uncertainty quantification in language models, while leaving the prevalence and magnitude of incidental exposure unresolved.",
+      "id": "2612.29391",
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "abstract": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodynamic Language Models (TLMs) for pairwise (two-body) semantic specificity. Here we report codeTLM, coupling a frozen LLM (Qwen2.5-Coder-7B) with 40.2M trainable parameters (6.3M Global Pair Head, 6.3M Per-Test Head, and 27.6M Cross-Attention Decoder) trained in 99.8 GPU-hours by semantic mutational learning across 11,065 Python problems (verifier false-pass error <1%), 1.24M candidate programs, 78.2M single-token deep mutational scanning variants, and 12.9M combinatorial variants under cluster-disjoint splits. On held-out problems, codeTLM lifts same-generator pass-versus-fail accuracy from 56.8% (frozen cosine) and 50.3% (1-body log-likelihood ratio) to 65.2%, outperforming CLIP-, CLM-, JEPA-, and EBT-like objectives. Without execution (0.019 GPU-s/program), codeTLM lifts first-call solving from 20.0% to 56.2%, compounds top-5% enrichment 24.0-fold with two sample tests, prunes 43% of frontier LLM-judge calls without accuracy loss, and predicts single-token (AUROC 0.896) and multi-token (0.806) edit survival and broken tests (0.773). Trained on 6,222 problems, the decoder generates 95.1% non-copied solutions at 8.9-fold higher verified hits/GPU-s than Qwen-7B and scales without saturation, motivating a testable path toward frontier coding performance within ~$5 \\times 10^4$ GPU-hours.",
       "authors": [
-        "Renjitha Kulavil",
-        "Hari Prasad"
+        "Sai T. Reddy",
+        "Evangelos Stamkopoulos",
+        "Théo Schifferli",
+        "Thomas Bikias"
       ],
-      "published": "2026-12-16T18:51:33Z",
-      "updated": "2026-12-16T18:51:33Z",
+      "published": "2026-12-17T18:50:48Z",
+      "updated": "2026-12-17T18:50:48Z",
       "categories": [
-        "cs.CL",
         "cs.AI",
-        "cs.LG"
+        "q-bio.BM"
       ],
-      "primary_category": "cs.CL",
-      "abs_url": "https://arxiv.org/abs/2612.27189v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27189v1",
-      "comment": "25 pages, 3 figures, 7 tables",
+      "primary_category": "cs.AI",
+      "abs_url": "https://arxiv.org/abs/2612.29391v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29391v1",
+      "comment": "Complete 1-to-1 bilingual code/molecular manuscript (Supplementary File S3) and code: [https://github.com/Reddy-BIIE-ETHZ/codeTLM](https://github.com/Reddy-BIIE-ETHZ/codeTLM) ; weights and 91.1M-variant benchmark: [https://huggingface.co/SFM-BIIE-ETHZ](https://huggingface.co/SFM-BIIE-ETHZ)",
       "journal_ref": "",
       "source": "arxiv",
       "venue": "",
@@ -166,70 +156,152 @@
       "conference_year": null,
       "lane": "llm",
       "scope_matches": [
+        "large language model",
+        "large language models",
         "language model",
-        "language models"
+        "language models",
+        "llm"
+      ],
+      "topics": [
+        {
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
+          "status": "emerging",
+          "score": 0.4547,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "positive_unlabeled_learning",
+          "name": "Positive-unlabeled learning",
+          "status": "emerging",
+          "score": 0.4547,
+          "matched": [
+            "learning"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.5378,
+        "relevance": 0.4547,
+        "quality": 0.55,
+        "novelty": 0.8879,
+        "freshness": 0.8696,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "code available",
+        "quantitative results"
+      ],
+      "summary": {
+        "takeaway": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding.",
+        "problem": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding.",
+        "method": "Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodynamic Language Models (TLMs) for pairwise (two-body) semantic specificity.",
+        "evidence": "On held-out problems, codeTLM lifts same-generator pass-versus-fail accuracy from 56.8% (frozen cosine) and 50.3% (1-body log-likelihood ratio) to 65.2%, outperforming CLIP-, CLM-, JEPA-, and EBT-like objectives.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Trustworthy machine learning",
+        "matched": [
+          "learning"
+        ],
+        "lane": "llm"
+      }
+    },
+    {
+      "id": "2612.29148",
+      "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+      "abstract": "AI-assisted clinical decision support requires large language models (LLMs) to reason and make decisions as evidence accumulates, rather than merely predict final diagnoses. However, existing benchmarks rarely provide expert reasoning traces aligned with the evidence available at each stage, making it difficult to assess how models reason and adapt to new information. To address this gap, we introduce ClinTRACE, a longitudinal clinical reasoning benchmark built from live, multi-expert discussions of real-world cases. Unlike retrospective rationales, these discussions capture physicians' reasoning before subsequent findings are revealed, providing a direct reference for evaluating how clinical reasoning evolves over time. Using a physician co-designed taxonomy and an audited data-extraction pipeline, we structure these discussions into time-aligned trajectories that link available evidence to expert interpretations, hypothesis updates, and proposed actions. The dataset includes 1,464 public cases with 84,044 atomic reasoning steps, plus 184 non-public cases reserved for evaluation. We formulate five complementary tasks to evaluate longitudinal clinical reasoning, covering progressive diagnosis and reasoning, action planning, hypothesis tracking, evidence--hypothesis relation prediction, and clinical statement typing. Evaluation of 11 general-purpose and medical LLMs reveals a substantial gap between diagnostic accuracy and the ability to capture expert reasoning. The leading model achieves 76.7% top-5 diagnostic accuracy but only 33.3% reasoning comprehensiveness. Supervised fine-tuning improves selected longitudinal reasoning capabilities and shows promising transfer beyond ClinTRACE, with diagnostic gains on two external benchmarks.",
+      "authors": [
+        "Zhiwen You",
+        "Austin C. Rezigh",
+        "Zihui Yun",
+        "Alec B. Rezigh",
+        "Saman Nematollahi",
+        "Yue Guo"
+      ],
+      "published": "2026-12-17T17:04:41Z",
+      "updated": "2026-12-17T17:04:41Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "primary_category": "cs.CL",
+      "abs_url": "https://arxiv.org/abs/2612.29148v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29148v1",
+      "comment": "Accepted to ICLR 2027",
+      "journal_ref": "",
+      "source": "arxiv",
+      "venue": "",
+      "presentation": "",
+      "conference_year": null,
+      "lane": "llm",
+      "scope_matches": [
+        "large language model",
+        "large language models",
+        "language model",
+        "language models",
+        "llms"
       ],
       "topics": [
         {
           "id": "conformal_prediction",
           "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.8235,
+          "score": 0.3645,
           "matched": [
-            "Conformal prediction",
-            "uncertainty",
-            "conformal",
-            "prediction"
+            "prediction",
+            "evaluation"
           ]
         },
         {
           "id": "functional_time_series",
           "name": "Functional time series",
           "status": "emerging",
-          "score": 0.139,
+          "score": 0.1093,
           "matched": [
-            "analysis",
+            "time",
             "data"
-          ]
-        },
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.1283,
-          "matched": [
-            "reliable"
           ]
         },
         {
           "id": "time_series_inference",
           "name": "Time series inference",
           "status": "emerging",
-          "score": 0.118,
+          "score": 0.1093,
           "matched": [
+            "time",
             "data"
           ]
         }
       ],
       "scores": {
-        "total": 0.6962,
-        "relevance": 0.7123,
-        "quality": 0.54,
-        "novelty": 0.8184,
-        "freshness": 0.8669,
+        "total": 0.4507,
+        "relevance": 0.3353,
+        "quality": 0.52,
+        "novelty": 0.8578,
+        "freshness": 0.859,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
         "benchmark evaluation",
-        "experiments",
+        "dataset evidence",
         "quantitative results"
       ],
       "summary": {
-        "takeaway": "Conformal prediction is increasingly used to quantify uncertainty in language models.",
-        "problem": "Conformal prediction is increasingly used to quantify uncertainty in language models.",
-        "method": "Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning.",
-        "evidence": "We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spanning eight model-benchmark settings.",
+        "takeaway": "To address this gap, we introduce ClinTRACE, a longitudinal clinical reasoning benchmark built from live, multi-expert discussions of real-world cases.",
+        "problem": "AI-assisted clinical decision support requires large language models (LLMs) to reason and make decisions as evidence accumulates, rather than merely predict final diagnoses.",
+        "method": "To address this gap, we introduce ClinTRACE, a longitudinal clinical reasoning benchmark built from live, multi-expert discussions of real-world cases.",
+        "evidence": "The leading model achieves 76.7% top-5 diagnostic accuracy but only 33.3% reasoning comprehensiveness.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
         "why_for_you": "Matches your research profile: Conformal prediction, Functional time series.",
         "source": "abstract",
@@ -242,108 +314,90 @@
       "recommendation_reason": {
         "topic": "Conformal prediction",
         "matched": [
-          "Conformal prediction",
-          "uncertainty",
-          "conformal",
-          "prediction"
+          "prediction",
+          "evaluation"
         ],
         "lane": "llm"
       }
     },
     {
-      "id": "2612.27149",
-      "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
-      "abstract": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias the final count. In this work, we treat LLM annotations as biased pseudo-labels and apply prediction-powered inference (PPI) to correct the bias. The resulting label-efficient estimator uses a small set of expert labels ($\\sim$100 reports) to quantify and remove the LLM bias, returning a corpus-level statistic with a confidence interval whose coverage is guaranteed under a representativeness assumption. To our knowledge, this is the first published-case-report mining pipeline to combine out-of-sample calibrated LLM pseudo-labels with prediction-powered corpus-rate estimation. On two truth-known biomedical benchmarks, nominal 95% PPI intervals attain 0.91-0.96 empirical coverage and are on average 15-21% narrower than expert-only intervals. Adjusted Classify-and-Count attains comparable coverage but produces intervals 2.5-3 times wider, while naive pseudo-label counting has zero coverage under systematic prediction bias. Targeted stress tests show that cross-fitting prevents calibration leakage and that representative expert sampling is necessary for valid correction.",
+      "id": "2612.29372",
+      "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+      "abstract": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$. Entropy-calibrated schemes such as OpenAI's textGrain scale their watermark target with next-token uncertainty (entropy) while preserving the key-averaged distribution. Black-box robustness auditing asks whether replacing a bounded budget of words, without the generator, its tokenizer, the key, or detector queries, leaves a passage undetected ($p \\ge α$) while seeking to preserve meaning. Existing selectors include methods ranking words by token surprisal (the negative log-probability of the sampled token, which can be large even when entropy is small) and methods counting affected windows equally. We introduce Cascaded Window-Entropy Cover (CWEC). Because replacing one token can alter keyed lookups across up to $L+1$ positions, CWEC uses a small cross-family proxy model to estimate entropy and surprisal, greedily selects words maximizing newly covered proxy entropy minus a first-token surprisal penalty (discouraging edits to rare content words), and replaces them via an infilling model. Across 450 textGrain passages from three model families, a 20% word-selection budget leaves 75.1% undetected at $α=0.01$ with CWEC, versus 39.3% for random selection, 52.4% for surprisal-based selection, and 63.3% for unweighted window coverage at similar context-pair survival. Greedy CWEC closely matches the exact proxy optimum, retains higher embedding similarity than per-word entropy and surprisal baselines and unweighted coverage (while raising perplexity), and beats per-word baselines on green-list KGW and Gumbel-max watermarks on Mistral-7B.",
       "authors": [
-        "Jing Wang",
-        "Jie Shen",
-        "Amar Sra",
-        "Yiming Luo",
-        "Qiaomin Xie",
-        "Jeremy C. Weiss"
+        "Jun Yang"
       ],
-      "published": "2026-12-16T18:34:52Z",
-      "updated": "2026-12-16T18:34:52Z",
+      "published": "2026-12-17T18:47:03Z",
+      "updated": "2026-12-17T18:47:03Z",
       "categories": [
-        "cs.LG",
         "cs.CL",
-        "stat.ML"
+        "cs.CR",
+        "cs.LG"
       ],
-      "primary_category": "cs.LG",
-      "abs_url": "https://arxiv.org/abs/2612.27149v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.27149v1",
-      "comment": "11 pages. Accepted at the 2026 IEEE International Conference on Data Mining (ICDM 2026)",
-      "journal_ref": "ICDM 2026",
+      "primary_category": "cs.CL",
+      "abs_url": "https://arxiv.org/abs/2612.29372v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29372v1",
+      "comment": "27 pages, 4 figures, 8 tables",
+      "journal_ref": "",
       "source": "arxiv",
       "venue": "",
       "presentation": "",
       "conference_year": null,
       "lane": "llm",
       "scope_matches": [
-        "llm",
-        "llms"
+        "language model"
       ],
       "topics": [
+        {
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
+          "status": "emerging",
+          "score": 0.3208,
+          "matched": [
+            "auditing"
+          ]
+        },
         {
           "id": "conformal_prediction",
           "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.4702,
+          "score": 0.194,
           "matched": [
-            "prediction",
-            "interval"
+            "uncertainty"
           ]
         },
         {
-          "id": "time_series_inference",
-          "name": "Time series inference",
+          "id": "bandwidth_selection",
+          "name": "Bandwidth selection",
           "status": "emerging",
-          "score": 0.059,
+          "score": 0.1607,
           "matched": [
-            "inference",
-            "estimation"
-          ]
-        },
-        {
-          "id": "long_run_covariance_estimation",
-          "name": "Long-run covariance estimation",
-          "status": "emerging",
-          "score": 0.0324,
-          "matched": [
-            "estimation"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.0314,
-          "matched": [
-            "analysis"
+            "selection",
+            "window"
           ]
         }
       ],
       "scores": {
-        "total": 0.4944,
-        "relevance": 0.3944,
+        "total": 0.4488,
+        "relevance": 0.3276,
         "quality": 0.54,
-        "novelty": 0.867,
-        "freshness": 0.8653,
+        "novelty": 0.8441,
+        "freshness": 0.8692,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "benchmark evaluation",
-        "quantitative results",
-        "publication metadata"
+        "baseline comparison",
+        "formal bound",
+        "quantitative results"
       ],
       "summary": {
-        "takeaway": "Medical researchers rely heavily on case reports for tracking rare diseases.",
-        "problem": "Medical researchers rely heavily on case reports for tracking rare diseases.",
-        "method": "These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis.",
-        "evidence": "While LLMs can scale this process up, they make imperfect classifications that bias the final count.",
+        "takeaway": "We introduce Cascaded Window-Entropy Cover (CWEC).",
+        "problem": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$.",
+        "method": "We introduce Cascaded Window-Entropy Cover (CWEC).",
+        "evidence": "Black-box robustness auditing asks whether replacing a bounded budget of words, without the generator, its tokenizer, the key, or detector queries, leaves a passage undetected ($p \\ge α$) while seeking to preserve meaning.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction, Time series inference.",
+        "why_for_you": "Matches your research profile: Trustworthy machine learning, Conformal prediction.",
         "source": "abstract",
         "generated_by": "extractive",
         "language": "en",
@@ -352,90 +406,9 @@
       },
       "analysis_status": "pending",
       "recommendation_reason": {
-        "topic": "Conformal prediction",
+        "topic": "Trustworthy machine learning",
         "matched": [
-          "prediction",
-          "interval"
-        ],
-        "lane": "llm"
-      }
-    },
-    {
-      "id": "conf:acl:2026:3391-cl",
-      "title": "Evaluation Framework for Highlight Explanations of Context Utilisation in Language Models",
-      "abstract": "Context utilisation, the ability of Language Models (LMs) to incorporate relevant information from the provided context when generating responses, remains largely opaque to users, who cannot determine whether models draw from parametric memory or provided context, nor identify which specific context pieces inform the response. Highlight explanations (HEs) offer a natural solution as they can point to the exact context pieces and tokens that influenced model outputs. However, no existing work evaluates their effectiveness in accurately explaining context utilisation. We address this gap by introducing the first gold standard HE evaluation framework for context attribution, using controlled test cases with known ground-truth context usage, thereby avoiding the limitations of existing indirect proxy evaluations. To demonstrate the framework’s broad applicability, we evaluate four HE methods—three established techniques and MechLight, a mechanistic interpretability approach we adapt for this task—across four context scenarios, four datasets, and five LMs. Overall, we find that MechLight performs best across all context scenarios. However, our findings reveal systematic failures in all methods: explanation accuracy degrades significantly with context length, and all methods exhibit strong positional biases in multi-document settings. Surprisingly, widely used gradient-based methods provide little value for understanding context usage. These results challenge HEs’ utility in retrieval-augmented generation, factual verification, and other applications. Our framework provides the foundation for developing accurate context attribution methods.",
-      "authors": [
-        "Jingyi Sun",
-        "Pepa Atanasova",
-        "Sagnik Ray Choudhury",
-        "Sekh Mainul Islam",
-        "Isabelle Augenstein"
-      ],
-      "published": "2026-01-01T00:00:00Z",
-      "updated": "2026-01-01T00:00:00Z",
-      "categories": [
-        "ACL 2026",
-        "Oral"
-      ],
-      "primary_category": "ACL 2026",
-      "abs_url": "https://2026.aclweb.org/program/",
-      "pdf_url": "https://2026.aclweb.org/program/",
-      "comment": "",
-      "journal_ref": "ACL 2026 Oral",
-      "source": "conference",
-      "venue": "ACL",
-      "presentation": "Oral",
-      "conference_year": 2026,
-      "lane": "llm",
-      "scope_matches": [
-        "language model",
-        "language models"
-      ],
-      "topics": [
-        {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.4635,
-          "matched": [
-            "evaluation",
-            "evaluations"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.4962,
-        "relevance": 0.3708,
-        "quality": 0.61,
-        "novelty": 0.8322,
-        "freshness": 1.0,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "dataset evidence",
-        "publication metadata",
-        "conference oral"
-      ],
-      "summary": {
-        "takeaway": "Overall, we find that MechLight performs best across all context scenarios.",
-        "problem": "Context utilisation, the ability of Language Models (LMs) to incorporate relevant information from the provided context when generating responses, remains largely opaque to users, who cannot determine whether models draw from parametric memory or provided context, nor identify which specific context pieces inform the response.",
-        "method": "We address this gap by introducing the first gold standard HE evaluation framework for context attribution, using controlled test cases with known ground-truth context usage, thereby avoiding the limitations of existing indirect proxy evaluations.",
-        "evidence": "To demonstrate the framework’s broad applicability, we evaluate four HE methods—three established techniques and MechLight, a mechanistic interpretability approach we adapt for this task—across four context scenarios, four datasets, and five LMs.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Conformal prediction",
-        "matched": [
-          "evaluation",
-          "evaluations"
+          "auditing"
         ],
         "lane": "llm"
       }
