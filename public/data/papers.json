@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "demo": false,
-  "generated_at": "2026-12-21T20:13:32.616106+00:00",
+  "generated_at": "2026-12-22T17:57:46.121039+00:00",
   "profile_updated_at": "2026-08-23",
   "content_language": "zh",
-  "source_count": 474,
-  "source_total": 474,
-  "source_lookback_days": 4,
+  "source_count": 37,
+  "source_total": 37,
+  "source_lookback_days": 1,
   "source_truncated": false,
-  "unseen_source_count": 474,
-  "previously_recommended_count": 628,
-  "eligible_count": 18,
+  "unseen_source_count": 37,
+  "previously_recommended_count": 634,
+  "eligible_count": 1,
   "feedback_count": 0,
   "topic_feedback": {
     "enabled": true,
-    "generated_at": "2026-12-21T20:13:32.616106+00:00",
+    "generated_at": "2026-12-22T17:57:46.121039+00:00",
     "feedback_records": 0,
     "latest_feedback_papers": 0,
     "labeled_papers": 0,
@@ -124,143 +124,40 @@
   "semantic_feedback_count": 0,
   "minimum_daily_target": 3,
   "minimum_daily_met": true,
-  "conference_supplement_count": 0,
-  "conference_eligible_count": 0,
-  "conference_pool_updated_at": null,
-  "conference_source_status": {},
+  "conference_supplement_count": 2,
+  "conference_eligible_count": 82,
+  "conference_pool_updated_at": "2026-12-16T20:15:44.490470+00:00",
+  "conference_source_status": {
+    "ICLR:2026": "ok:223",
+    "ICML:2026": "ok:742",
+    "NeurIPS:2026": "ok:81",
+    "ACL:2026": "ok:478",
+    "EMNLP:2026": "awaiting_verified_schedule",
+    "ICLR:2025": "ok:213",
+    "ICML:2025": "ok:344",
+    "NeurIPS:2025": "ok:808",
+    "EMNLP:2025": "awaiting_verified_schedule",
+    "ACL:2025": "awaiting_verified_schedule"
+  },
   "papers": [
     {
-      "id": "2612.30771",
-      "title": "When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization",
-      "abstract": "Contrastive distillation from large language model teachers has emerged as an effective method for training small language models on dialogue summarization tasks. However, prior work has primarily evaluated this approach on encoder-decoder student models with fixed training resources, leaving its dependencies on training strategy and student architecture largely unexamined. We conduct an empirical investigation of LLM as teacher contrastive distillation along these two axes. First, we evaluate margin based contrastive learning across four resource configurations on BART-Base, applying pairwise Wilcoxon signed rank tests to assess statistical robustness. Second, we extend the comparison to a decoder only student (Qwen2.5-0.5B) under the canonical configuration. Our analysis reveals that the benefit of contrastive learning over standard finetuning is resource dependent: it emerges robustly only under sufficient data and training duration, where contrastive learning trades lexical overlap for semantic quality gains. The architectural extension reveals that the decoder only student exhibits differential sensitivity to contrastive objectives, margin variants achieve competitive performance on coherence, BERTScore, and consistency but do not yield the same broad improvements observed in the encoder-decoder model.",
+      "id": "2612.35501",
+      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "abstract": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent the computation of a pretrained transformer as a directed weighted graph. In this graph, nodes represent selected attention heads and feed-forward neurons, while edges represent their forward interactions. We begin by testing whether these computation graphs contain sufficient information to distinguish behavioral classes without access to the original input text. Across three datasets and multiple transformer backbones, our graph-based classifiers achieve strong performance. Importantly, the graph representation and GNN classifier enable us to analyze the structure underlying these predictions via GNN explainability techniques. Specifically, we extract sample-level explanation subgraphs, mine recurring class-discriminative motifs from these subgraphs, and convert these motifs into interpretable logical rules. Our results show that transformer component interactions contain structured behavioral information that can be represented as graphs and translated into compact and interpretable symbolic rules over Transformer components.",
       "authors": [
-        "Fadhlan Nazhif Azizy",
-        "Ahmad Rizki",
-        "Ayu Purwarianti",
-        "Muhammad Fadhil Amri",
-        "Ganjar Widiatmansyah",
-        "Evan Purnama"
+        "Homaira Huda Shomee",
+        "Dong Cao",
+        "Sourav Medya"
       ],
-      "published": "2026-12-18T13:40:52Z",
-      "updated": "2026-12-18T13:40:52Z",
+      "published": "2026-12-21T18:56:08Z",
+      "updated": "2026-12-21T18:56:08Z",
       "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "primary_category": "cs.CL",
-      "abs_url": "https://arxiv.org/abs/2612.30771v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30771v1",
-      "comment": "Accepted version of the paper published in the 2026 13th International Conference on Advanced Informatics: Concepts, Theory and Applications (ICAICTA), Kampar, Malaysia, Oct. 20-21, 2026. 6 pages, 2 figures, 5 tables. Code: https://github.com/buatanalan/SLMCSDialogueSumm",
-      "journal_ref": "2026 13th International Conference on Advanced Informatics: Concepts, Theory and Applications (ICAICTA), Kampar, Malaysia, 2026, pp. 1-6",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "large language model",
-        "language model",
-        "language models",
-        "llm"
-      ],
-      "topics": [
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.5257,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.5257,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.0993,
-          "matched": [
-            "analysis",
-            "data",
-            "dependent"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.0713,
-          "matched": [
-            "data",
-            "dependent"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.5878,
-        "relevance": 0.5456,
-        "quality": 0.61,
-        "novelty": 0.8457,
-        "freshness": 0.5325,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "code available",
-        "quantitative results",
-        "publication metadata"
-      ],
-      "summary": {
-        "takeaway": "Contrastive distillation from large language model teachers has emerged as an effective method for training small language models on dialogue summarization tasks.",
-        "problem": "Contrastive distillation from large language model teachers has emerged as an effective method for training small language models on dialogue summarization tasks.",
-        "method": "However, prior work has primarily evaluated this approach on encoder-decoder student models with fixed training resources, leaving its dependencies on training strategy and student architecture largely unexamined.",
-        "evidence": "The architectural extension reveals that the decoder only student exhibits differential sensitivity to contrastive objectives, margin variants achieve competitive performance on coherence, BERTScore, and consistency but do not yield the same broad improvements observed in the encoder-decoder model.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Trustworthy machine learning",
-        "matched": [
-          "learning"
-        ],
-        "lane": "llm"
-      }
-    },
-    {
-      "id": "2612.30147",
-      "title": "Credit-Guided Scaffolding for Reinforcement Learning of LLM Reasoning",
-      "abstract": "Reinforcement learning with verifiable rewards (RLVR) has become the dominant paradigm for eliciting sophisticated reasoning in large language models, but it often suffers from low sample efficiency when the initial policy struggles to explore high-reward trajectories: on the hardest problems -- those where the base policy rarely produces a correct rollout -- few positive trajectories are sampled, on-policy updates have little successful behavior to amplify, and the student effectively stops improving on the problems that most require improvement. We address this sample-efficiency bottleneck through scaffolding: during training we transiently expose the student to a portion of a stronger teacher's correct reasoning, and gradually withdraw that scaffolding so that the final stage of training is plain RL under the verifiable reward alone. The scaffolding restores a learning signal on problems where the verifiable reward by itself provides little, while the fading schedule ensures the converged policy is still trained against the verifiable objective. We call this framework Credit-Guided Scaffolding (CGS). On a constructed strict-difficulty subset of MATH, CGS reaches 15.37% test-hard accuracy -- +12.2 pp over outcome-only GRPO (3.17%), and +1.2 pp over SFT followed by outcome GRPO (14.21%).",
-      "authors": [
-        "Guangming Lu",
-        "Huimin Han",
-        "Cong Feng",
-        "Mengyin Lu",
-        "Yu Sun"
-      ],
-      "published": "2026-12-18T06:38:15Z",
-      "updated": "2026-12-18T06:38:15Z",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
+        "cs.LG"
       ],
       "primary_category": "cs.LG",
-      "abs_url": "https://arxiv.org/abs/2612.30147v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30147v1",
-      "comment": "",
+      "abs_url": "https://arxiv.org/abs/2612.35501v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35501v1",
+      "comment": "Accepted at ICLR 2027",
       "journal_ref": "",
       "source": "arxiv",
       "venue": "",
@@ -272,47 +169,47 @@
         "large language models",
         "language model",
         "language models",
-        "llm"
+        "llms"
       ],
       "topics": [
         {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
+          "id": "positive_unlabeled_learning",
+          "name": "Positive-unlabeled learning",
           "status": "emerging",
-          "score": 0.536,
+          "score": 0.3617,
           "matched": [
             "learning"
           ]
         },
         {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.536,
+          "score": 0.3616,
           "matched": [
             "learning"
           ]
         }
       ],
       "scores": {
-        "total": 0.5392,
-        "relevance": 0.536,
-        "quality": 0.41,
-        "novelty": 0.8423,
-        "freshness": 0.4905,
+        "total": 0.4394,
+        "relevance": 0.3617,
+        "quality": 0.37,
+        "novelty": 0.8718,
+        "freshness": 0.8629,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "quantitative results"
+        "dataset evidence"
       ],
       "summary": {
-        "takeaway": "Reinforcement learning with verifiable rewards (RLVR) has become the dominant paradigm for eliciting sophisticated reasoning in large language models, but it often suffers from low sample efficiency when the initial policy struggles to explore high-reward trajectories: on the hardest problems -- those where the base policy rarely produces a correct rollout -- few positive trajectories are sampled, on-policy updates have little successful behavior to amplify, and the student effectively stops improving on the problems that most require improvement.",
-        "problem": "Reinforcement learning with verifiable rewards (RLVR) has become the dominant paradigm for eliciting sophisticated reasoning in large language models, but it often suffers from low sample efficiency when the initial policy struggles to explore high-reward trajectories: on the hardest problems -- those where the base policy rarely produces a correct rollout -- few positive trajectories are sampled, on-policy updates have little successful behavior to amplify, and the student effectively stops improving on the problems that most require improvement.",
-        "method": "We call this framework Credit-Guided Scaffolding (CGS).",
-        "evidence": "The scaffolding restores a learning signal on problems where the verifiable reward by itself provides little, while the fading schedule ensures the converged policy is still trained against the verifiable objective.",
+        "takeaway": "To achieve this, we propose Graph2Rule, a framework to represent the computation of a pretrained transformer as a directed weighted graph.",
+        "problem": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons.",
+        "method": "To achieve this, we propose Graph2Rule, a framework to represent the computation of a pretrained transformer as a directed weighted graph.",
+        "evidence": "To achieve this, we propose Graph2Rule, a framework to represent the computation of a pretrained transformer as a directed weighted graph.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
+        "why_for_you": "Matches your research profile: Positive-unlabeled learning, Trustworthy machine learning.",
         "source": "abstract",
         "generated_by": "extractive",
         "language": "en",
@@ -321,7 +218,7 @@
       },
       "analysis_status": "pending",
       "recommendation_reason": {
-        "topic": "Trustworthy machine learning",
+        "topic": "Positive-unlabeled learning",
         "matched": [
           "learning"
         ],
@@ -329,49 +226,48 @@
       }
     },
     {
-      "id": "2612.30229",
-      "title": "The Cost of Comparing Coupled Generators for LLM-as-a-Judge Evaluation",
-      "abstract": "Pairwise evaluation of language models consumes resources both to generate responses and to judge their quality. Coupled sampling offers a way to reduce this cost by sharing randomness across generators. We study how to use this shared randomness to estimate the independent-output win probability at a target precision. Our approach compares outputs across independent coupled pairs. When both pairs contain matching responses, symmetry determines the average comparison score and the judgment is skipped. We combine this construction with adaptive stopping and characterize its generation and judgment costs in terms of the probability that coupled outputs differ. The analysis reveals a linear dependence for generation and a quadratic dependence for judgment when the error tolerance is small relative to this probability. Lower bounds establish both dependencies on the same instances. On E2E and CommonGen, the proposed method uses up to 59% fewer generated responses and 89% fewer distinct judgments than the best independent baselines at the same target precision.",
+      "id": "conf:acl:2026:146-srw",
+      "title": "The Silence of the Facts: Popularity as a Barrier to Machine Unlearning",
+      "abstract": "Machine Unlearning is a valuable ability of LLMs, enabling the removal of unsafe, outdated, or private information. Existing unlearning methods, however, are often evaluated under the assumption that all facts are equally challenging to forget. Controllable knowledge removal is essential for reliable NLP systems. In this paper, we investigate whether fact popularity influences the efficiency of LLM unlearning. To answer this question, we build **UNLamb** benchmark designed to systematically investigate this relationship. It consists of 11.6k question-answer pairs derived from real-world knowledge in Wikidata, explicitly partitioned into rare and popular facts. Using this benchmark, we perform a comprehensive evaluation of state-of-the-art unlearning algorithms on a set of models of different sizes. We conduct a comprehensive analysis of four unlearning methods across three validation sets and two LLMs. We show that larger models struggle more to forget popular entities, often damaging related knowledge in the process. In contrast, it is much easier to remove rare facts without side effects.",
       "authors": [
-        "Dongsheng Luo",
-        "Wei Cheng"
+        "Anna Borisiuk; Andrey Savchenko; Alexander Panchenko; Elena Tutubalina"
       ],
-      "published": "2026-12-18T07:39:13Z",
-      "updated": "2026-12-18T07:39:13Z",
+      "published": "2026-01-01T00:00:00Z",
+      "updated": "2026-01-01T00:00:00Z",
       "categories": [
-        "cs.LG",
-        "cs.CL"
+        "ACL 2026",
+        "Oral"
       ],
-      "primary_category": "cs.LG",
-      "abs_url": "https://arxiv.org/abs/2612.30229v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30229v1",
-      "comment": "Accepted to ICLR 2027. 24 pages, 2 figures",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
+      "primary_category": "ACL 2026",
+      "abs_url": "https://2026.aclweb.org/program/",
+      "pdf_url": "https://2026.aclweb.org/program/",
+      "comment": "",
+      "journal_ref": "ACL 2026 Oral",
+      "source": "conference",
+      "venue": "ACL",
+      "presentation": "Oral",
+      "conference_year": 2026,
       "lane": "llm",
       "scope_matches": [
-        "language model",
-        "language models",
-        "llm"
+        "llm",
+        "llms"
       ],
       "topics": [
         {
           "id": "trustworthy_machine_learning",
           "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.5104,
+          "score": 0.3809,
           "matched": [
-            "llm-as-a-judge"
+            "machine",
+            "reliable"
           ]
         },
         {
           "id": "conformal_prediction",
           "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.3932,
+          "score": 0.1047,
           "matched": [
             "evaluation"
           ]
@@ -380,40 +276,32 @@
           "id": "functional_time_series",
           "name": "Functional time series",
           "status": "emerging",
-          "score": 0.0385,
+          "score": 0.0314,
           "matched": [
             "analysis"
-          ]
-        },
-        {
-          "id": "bandwidth_selection",
-          "name": "Bandwidth selection",
-          "status": "emerging",
-          "score": 0.0385,
-          "matched": [
-            "adaptive"
           ]
         }
       ],
       "scores": {
-        "total": 0.5416,
-        "relevance": 0.4947,
-        "quality": 0.54,
-        "novelty": 0.8729,
-        "freshness": 0.4966,
+        "total": 0.4924,
+        "relevance": 0.3319,
+        "quality": 0.72,
+        "novelty": 0.8266,
+        "freshness": 1.0,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "baseline comparison",
-        "formal bound",
-        "quantitative results"
+        "benchmark evaluation",
+        "quantitative results",
+        "publication metadata",
+        "conference oral"
       ],
       "summary": {
-        "takeaway": "Pairwise evaluation of language models consumes resources both to generate responses and to judge their quality.",
-        "problem": "Pairwise evaluation of language models consumes resources both to generate responses and to judge their quality.",
-        "method": "Coupled sampling offers a way to reduce this cost by sharing randomness across generators.",
-        "evidence": "We study how to use this shared randomness to estimate the independent-output win probability at a target precision.",
+        "takeaway": "We show that larger models struggle more to forget popular entities, often damaging related knowledge in the process.",
+        "problem": "Machine Unlearning is a valuable ability of LLMs, enabling the removal of unsafe, outdated, or private information.",
+        "method": "Using this benchmark, we perform a comprehensive evaluation of state-of-the-art unlearning algorithms on a set of models of different sizes.",
+        "evidence": "Controllable knowledge removal is essential for reliable NLP systems.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
         "why_for_you": "Matches your research profile: Trustworthy machine learning, Conformal prediction.",
         "source": "abstract",
@@ -426,97 +314,118 @@
       "recommendation_reason": {
         "topic": "Trustworthy machine learning",
         "matched": [
-          "llm-as-a-judge"
+          "machine",
+          "reliable"
         ],
         "lane": "llm"
       }
     },
     {
-      "id": "2612.30534",
-      "title": "When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques",
-      "abstract": "Alarm-based prescriptive process monitoring techniques augment process-aware information systems with proactive decision support. They raise alarms during ongoing process executions that in turn may trigger process adaptations to prevent or mitigate undesirable outcomes. To balance alarm earliness and prediction accuracy, existing techniques resort to machine learning (ML), which, however, introduces training, calibration, validation, and inference overhead. Adopting the \"Keep It Simple, Stupid\" (KISS) principle, we experimentally investigate how simple heuristics compare to ML. To this end, we compare three heuristic techniques against five ML-based techniques spanning three ML paradigms (supervised learning, reinforcement learning, and three zero-shot LLMs) in terms of their process execution costs. We run 32 experimental configurations spanning four public event logs, two types of prediction models, and four different cost scenarios, evaluating 28,000 cases per technique. We find that explicit cost-awareness plays a more decisive role than ML complexity: in asymmetric pairings, cost-aware techniques strongly outperform their cost-agnostic counterparts regardless of whether they use heuristics or ML. Once both sides incorporate cost parameters, a simple expected-cost heuristic achieves near-parity with cost-aware ML. Overall, simple heuristics match or outperform ML in 52.9\\% of pairwise comparisons, with 80.6\\% of the heuristic wins occurring against cost-agnostic ML techniques. Based on these findings, we derive a set of engineering recommendations for alarm-based prescriptive process monitoring.",
+      "id": "conf:icml:2026:71169",
+      "title": "Prescriptive Scaling Reveals the Evolution of Language Model Capabilities",
+      "abstract": "Machine learning model performance arises from competition and application. For deployment, we consider the prescriptive scaling laws: given a pre-training compute budget, what downstream accuracy is attainable with contemporary post-training practice, and how stable is that mapping as the field evolves? Using large-scale observational evaluations with 5k observational and 2k newly sampled data on model performance, we estimate capability boundaries—high conditional quantiles of benchmark scores as a function of log pre-training FLOPs, via smoothed quantile regression with a monotone, saturating sigmoid parameterization. We validate the temporal reliability by fitting on earlier model generations and evaluating on later releases. Across various tasks, the estimated boundaries are mostly stable, with the exception of math reasoning that exhibits a consistently advancing boundary over time. We then extend our approach to analyze task-dependent saturation and to probe contamination-related shifts on math reasoning tasks. Finally, we introduce an efficient algorithm that recovers near-full-data frontiers using roughly 20% of evaluation budget. Together, our work releases the Proteus-2k, the latest model performance evaluation dataset, and introduces a practical methodology for translating compute budgets into reliable performance expectations and for monitoring when capability boundaries move.",
       "authors": [
-        "Andreas Metzger",
-        "Vincent Dennis Judyanto"
+        "Hanlin Zhang",
+        "Jikai Jin",
+        "Vasilis Syrgkanis",
+        "Sham Kakade"
       ],
-      "published": "2026-12-18T11:20:29Z",
-      "updated": "2026-12-18T11:20:29Z",
+      "published": "2026-01-01T00:00:00Z",
+      "updated": "2026-01-01T00:00:00Z",
       "categories": [
-        "cs.LG",
-        "cs.SE"
+        "ICML 2026",
+        "Oral"
       ],
-      "primary_category": "cs.LG",
-      "abs_url": "https://arxiv.org/abs/2612.30534v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30534v1",
+      "primary_category": "ICML 2026",
+      "abs_url": "https://icml.cc/virtual/2026/oral/71169",
+      "pdf_url": "https://icml.cc/virtual/2026/oral/71169",
       "comment": "",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
+      "journal_ref": "ICML 2026 Oral",
+      "source": "conference",
+      "venue": "ICML",
+      "presentation": "Oral",
+      "conference_year": 2026,
       "lane": "llm",
       "scope_matches": [
-        "llms"
+        "language model"
       ],
       "topics": [
         {
           "id": "trustworthy_machine_learning",
           "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.494,
+          "score": 0.2756,
           "matched": [
             "learning",
-            "machine"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.3805,
-          "matched": [
-            "learning"
+            "machine",
+            "reliable"
           ]
         },
         {
           "id": "conformal_prediction",
           "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.1747,
+          "score": 0.2701,
           "matched": [
-            "prediction"
+            "evaluation",
+            "evaluations"
+          ]
+        },
+        {
+          "id": "positive_unlabeled_learning",
+          "name": "Positive-unlabeled learning",
+          "status": "emerging",
+          "score": 0.1085,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "functional_time_series",
+          "name": "Functional time series",
+          "status": "emerging",
+          "score": 0.1012,
+          "matched": [
+            "time",
+            "data",
+            "dependent"
           ]
         },
         {
           "id": "time_series_inference",
           "name": "Time series inference",
           "status": "emerging",
-          "score": 0.0288,
+          "score": 0.1012,
           "matched": [
-            "inference"
+            "time",
+            "data",
+            "dependent"
           ]
         }
       ],
       "scores": {
-        "total": 0.5337,
-        "relevance": 0.5062,
-        "quality": 0.47,
-        "novelty": 0.847,
-        "freshness": 0.5185,
+        "total": 0.4883,
+        "relevance": 0.2962,
+        "quality": 0.82,
+        "novelty": 0.8178,
+        "freshness": 1.0,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "experiments",
-        "quantitative results"
+        "benchmark evaluation",
+        "formal bound",
+        "dataset evidence",
+        "quantitative results",
+        "publication metadata"
       ],
       "summary": {
-        "takeaway": "We find that explicit cost-awareness plays a more decisive role than ML complexity: in asymmetric pairings, cost-aware techniques strongly outperform their cost-agnostic counterparts regardless of whether they use heuristics or ML.",
-        "problem": "Alarm-based prescriptive process monitoring techniques augment process-aware information systems with proactive decision support.",
-        "method": "They raise alarms during ongoing process executions that in turn may trigger process adaptations to prevent or mitigate undesirable outcomes.",
-        "evidence": "Adopting the \"Keep It Simple, Stupid\" (KISS) principle, we experimentally investigate how simple heuristics compare to ML.",
+        "takeaway": "Finally, we introduce an efficient algorithm that recovers near-full-data frontiers using roughly 20% of evaluation budget.",
+        "problem": "Machine learning model performance arises from competition and application.",
+        "method": "Finally, we introduce an efficient algorithm that recovers near-full-data frontiers using roughly 20% of evaluation budget.",
+        "evidence": "Using large-scale observational evaluations with 5k observational and 2k newly sampled data on model performance, we estimate capability boundaries—high conditional quantiles of benchmark scores as a function of log pre-training FLOPs, via smoothed quantile regression with a monotone, saturating sigmoid parameterization.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
+        "why_for_you": "Matches your research profile: Trustworthy machine learning, Conformal prediction.",
         "source": "abstract",
         "generated_by": "extractive",
         "language": "en",
@@ -528,224 +437,8 @@
         "topic": "Trustworthy machine learning",
         "matched": [
           "learning",
-          "machine"
-        ],
-        "lane": "llm"
-      }
-    },
-    {
-      "id": "2612.30579",
-      "title": "Learning the Optimized Transformer Structure from Generalized Residual Constrained Training",
-      "abstract": "Large language models (LLMs) are conventionally trained with a fixed, dense architecture, forcing the entire model to be optimized throughout training despite substantial structural redundancy. Post-training pruning streamlines the model structure for deployment efficiency, but it does not mitigate the training-time costs. In this paper, we propose Generalized Residual Constrained Training (GRCT), a rate-distortion training paradigm built on residual modeling that jointly optimizes task performance and model structure. By optimizing the residual constraints, GRCT directly learns an adaptive model structure during training, reducing training costs as the structure contracts and ultimately yielding a deployable compact model without an extra pruning and recovery stage. In extensive experiments, GRCT outperforms all pruning baselines at the same or higher pruning rates. Compared with the dense model, GRCT even achieves 93.8% of layer pruning while improving accuracy by 1.50 percentage points. Moreover, GRCT speeds up training and inference by up to $1.53\\times$ and $4.06\\times$, with memory savings of 41.1% and 66.0% on a representative task, substantially improving time and memory efficiency of both training and inference. GRCT shifts the focus of compression research from the final model to the entire training trajectory, providing a unified path toward structure learning for modern LLMs.",
-      "authors": [
-        "Jun Wu",
-        "Jie Wang",
-        "Gene Wen",
-        "Yuxing Han"
-      ],
-      "published": "2026-12-18T11:56:06Z",
-      "updated": "2026-12-18T11:56:06Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.30579v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.30579v1",
-      "comment": "First submitted to ICLR 2027 on September 18, 2026 (https://openreview.net/forum?id=jVNW9uXxLg)",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "large language model",
-        "large language models",
-        "language model",
-        "language models",
-        "llms"
-      ],
-      "topics": [
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.4559,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.4559,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.1438,
-          "matched": [
-            "inference",
-            "time"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.0835,
-          "matched": [
-            "time"
-          ]
-        },
-        {
-          "id": "bandwidth_selection",
-          "name": "Bandwidth selection",
-          "status": "emerging",
-          "score": 0.0442,
-          "matched": [
-            "adaptive"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.5339,
-        "relevance": 0.4847,
-        "quality": 0.54,
-        "novelty": 0.8476,
-        "freshness": 0.5221,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "baseline comparison",
-        "experiments",
-        "quantitative results"
-      ],
-      "summary": {
-        "takeaway": "In this paper, we propose Generalized Residual Constrained Training (GRCT), a rate-distortion training paradigm built on residual modeling that jointly optimizes task performance and model structure.",
-        "problem": "Large language models (LLMs) are conventionally trained with a fixed, dense architecture, forcing the entire model to be optimized throughout training despite substantial structural redundancy.",
-        "method": "In this paper, we propose Generalized Residual Constrained Training (GRCT), a rate-distortion training paradigm built on residual modeling that jointly optimizes task performance and model structure.",
-        "evidence": "In extensive experiments, GRCT outperforms all pruning baselines at the same or higher pruning rates.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Trustworthy machine learning",
-        "matched": [
-          "learning"
-        ],
-        "lane": "llm"
-      }
-    },
-    {
-      "id": "2612.29901",
-      "title": "Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization",
-      "abstract": "Reinforcement learning (RL) plays an increasingly critical role in modern artificial intelligence, including decision-making tasks and large language model (LLM) training. In RL, the reward function determines what behavior the policy is optimized to learn. In practice, different candidate rewards can lead to substantially different policy performance, making \\emph{reward evaluation} crucial for selecting rewards that effectively guide policy optimization. However, evaluating candidate rewards often requires training a separate policy for each candidate, resulting in substantial computational cost and making reward evaluation a major bottleneck. To address this challenge, we reframe reward evaluation as a \\emph{simulation optimization} problem in operations research, which studies efficient selection under limited budgets. Under this formulation, reward evaluation is cast as a sequential budget allocation problem. We then propose \\emph{Fast Reward Evaluation} by adapting Optimal Computing Budget Allocation (OCBA), a representative simulation optimization method, to guide the allocation of training budget across candidate reward functions. Empirical results on sparse-reward RL, automatic reward generation, and LLM reasoning tasks demonstrate that evaluation efficiency is significantly improved, and that high-quality reward functions are more reliably identified under the same computational budget.",
-      "authors": [
-        "Haosheng Chen",
-        "Junkai Zhao",
-        "Yun Hua",
-        "Xiangfeng Wang",
-        "Jun Luo"
-      ],
-      "published": "2026-12-18T02:28:17Z",
-      "updated": "2026-12-18T02:28:17Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.29901v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.29901v1",
-      "comment": "",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "large language model",
-        "language model",
-        "llm"
-      ],
-      "topics": [
-        {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.4753,
-          "matched": [
-            "evaluation"
-          ]
-        },
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.3602,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.3602,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "bandwidth_selection",
-          "name": "Bandwidth selection",
-          "status": "emerging",
-          "score": 0.0364,
-          "matched": [
-            "selection"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.5155,
-        "relevance": 0.5243,
-        "quality": 0.33,
-        "novelty": 0.8541,
-        "freshness": 0.4657,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [],
-      "summary": {
-        "takeaway": "Reinforcement learning (RL) plays an increasingly critical role in modern artificial intelligence, including decision-making tasks and large language model (LLM) training.",
-        "problem": "Reinforcement learning (RL) plays an increasingly critical role in modern artificial intelligence, including decision-making tasks and large language model (LLM) training.",
-        "method": "In RL, the reward function determines what behavior the policy is optimized to learn.",
-        "evidence": "Empirical results on sparse-reward RL, automatic reward generation, and LLM reasoning tasks demonstrate that evaluation efficiency is significantly improved, and that high-quality reward functions are more reliably identified under the same computational budget.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction, Trustworthy machine learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Conformal prediction",
-        "matched": [
-          "evaluation"
+          "machine",
+          "reliable"
         ],
         "lane": "llm"
       }
