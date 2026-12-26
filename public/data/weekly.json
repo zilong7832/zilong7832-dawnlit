@@ -1,6 +1,222 @@
 {
-  "generated_at": "2026-12-25T17:43:07.435045+00:00",
+  "generated_at": "2026-12-26T16:50:45.723518+00:00",
   "papers": [
+    {
+      "id": "2612.40958",
+      "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
+      "abstract": "Large language models (LLMs) must continually acquire new capabilities during post-training without eroding prior ones. However, current continual learning benchmarks often rely on limited training data and narrow task formulations, leaving the post-training dynamics of complex capabilities poorly understood. To bridge this gap, we introduce \\textbf{CoLES}, a continual learning evaluation suite spanning six heterogeneous tasks with 520K curated training examples. Building on CoLES, we investigate forgetting and plasticity across four LLMs, evaluating both classical continual learning methods and modern post-training paradigms. Our experiments yield four main findings: (i) shared LoRA learns less and forgets more than full fine-tuning; (ii) sequential full fine-tuning can yield positive backward transfer and outperform joint training by 1.31 points on Qwen3-4B; (iii) \\emph{format hijacking} can mask retained capabilities, causing apparent forgetting without knowledge loss; and (iv) our proposed update-free, length-normalized gradient-based metric for task-specific plasticity exhibits an overall negative correlation with task performance.",
+      "authors": [
+        "Peng Mi",
+        "Zhaoqing Wang",
+        "Enneng Yang",
+        "Li Shen",
+        "Tongliang Liu"
+      ],
+      "published": "2026-12-24T13:17:20Z",
+      "updated": "2026-12-24T13:17:20Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "primary_category": "cs.LG",
+      "abs_url": "https://arxiv.org/abs/2612.40958v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40958v1",
+      "comment": "",
+      "journal_ref": "",
+      "source": "arxiv",
+      "venue": "",
+      "presentation": "",
+      "conference_year": null,
+      "lane": "llm",
+      "scope_matches": [
+        "large language model",
+        "large language models",
+        "language model",
+        "language models",
+        "llm"
+      ],
+      "topics": [
+        {
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
+          "status": "emerging",
+          "score": 0.6045,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "positive_unlabeled_learning",
+          "name": "Positive-unlabeled learning",
+          "status": "emerging",
+          "score": 0.6045,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
+          "status": "emerging",
+          "score": 0.4519,
+          "matched": [
+            "evaluation"
+          ]
+        },
+        {
+          "id": "functional_time_series",
+          "name": "Functional time series",
+          "status": "emerging",
+          "score": 0.0442,
+          "matched": [
+            "data"
+          ]
+        },
+        {
+          "id": "time_series_inference",
+          "name": "Time series inference",
+          "status": "emerging",
+          "score": 0.0442,
+          "matched": [
+            "data"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.6737,
+        "relevance": 0.6836,
+        "quality": 0.54,
+        "novelty": 0.8668,
+        "freshness": 0.6931,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "benchmark evaluation",
+        "experiments",
+        "quantitative results"
+      ],
+      "summary": {
+        "takeaway": "To bridge this gap, we introduce \\textbf{CoLES}, a continual learning evaluation suite spanning six heterogeneous tasks with 520K curated training examples.",
+        "problem": "Large language models (LLMs) must continually acquire new capabilities during post-training without eroding prior ones.",
+        "method": "To bridge this gap, we introduce \\textbf{CoLES}, a continual learning evaluation suite spanning six heterogeneous tasks with 520K curated training examples.",
+        "evidence": "Our experiments yield four main findings: (i) shared LoRA learns less and forgets more than full fine-tuning; (ii) sequential full fine-tuning can yield positive backward transfer and outperform joint training by 1.31 points on Qwen3-4B; (iii) \\emph{format hijacking} can mask retained capabilities, causing apparent forgetting without knowledge loss; and (iv) our proposed update-free, length-normalized gradient-based metric for task-specific plasticity exhibits an overall negative correlation with task performance.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Trustworthy machine learning",
+        "matched": [
+          "learning"
+        ],
+        "lane": "llm"
+      },
+      "recommended_at": "2026-12-26T16:50:45.723518+00:00"
+    },
+    {
+      "id": "2612.40478",
+      "title": "Does the Denoising Trajectory Reveal the Source of Uncertainty in Diffusion Language Models?",
+      "abstract": "For a large language model, the source of uncertainty determines the appropriate response. An ambiguous prompt calls for a clarifying question, whereas missing knowledge calls for retrieval or abstention. In autoregressive generation, the model decides one token at a time. During a single generation we therefore observe only the distribution over the next position, conditioned on a prefix that is already set. Whether the uncertainty stems from many valid answers or from missing knowledge only becomes visible across repeated generations. Diffusion large language models instead generate a distribution over all positions at every denoising step from a single generation. We ask whether this denoising trajectory reveals the source of uncertainty, and make three contributions. First, we construct source-of-uncertainty-labels (SOUL), a benchmark of 16,224 prompts from seven corpora and an authored set, labeled according to established definitions of four sources of uncertainty. Second, we show that the denoising trajectory contains source-specific information across four diffusion language models. Statistical signals summarizing the trajectory identify the source of a prompt well above chance, and outperform the same signals from tokenizer-matched autoregressive models by 0.08-0.22 F1 on task underspecification. This information persists when corpus and answer length are controlled, and it transfers to corpora held out from training. Third, we show that a convolutional probe on the full position-by-denoising-time trajectory performs within 0.03 F1 of statistical signals, indicating that the information relevant to the source is largely captured by simple, interpretable properties of the denoising process. Because these distinctions are available from the generation a model already produces, they offer a first signal for deciding when a system should ask, abstain, or answer.",
+      "authors": [
+        "Simeon Allmendinger",
+        "Lars Böcking",
+        "Benedikt Hahn",
+        "Céline Marquet",
+        "Niklas Kühl"
+      ],
+      "published": "2026-12-24T07:27:01Z",
+      "updated": "2026-12-24T07:27:01Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.AI",
+      "abs_url": "https://arxiv.org/abs/2612.40478v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40478v1",
+      "comment": "Accepted at ICLR 2027",
+      "journal_ref": "",
+      "source": "arxiv",
+      "venue": "",
+      "presentation": "",
+      "conference_year": null,
+      "lane": "llm",
+      "scope_matches": [
+        "large language model",
+        "large language models",
+        "language model",
+        "language models"
+      ],
+      "topics": [
+        {
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
+          "status": "emerging",
+          "score": 0.8413,
+          "matched": [
+            "uncertainty"
+          ]
+        },
+        {
+          "id": "functional_time_series",
+          "name": "Functional time series",
+          "status": "emerging",
+          "score": 0.0831,
+          "matched": [
+            "time"
+          ]
+        },
+        {
+          "id": "time_series_inference",
+          "name": "Time series inference",
+          "status": "emerging",
+          "score": 0.0831,
+          "matched": [
+            "time"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.6711,
+        "relevance": 0.7063,
+        "quality": 0.48,
+        "novelty": 0.8311,
+        "freshness": 0.6584,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "benchmark evaluation",
+        "quantitative results"
+      ],
+      "summary": {
+        "takeaway": "Second, we show that the denoising trajectory contains source-specific information across four diffusion language models.",
+        "problem": "For a large language model, the source of uncertainty determines the appropriate response.",
+        "method": "An ambiguous prompt calls for a clarifying question, whereas missing knowledge calls for retrieval or abstention.",
+        "evidence": "Statistical signals summarizing the trajectory identify the source of a prompt well above chance, and outperform the same signals from tokenizer-matched autoregressive models by 0.08-0.22 F1 on task underspecification.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Functional time series.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Conformal prediction",
+        "matched": [
+          "uncertainty"
+        ],
+        "lane": "llm"
+      },
+      "recommended_at": "2026-12-26T16:50:45.723518+00:00"
+    },
     {
       "id": "2612.37656",
       "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
@@ -79,25 +295,131 @@
       "recommended_at": "2026-12-23T17:53:17.486748+00:00"
     },
     {
-      "id": "2612.28533",
-      "title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
-      "abstract": "Recent advances in large language models (LLMs) have generated significant interest in their application to medical question answering (QA), particularly for open-ended, patient-facing scenarios. However, existing evaluation approaches for medical QA often rely on narrow benchmark datasets and limited automatic metrics that fail to assess critical aspects of model responses, including reasoning quality, factual correctness, and uncertainty. This paper presents a comprehensive benchmarking and evaluation framework for assessing LLM performance in open-ended medication-related QA. To support this evaluation, we introduce MedicineQuAD, a benchmark dataset comprising 17,592 open-ended QA pairs derived from official medication information published by the Therapeutic Goods Administration (TGA). The dataset covers 1,466 unique medications and includes six standardized patient-oriented questions with both short and long expert reference answers. Using this benchmark, we evaluate 16 widely used LLMs spanning both decoder-only and encoder-decoder architectures under a standardized zero-shot prompting setting. Model outputs are assessed using 14 complementary lexical and semantic evaluation metrics designed to capture multiple dimensions of answer quality. Experimental results show that although modern LLMs can generate fluent responses, many models still exhibit limitations in domain specificity, factual consistency, and safety-critical reasoning. These findings highlight the importance of rigorous benchmarking frameworks and domain-grounded evaluation methodologies for the safe deployment of LLM-based systems in healthcare information applications.",
+      "id": "2612.41272",
+      "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+      "abstract": "Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints. To bridge this gap, this study targets zero-shot urban traffic state inference for unseen nodes lacking detector deployment by proposing a Semantically-guided Dynamic Metric Learning (SDML) framework. Unlike existing methods tied to spatial proximity, SDML constructs a Large Language Model (LLM)-augmented Knowledge Graph (KG) to model traffic nodes as semantic entities within the heterogeneous contexts shaping urban traffic dynamics. It synergizes structured KG representation with the powerful semantic reasoning of LLMs, yielding semantic embeddings as node priors through KG embedding techniques. Building upon these priors, SDML develops a dynamic metric learning model that characterizes traffic state similarities between nodes within a latent metric space. To capture time-varying traffic state correlations among nodes, this model extends conventional metric learning by conditioning learned metrics on temporal contexts, enabling dynamic similarity quantification. The similarity-based formulation inherits the strong generalization capability of metric learning, while achieving remarkable superiority in computational complexity, inference efficiency and model interpretability. Validation on real-world traffic flow and parking datasets demonstrates that SDML outperforms state-of-the-art baselines, including LLM-based approaches. Furthermore, its lightweight design enables millisecond-level inference at low computational cost, especially compared with methods that require LLMs at inference time.",
       "authors": [
-        "Ella Zarandi",
-        "Rishant Sharma",
-        "Alireza Orouji",
-        "Bahadorreza Ofoghi"
+        "Guilong Li",
+        "Qionghua Liao",
+        "Junlin He",
+        "Hanyu Sun",
+        "Zihan Wan",
+        "Wei Ma"
       ],
-      "published": "2026-12-17T12:25:51Z",
-      "updated": "2026-12-17T12:25:51Z",
+      "published": "2026-12-24T17:09:50Z",
+      "updated": "2026-12-24T17:09:50Z",
       "categories": [
-        "cs.CL",
-        "cs.AI"
+        "cs.LG"
       ],
-      "primary_category": "cs.CL",
-      "abs_url": "https://arxiv.org/abs/2612.28533v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.28533v1",
-      "comment": "31 pages",
+      "primary_category": "cs.LG",
+      "abs_url": "https://arxiv.org/abs/2612.41272v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41272v1",
+      "comment": "",
+      "journal_ref": "",
+      "source": "arxiv",
+      "venue": "",
+      "presentation": "",
+      "conference_year": null,
+      "lane": "llm",
+      "scope_matches": [
+        "large language model",
+        "language model",
+        "llm",
+        "llms"
+      ],
+      "topics": [
+        {
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
+          "status": "emerging",
+          "score": 0.5737,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "positive_unlabeled_learning",
+          "name": "Positive-unlabeled learning",
+          "status": "emerging",
+          "score": 0.5737,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "time_series_inference",
+          "name": "Time series inference",
+          "status": "emerging",
+          "score": 0.2034,
+          "matched": [
+            "inference",
+            "time"
+          ]
+        },
+        {
+          "id": "functional_time_series",
+          "name": "Functional time series",
+          "status": "emerging",
+          "score": 0.079,
+          "matched": [
+            "time"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.6103,
+        "relevance": 0.6144,
+        "quality": 0.44,
+        "novelty": 0.8712,
+        "freshness": 0.7162,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "baseline comparison",
+        "dataset evidence"
+      ],
+      "summary": {
+        "takeaway": "Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints.",
+        "problem": "Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints.",
+        "method": "To bridge this gap, this study targets zero-shot urban traffic state inference for unseen nodes lacking detector deployment by proposing a Semantically-guided Dynamic Metric Learning (SDML) framework.",
+        "evidence": "Validation on real-world traffic flow and parking datasets demonstrates that SDML outperforms state-of-the-art baselines, including LLM-based approaches.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Trustworthy machine learning",
+        "matched": [
+          "learning"
+        ],
+        "lane": "llm"
+      },
+      "recommended_at": "2026-12-26T16:50:45.723518+00:00"
+    },
+    {
+      "id": "2612.40927",
+      "title": "Higher-Order Confidence Intervals for Large Language Model Evaluation",
+      "abstract": "Large language models (LLMs) are routinely evaluated on fixed benchmarks to understand their capabilities. Since LLM outputs are stochastic, standard errors across repeated runs of the full benchmark are often reported to quantify this variation, but they are costly and their coverage error is not quantified. In this paper, we propose Higher-Order Confidence Intervals (HOCI), a principled framework that quantifies how much the mean performance difference between LLMs varies across evaluation runs, at a small fraction of this cost. Concretely, HOCI repeats the evaluation only on a small random subset of benchmark problems and estimates the within-problem variance and skewness to refine the normal approximation with higher-order corrections, yielding simultaneous confidence intervals for these differences. We show that only \\(O(\\sqrt{N})\\) additional evaluations per model suffice to achieve an \\(O(N^{-1})\\) simultaneous coverage deficiency for a fixed confidence level and comparison set, provided that the within-problem variances are bounded away from zero. Extensive experiments on synthetic data and three real-world applications demonstrate that HOCI attains coverage close to the nominal level with narrower confidence intervals than baselines at a matched evaluation budget.",
+      "authors": [
+        "Hongfu Gao",
+        "Yiming Liu",
+        "Wang Zhou"
+      ],
+      "published": "2026-12-24T12:49:23Z",
+      "updated": "2026-12-24T12:49:23Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "primary_category": "cs.LG",
+      "abs_url": "https://arxiv.org/abs/2612.40927v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40927v1",
+      "comment": "",
       "journal_ref": "",
       "source": "arxiv",
       "venue": "",
@@ -116,36 +438,54 @@
           "id": "conformal_prediction",
           "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.7105,
+          "score": 0.6604,
           "matched": [
-            "uncertainty",
-            "evaluation"
+            "evaluation",
+            "evaluations"
+          ]
+        },
+        {
+          "id": "functional_time_series",
+          "name": "Functional time series",
+          "status": "emerging",
+          "score": 0.0442,
+          "matched": [
+            "data"
+          ]
+        },
+        {
+          "id": "time_series_inference",
+          "name": "Time series inference",
+          "status": "emerging",
+          "score": 0.0442,
+          "matched": [
+            "data"
           ]
         }
       ],
       "scores": {
-        "total": 0.6294,
-        "relevance": 0.5684,
-        "quality": 0.72,
-        "novelty": 0.8127,
-        "freshness": 0.6937,
+        "total": 0.6082,
+        "relevance": 0.546,
+        "quality": 0.67,
+        "novelty": 0.8475,
+        "freshness": 0.6903,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
-        "code available",
+        "baseline comparison",
         "benchmark evaluation",
         "experiments",
-        "dataset evidence",
+        "formal bound",
         "quantitative results"
       ],
       "summary": {
-        "takeaway": "To support this evaluation, we introduce MedicineQuAD, a benchmark dataset comprising 17,592 open-ended QA pairs derived from official medication information published by the Therapeutic Goods Administration (TGA).",
-        "problem": "Recent advances in large language models (LLMs) have generated significant interest in their application to medical question answering (QA), particularly for open-ended, patient-facing scenarios.",
-        "method": "This paper presents a comprehensive benchmarking and evaluation framework for assessing LLM performance in open-ended medication-related QA.",
-        "evidence": "Experimental results show that although modern LLMs can generate fluent responses, many models still exhibit limitations in domain specificity, factual consistency, and safety-critical reasoning.",
+        "takeaway": "In this paper, we propose Higher-Order Confidence Intervals (HOCI), a principled framework that quantifies how much the mean performance difference between LLMs varies across evaluation runs, at a small fraction of this cost.",
+        "problem": "Large language models (LLMs) are routinely evaluated on fixed benchmarks to understand their capabilities.",
+        "method": "In this paper, we propose Higher-Order Confidence Intervals (HOCI), a principled framework that quantifies how much the mean performance difference between LLMs varies across evaluation runs, at a small fraction of this cost.",
+        "evidence": "We show that only \\(O(\\sqrt{N})\\) additional evaluations per model suffice to achieve an \\(O(N^{-1})\\) simultaneous coverage deficiency for a fixed confidence level and comparison set, provided that the within-problem variances are bounded away from zero.",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Functional time series.",
         "source": "abstract",
         "generated_by": "extractive",
         "language": "en",
@@ -156,235 +496,12 @@
       "recommendation_reason": {
         "topic": "Conformal prediction",
         "matched": [
-          "uncertainty",
-          "evaluation"
-        ],
-        "lane": "llm"
-      },
-      "recommended_at": "2026-12-19T15:53:29.970477+00:00"
-    },
-    {
-      "id": "2612.28037",
-      "title": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
-      "abstract": "Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job. Such learning has mostly been studied in large models, one method at a time. We build an evaluation protocol and measure the learning potential of six small models (0.8B-1.7B nominal parameters): the most each gains when feedback is perfect. Each practises 1,200 multi-turn tool-use tasks built on the Berkeley Function Calling Leaderboard's (BFCL) tools but not its questions, learning by self-written notes, retrieved examples or fine-tuning (LoRA), while a perfect judge shows the answer or says only whether it succeeded. We test on unseen tasks and BFCL with paired tests, and release tasks, code and results. First, learning depends on whether a model can already solve a multi-turn task: three that could not learned almost nothing from notes or examples, but fine-tuning taught them; of the rest, LFM2.5-1.2B learned most reliably and Qwen3.5-0.8B the most. Second, only fine-tuning taught much, and its gains, up to 56 points on unseen practice-like tasks, shrank sharply on the benchmark. Fine-tuning on expert answers also taught every model to call tools when none fits and cost a reasoning model other skills. Third, models that cannot yet succeed must be shown the answer; those that can gained no less on BFCL's multi-turn questions from their own successes, which also spared the reasoning model. Learning on the job is real but mostly local, and should be judged per category on held-out tasks.",
-      "authors": [
-        "Sirisilp Kongsilp"
-      ],
-      "published": "2026-12-17T06:48:19Z",
-      "updated": "2026-12-17T06:48:19Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "primary_category": "cs.LG",
-      "abs_url": "https://arxiv.org/abs/2612.28037v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.28037v1",
-      "comment": "23 pages, 8 figures. Code, tasks and per-question results: https://github.com/kratai-desci/research/tree/learning-potential",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "language model",
-        "language models"
-      ],
-      "topics": [
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.5253,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.5253,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.1283,
-          "matched": [
-            "evaluation"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.0723,
-          "matched": [
-            "time",
-            "data"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.0723,
-          "matched": [
-            "time",
-            "data"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.6009,
-        "relevance": 0.551,
-        "quality": 0.62,
-        "novelty": 0.8578,
-        "freshness": 0.6602,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "code available",
-        "benchmark evaluation",
-        "quantitative results"
-      ],
-      "summary": {
-        "takeaway": "Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job.",
-        "problem": "Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job.",
-        "method": "Such learning has mostly been studied in large models, one method at a time.",
-        "evidence": "We build an evaluation protocol and measure the learning potential of six small models (0.8B-1.7B nominal parameters): the most each gains when feedback is perfect.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Trustworthy machine learning",
-        "matched": [
-          "learning"
-        ],
-        "lane": "llm"
-      },
-      "recommended_at": "2026-12-19T15:53:29.970477+00:00"
-    },
-    {
-      "id": "2612.25066",
-      "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
-      "abstract": "Third-party AI assurance has been the subject of many recent proposals and initiatives as AI system behavior has come under increasing public and legal scrutiny. Many evaluations that are the subject of assurance rely on an LLM-as-a-judge because the volume and complexity of AI outputs make full human review infeasible. LLM judges can misclassify outputs, but existing evaluations commonly report the judge's raw pass rates with a confidence interval that treats the judge as error-free. That raw rate is biased in a direction that is unknown without calibration, and the confidence interval omits the uncertainty in estimating the judge's error rates, which dominate uncertainty when calibration data are scarce. The resulting metric is evidence about the judge as much as about the system under evaluation and is not suitable evidence for assurance conclusions about system behavior. We restate an established correction for this biased estimator and show its consequences for assurance practice using a worked example, in which the correction moves a result across a deployment threshold and widens the confidence interval nearly sixfold. We then examine a sample of seven published LLM-as-a-judge evaluations, most of which do not report the per-class judge error rates needed to reproduce the correction. Reanalyzing JailbreakBench shows the judge-reported 34.0% attack success rate for GPT-4 corrects to 27.0% (95% CI 15.1% to 39.0%); the overall agreement rate without per-class error rates would have been consistent with corrected values from 22.6% to 45.6%. We propose a six-element minimum reporting standard for judge-based metrics and recommend that assurance practitioners treat metrics reported without it as insufficient evidence for conclusions about system behavior.",
-      "authors": [
-        "Max Rizzuto",
-        "Dinah Rabe",
-        "Khoa Lam",
-        "Benjamin Lange",
-        "Shea Brown"
-      ],
-      "published": "2026-12-15T18:35:31Z",
-      "updated": "2026-12-15T18:35:31Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.25066v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25066v1",
-      "comment": "7 pages, no figures",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "llm"
-      ],
-      "topics": [
-        {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.5872,
-          "matched": [
-            "uncertainty",
-            "evaluation",
-            "evaluations",
-            "interval"
-          ]
-        },
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.555,
-          "matched": [
-            "llm-as-a-judge"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.0314,
-          "matched": [
-            "data"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.0314,
-          "matched": [
-            "data"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.5899,
-        "relevance": 0.587,
-        "quality": 0.49,
-        "novelty": 0.8812,
-        "freshness": 0.4446,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "reproducibility",
-        "quantitative results"
-      ],
-      "summary": {
-        "takeaway": "We propose a six-element minimum reporting standard for judge-based metrics and recommend that assurance practitioners treat metrics reported without it as insufficient evidence for conclusions about system behavior.",
-        "problem": "Third-party AI assurance has been the subject of many recent proposals and initiatives as AI system behavior has come under increasing public and legal scrutiny.",
-        "method": "We propose a six-element minimum reporting standard for judge-based metrics and recommend that assurance practitioners treat metrics reported without it as insufficient evidence for conclusions about system behavior.",
-        "evidence": "LLM judges can misclassify outputs, but existing evaluations commonly report the judge's raw pass rates with a confidence interval that treats the judge as error-free.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction, Trustworthy machine learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Conformal prediction",
-        "matched": [
-          "uncertainty",
           "evaluation",
-          "evaluations",
-          "interval"
+          "evaluations"
         ],
         "lane": "llm"
       },
-      "recommended_at": "2026-12-19T15:53:29.970477+00:00"
+      "recommended_at": "2026-12-26T16:50:45.723518+00:00"
     },
     {
       "id": "2612.30771",
@@ -499,38 +616,29 @@
       "recommended_at": "2026-12-21T20:13:32.616106+00:00"
     },
     {
-      "id": "2612.25603",
-      "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
-      "abstract": "Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design decisions that existing low-code solutions do not address, such as selecting appropriate data splits, metrics, and optimization strategies. To study whether an agentic system can make this process both accessible and methodologically sound, we developed Model Specializer, an agentic system that enables domain experts to specialize LLMs on their own data through natural language interaction. Operating through state-gated verification steps, the system automates data analysis, partitioning, metric selection, and baseline evaluation before routing to Supervised Fine-Tuning (SFT) or Automated Prompt Optimization (APO). We evaluate across 14 datasets spanning biosciences, clinical medicine, online safety, and more, adapting both API-based and open-weight models. Under stress testing with 150 adversarial simulated-user runs, built-in preconditions block unsound requests while response auditing cuts failures from 15% to 5%. Across 50 runs on 5 primary tasks, the system improves held-out performance in 76% of runs. Open models gain 11.7 percentage points on average and API-based models gain 7.5, matching human ML expert configurations in controlled sweeps. Taken together, these results in a simplified simulated environment show that verification-guided agents can outperform naive baselines and match human ML expert setups--establishing a foundation for scaling to more complex workflows and empowering domain experts to train effective models at scale.",
+      "id": "2612.40806",
+      "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+      "abstract": "Even with recent advances in reasoning capabilities, large language models (LLMs) often exhibit greedy behavior when faced with the exploration$\\unicode{x2013}$exploitation (EE) dilemma, prematurely committing to the option with the highest estimated value despite substantial remaining uncertainty. To investigate the underlying mechanisms, we adapt a computational model to quantify LLM choice behavior across three bandit settings with human reference. Across ten LLMs, we find that markedly greater sensitivity to value is what most distinguishes LLMs from humans, who engage in exploration more frequently. Moreover, native reasoning (i.e., Thinking mode) is generally found to give rise to or exacerbate this difference, suggesting that humans and LLMs differ substantially in their cognitive and decision-making processes. We therefore conduct further analysis of reasoning traces, revealing that LLMs frequently translate value comparisons directly into choices. This ``value-to-action'' shortcut suggests insufficient engagement in metacognition$\\unicode{x2014}$evaluating the reliability of one's own judgments and regulating the extent to which they guide choice$\\unicode{x2014}$which has been linked to exploration in humans. Motivated by this finding, we introduce lightweight prompts to scaffold metacognitive monitoring (e.g., assessing confidence) and control within LLMs' own reasoning. Experiments show that these prompts trigger metacognitive processes and systematically reshape LLMs' EE behavior. Specifically, LLMs engage in early uncertainty-directed exploration and adaptively shift to better-informed exploitation as uncertainty declines and the potential gains from further exploration diminish. This adaptive strategy persists in the tested four- and five-arm tasks and, over these longer horizons, yields substantial gains in optimal-arm selection rates and cumulative reward.",
       "authors": [
-        "Chufan Gao",
-        "Timo Kohlberger",
-        "Tiffany Chen",
-        "Maddie Traverse",
-        "Fayaz Jamil",
-        "Liron Yatziv",
-        "Dave Steiner",
-        "Mike Schaekermann",
-        "Yun Liu",
-        "Tiya Tiyasirichokchai",
-        "Shravya Shetty",
-        "Kavi Goel",
-        "Dale Webster",
-        "Avinatan Hassadim",
-        "Yossi Matias",
-        "Katherine Chou",
-        "Quang Duong",
-        "Daniel Golden",
-        "Peggy Bui"
+        "Guilong Li",
+        "Qionghua Liao",
+        "Yihong Tang",
+        "Junlin He",
+        "Binyu Yang",
+        "Chunyu Wei",
+        "Yuhuan Lu",
+        "Lijun Sun",
+        "Wei Ma"
       ],
-      "published": "2026-12-15T23:12:35Z",
-      "updated": "2026-12-17T18:16:18Z",
+      "published": "2026-12-24T11:23:54Z",
+      "updated": "2026-12-24T11:23:54Z",
       "categories": [
-        "cs.AI"
+        "cs.AI",
+        "cs.CL"
       ],
       "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.25603v2",
-      "pdf_url": "https://arxiv.org/pdf/2612.25603v2",
+      "abs_url": "https://arxiv.org/abs/2612.40806v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40806v1",
       "comment": "",
       "journal_ref": "",
       "source": "arxiv",
@@ -547,21 +655,115 @@
       ],
       "topics": [
         {
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
+          "status": "emerging",
+          "score": 0.6161,
+          "matched": [
+            "uncertainty"
+          ]
+        },
+        {
+          "id": "bandwidth_selection",
+          "name": "Bandwidth selection",
+          "status": "emerging",
+          "score": 0.0831,
+          "matched": [
+            "selection",
+            "adaptive"
+          ]
+        },
+        {
+          "id": "functional_time_series",
+          "name": "Functional time series",
+          "status": "emerging",
+          "score": 0.0442,
+          "matched": [
+            "analysis"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.5642,
+        "relevance": 0.5183,
+        "quality": 0.53,
+        "novelty": 0.872,
+        "freshness": 0.6819,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "code available",
+        "experiments"
+      ],
+      "summary": {
+        "takeaway": "Across ten LLMs, we find that markedly greater sensitivity to value is what most distinguishes LLMs from humans, who engage in exploration more frequently.",
+        "problem": "Even with recent advances in reasoning capabilities, large language models (LLMs) often exhibit greedy behavior when faced with the exploration$\\unicode{x2013}$exploitation (EE) dilemma, prematurely committing to the option with the highest estimated value despite substantial remaining uncertainty.",
+        "method": "Motivated by this finding, we introduce lightweight prompts to scaffold metacognitive monitoring (e.g., assessing confidence) and control within LLMs' own reasoning.",
+        "evidence": "Experiments show that these prompts trigger metacognitive processes and systematically reshape LLMs' EE behavior.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Bandwidth selection.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Conformal prediction",
+        "matched": [
+          "uncertainty"
+        ],
+        "lane": "llm"
+      },
+      "recommended_at": "2026-12-26T16:50:45.723518+00:00"
+    },
+    {
+      "id": "2612.38761",
+      "title": "AnaGlyph: Contrastive Representation Learning for a Topology-Aware LLM on Analog Circuit Netlists",
+      "abstract": "LLM-based analog EDA can support many tasks, such as netlist generation, documentation, retrieval, correction, and sizing-oriented design support, but it is blocked by a representation mismatch: the functional meaning of a SPICE-native netlist is carried by topology and device roles, whereas a generic language model represents the netlist primarily as a token sequence. This problem is aggravated by scarce, often proprietary, and weakly standardized analog netlist data across SPICE dialects and tool flows. Benign edits such as renaming devices or shuffling lines can radically change the surface text while preserving the underlying circuit, whereas small local edits such as opens, shorts, polarized pin swaps, or device mutations can preserve textual similarity yet destroy connectivity. AnaGlyph adapts a Qwen3-14B decoder operating on native SPICE netlists using topology contrastive learning, netlist-text alignment, and response-only language modeling. Contrastive training brings topology-preserving views together and separates unrelated circuits and topology-breaking variants. The corpus expands 1,045 circuit records into about 58k contrastive views and 8k text artifacts. Under a common evaluation protocol, AnaGlyph improves topology-equivalence F1 from 10.8% to 62.9%, intent-retrieval R@1 from 12.4% to 35.8%, and NetlistQA reliable accuracy from 65.9% to 83.7% relative to response-only supervised fine-tuning (SFT). Under matched verification on sixteen circuit families represented in the training data, generation pass@1 increases from 40.3% for SFT to 57.8% for AnaGlyph. A focused evaluation of legal functional changes achieves 21/24 correct pair rankings, while independently authored questions yield 79.2% reliable accuracy versus 64.6% for SFT. These results demonstrate the benefits of topology-aware supervision within the evaluated backbone and circuit distribution.",
+      "authors": [
+        "Mohsen Ahmadzadeh",
+        "Jiaqi Wang",
+        "Georges Gielen"
+      ],
+      "published": "2026-12-23T10:06:22Z",
+      "updated": "2026-12-23T10:06:22Z",
+      "categories": [
+        "cs.LG",
+        "cs.AR"
+      ],
+      "primary_category": "cs.LG",
+      "abs_url": "https://arxiv.org/abs/2612.38761v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38761v1",
+      "comment": "13 pages, 6 figures, 11 tables. Author accepted manuscript; published in IEEE TCAD (Early Access)",
+      "journal_ref": "",
+      "source": "arxiv",
+      "venue": "",
+      "presentation": "",
+      "conference_year": null,
+      "lane": "llm",
+      "scope_matches": [
+        "language model",
+        "llm"
+      ],
+      "topics": [
+        {
           "id": "trustworthy_machine_learning",
           "name": "Trustworthy machine learning",
           "status": "emerging",
-          "score": 0.554,
+          "score": 0.4768,
           "matched": [
             "learning",
-            "machine",
-            "auditing"
+            "reliable"
           ]
         },
         {
           "id": "positive_unlabeled_learning",
           "name": "Positive-unlabeled learning",
           "status": "emerging",
-          "score": 0.2767,
+          "score": 0.3592,
           "matched": [
             "learning"
           ]
@@ -570,7 +772,7 @@
           "id": "conformal_prediction",
           "name": "Conformal prediction",
           "status": "emerging",
-          "score": 0.1475,
+          "score": 0.2158,
           "matched": [
             "evaluation"
           ]
@@ -579,9 +781,9 @@
           "id": "functional_time_series",
           "name": "Functional time series",
           "status": "emerging",
-          "score": 0.1415,
+          "score": 0.1124,
           "matched": [
-            "analysis",
+            "functional",
             "data"
           ]
         },
@@ -589,41 +791,30 @@
           "id": "time_series_inference",
           "name": "Time series inference",
           "status": "emerging",
-          "score": 0.1141,
+          "score": 0.0648,
           "matched": [
             "data"
-          ]
-        },
-        {
-          "id": "bandwidth_selection",
-          "name": "Bandwidth selection",
-          "status": "emerging",
-          "score": 0.0455,
-          "matched": [
-            "selection"
           ]
         }
       ],
       "scores": {
-        "total": 0.583,
-        "relevance": 0.528,
-        "quality": 0.66,
-        "novelty": 0.8414,
-        "freshness": 0.4721,
+        "total": 0.5463,
+        "relevance": 0.4964,
+        "quality": 0.55,
+        "novelty": 0.8703,
+        "freshness": 0.5313,
         "feedback_adjustment": 0.0,
         "semantic_feedback": 0.0
       },
       "quality_signals": [
         "code available",
-        "baseline comparison",
-        "dataset evidence",
         "quantitative results"
       ],
       "summary": {
-        "takeaway": "To study whether an agentic system can make this process both accessible and methodologically sound, we developed Model Specializer, an agentic system that enables domain experts to specialize LLMs on their own data through natural language interaction.",
-        "problem": "Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science.",
-        "method": "To study whether an agentic system can make this process both accessible and methodologically sound, we developed Model Specializer, an agentic system that enables domain experts to specialize LLMs on their own data through natural language interaction.",
-        "evidence": "Across 50 runs on 5 primary tasks, the system improves held-out performance in 76% of runs.",
+        "takeaway": "LLM-based analog EDA can support many tasks, such as netlist generation, documentation, retrieval, correction, and sizing-oriented design support, but it is blocked by a representation mismatch: the functional meaning of a SPICE-native netlist is carried by topology and device roles, whereas a generic language model represents the netlist primarily as a token sequence.",
+        "problem": "LLM-based analog EDA can support many tasks, such as netlist generation, documentation, retrieval, correction, and sizing-oriented design support, but it is blocked by a representation mismatch: the functional meaning of a SPICE-native netlist is carried by topology and device roles, whereas a generic language model represents the netlist primarily as a token sequence.",
+        "method": "This problem is aggravated by scarce, often proprietary, and weakly standardized analog netlist data across SPICE dialects and tool flows.",
+        "evidence": "Under a common evaluation protocol, AnaGlyph improves topology-equivalence F1 from 10.8% to 62.9%, intent-retrieval R@1 from 12.4% to 35.8%, and NetlistQA reliable accuracy from 65.9% to 83.7% relative to response-only supervised fine-tuning (SFT).",
         "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
         "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
         "source": "abstract",
@@ -637,115 +828,11 @@
         "topic": "Trustworthy machine learning",
         "matched": [
           "learning",
-          "machine",
-          "auditing"
+          "reliable"
         ],
         "lane": "llm"
       },
-      "recommended_at": "2026-12-19T15:53:29.970477+00:00"
-    },
-    {
-      "id": "2612.25779",
-      "title": "Disagree to Deploy: Discordance Retrieval for Sparse Evaluation of LLMs",
-      "abstract": "Evaluating every new LLM on every benchmark is costly. Sparse evaluation instead estimates a model's full score from a few answers, learning from public leaderboard records of past models. These estimates lean towards past models and underestimate strong new models in particular. We trace this bias to retrieving the scores of similar past models, and show theoretically and empirically that retrieving their corrections, or discordance, reduces it. We propose DiscoRD (Discordance Retrieval for Deployment), a framework that reads these records as an evaluation memory and learns how far to trust the discordance of similar past models. Across the Open LLM Leaderboard, WILD, DataDecide and AlpacaEval benchmark collections, DiscoRD is more accurate than the baselines in nearly all settings and ranks strong models more reliably. Trusting discordance also improves some other published methods. We also find that combining methods that choose their own questions costs several times the reported budget, while DiscoRD is more accurate at equal cost. These results show that public leaderboards can serve as an evaluation memory, where discordance helps sparse evaluation recognise models that move beyond the past. Code is available at https://github.com/LiZaiyuan0619/DiscoRD.",
-      "authors": [
-        "Yanchao Li",
-        "Jiaqing Xie",
-        "Yusu Zhang",
-        "Yi Ban",
-        "Ben Gao",
-        "xin chen",
-        "Bo Chen",
-        "Tianfan Fu",
-        "Zhongyu Huang"
-      ],
-      "published": "2026-12-16T02:42:55Z",
-      "updated": "2026-12-16T02:42:55Z",
-      "categories": [
-        "cs.IR",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "primary_category": "cs.IR",
-      "abs_url": "https://arxiv.org/abs/2612.25779v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25779v1",
-      "comment": "",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "llm",
-        "llms"
-      ],
-      "topics": [
-        {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.5235,
-          "matched": [
-            "evaluation"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.1337,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.1336,
-          "matched": [
-            "learning"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.5719,
-        "relevance": 0.4723,
-        "quality": 0.77,
-        "novelty": 0.8633,
-        "freshness": 0.493,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "code available",
-        "GitHub link",
-        "baseline comparison",
-        "benchmark evaluation"
-      ],
-      "summary": {
-        "takeaway": "We propose DiscoRD (Discordance Retrieval for Deployment), a framework that reads these records as an evaluation memory and learns how far to trust the discordance of similar past models.",
-        "problem": "Evaluating every new LLM on every benchmark is costly.",
-        "method": "We propose DiscoRD (Discordance Retrieval for Deployment), a framework that reads these records as an evaluation memory and learns how far to trust the discordance of similar past models.",
-        "evidence": "Trusting discordance also improves some other published methods.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction, Positive-unlabeled learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Conformal prediction",
-        "matched": [
-          "evaluation"
-        ],
-        "lane": "llm"
-      },
-      "recommended_at": "2026-12-19T15:53:29.970477+00:00"
+      "recommended_at": "2026-12-26T16:50:45.723518+00:00"
     },
     {
       "id": "2612.30229",
@@ -939,97 +1026,6 @@
         "lane": "llm"
       },
       "recommended_at": "2026-12-21T20:13:32.616106+00:00"
-    },
-    {
-      "id": "2612.28509",
-      "title": "Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation",
-      "abstract": "Recent audio-language models show strong performance on long-form audio tasks, and large language model (LLM)-based judges are widely used to evaluate such benchmarks. However, a subtle but critical flaw undermines the reliability of this evaluation pipeline: as generated text lengthens, both generator and judge models become increasingly reliant on language-model priors while gradually detaching from the actual audio content, thus producing untrustworthy evaluation results. To address this issue, we propose the Causal Acoustic Grounding (CAG) Loop, a closed-loop framework that enforces acoustic grounding on both the generation and evaluation sides. During generation, CAG employs a dual-stream suppression decoding strategy that adaptively attenuates the dominance of text priors when acoustic influence weakens. During evaluation, we devise a confidence metric to quantify the reliability of judge models by examining whether their outputs change correspondingly with semantic perturbations in audio signals. These metric scores are then converted into weights on the leaderboard, down-weighting judges that lack authentic audio perception. Experiments demonstrate that reliable long-audio evaluation requires both the generation and evaluation sides to be grounded in acoustic signals. The CAG loop effectively mitigates language prior reliance during generation, identifies judge models with insufficient acoustic grounding, and improves ranking stability under unreliable evaluation conditions. Furthermore, it provides a general framework for constructing long-form audio benchmarks that reflect genuine audio capabilities.",
-      "authors": [
-        "Zekai Sun",
-        "Huanjie Wang",
-        "Yuhua Wen",
-        "Keqi Chen",
-        "Huijun Lian",
-        "Yingming Gao",
-        "Ya Li"
-      ],
-      "published": "2026-12-17T12:13:38Z",
-      "updated": "2026-12-17T12:13:38Z",
-      "categories": [
-        "cs.AI",
-        "cs.SD"
-      ],
-      "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.28509v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.28509v1",
-      "comment": "Accepted at AAAI 2027, Main Technical Track",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "large language model",
-        "language model",
-        "language models",
-        "llm"
-      ],
-      "topics": [
-        {
-          "id": "conformal_prediction",
-          "name": "Conformal prediction",
-          "status": "emerging",
-          "score": 0.5235,
-          "matched": [
-            "evaluation"
-          ]
-        },
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.3932,
-          "matched": [
-            "reliable"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.5364,
-        "relevance": 0.4974,
-        "quality": 0.46,
-        "novelty": 0.8646,
-        "freshness": 0.6925,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "benchmark evaluation",
-        "experiments"
-      ],
-      "summary": {
-        "takeaway": "To address this issue, we propose the Causal Acoustic Grounding (CAG) Loop, a closed-loop framework that enforces acoustic grounding on both the generation and evaluation sides.",
-        "problem": "Recent audio-language models show strong performance on long-form audio tasks, and large language model (LLM)-based judges are widely used to evaluate such benchmarks.",
-        "method": "To address this issue, we propose the Causal Acoustic Grounding (CAG) Loop, a closed-loop framework that enforces acoustic grounding on both the generation and evaluation sides.",
-        "evidence": "Experiments demonstrate that reliable long-audio evaluation requires both the generation and evaluation sides to be grounded in acoustic signals.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Conformal prediction, Trustworthy machine learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Conformal prediction",
-        "matched": [
-          "evaluation"
-        ],
-        "lane": "llm"
-      },
-      "recommended_at": "2026-12-19T15:53:29.970477+00:00"
     },
     {
       "id": "2612.30579",
