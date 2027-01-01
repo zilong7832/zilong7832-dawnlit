@@ -1,6 +1,298 @@
 {
-  "generated_at": "2026-12-31T18:42:21.667112+00:00",
+  "generated_at": "2027-01-01T18:50:54.279237+00:00",
   "papers": [
+    {
+      "id": "conf:icml:2026:66243",
+      "title": "Skill Neologisms: Towards Skill-based Continual Learning",
+      "abstract": "Modern LLMs show mastery over an ever-growing range of skills, as well as the ability to compose them flexibly. However, extending model capabilities to new skills in a scalable manner is an open-problem: fine-tuning and parameter-efficient variants risk catastrophic forgetting, while context-based approaches have limited expressiveness and are constrained by the model's effective context. We explore \\textit{skill neologisms}--i.e., soft tokens integrated in the model's vocabulary and optimized to improve capabilities over a specific skill--as a way to selectively extend model capabilities to new skills without weight updates. We first observe that off-the-shelf pre-trained LLMs already demonstrate tokens associated with procedural knowledge. We then show that skill neologisms can be learned to improve model capabilities on specific skills while being composable with out-of-distribution skills, and that independently trained skill neologisms can be composed zero-shot. These results suggest that skill neologisms may provide a scalable path towards skill-based continual learning.",
+      "authors": [
+        "Antonin Berthon",
+        "Nicolás Astorga",
+        "Mihaela van der Schaar"
+      ],
+      "published": "2026-01-01T00:00:00Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "categories": [
+        "ICML 2026",
+        "Spotlight"
+      ],
+      "primary_category": "ICML 2026",
+      "abs_url": "https://icml.cc/virtual/2026/poster/66243",
+      "pdf_url": "https://icml.cc/virtual/2026/poster/66243",
+      "comment": "",
+      "journal_ref": "ICML 2026 Spotlight",
+      "source": "conference",
+      "venue": "ICML",
+      "presentation": "Spotlight",
+      "conference_year": 2026,
+      "lane": "llm",
+      "scope_matches": [
+        "llms"
+      ],
+      "topics": [
+        {
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
+          "status": "emerging",
+          "score": 0.2878,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "positive_unlabeled_learning",
+          "name": "Positive-unlabeled learning",
+          "status": "emerging",
+          "score": 0.2878,
+          "matched": [
+            "learning"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.4128,
+        "relevance": 0.2878,
+        "quality": 0.53,
+        "novelty": 0.7869,
+        "freshness": 0.82,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "publication metadata",
+        "conference spotlight"
+      ],
+      "summary": {
+        "takeaway": "Modern LLMs show mastery over an ever-growing range of skills, as well as the ability to compose them flexibly.",
+        "problem": "Modern LLMs show mastery over an ever-growing range of skills, as well as the ability to compose them flexibly.",
+        "method": "However, extending model capabilities to new skills in a scalable manner is an open-problem: fine-tuning and parameter-efficient variants risk catastrophic forgetting, while context-based approaches have limited expressiveness and are constrained by the model's effective context.",
+        "evidence": "We explore \\textit{skill neologisms}--i.e., soft tokens integrated in the model's vocabulary and optimized to improve capabilities over a specific skill--as a way to selectively extend model capabilities to new skills without weight updates.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Trustworthy machine learning",
+        "matched": [
+          "learning"
+        ],
+        "lane": "llm"
+      },
+      "recommended_at": "2027-01-01T18:50:54.279237+00:00"
+    },
+    {
+      "id": "conf:neurips:2025:115712",
+      "title": "Signal and Noise: A Framework for Reducing Uncertainty in Language Model Evaluation",
+      "abstract": "Developing large language models is expensive and often involves making decisions with small experiments, typically by evaluating on large, multi-task evaluation suites. In this work, we analyze specific properties which make a benchmark more reliable and useful for such decisions, and interventions to design higher-quality evaluation benchmarks. We introduce two key metrics that show differences in current benchmarks: signal, a benchmark’s ability to separate better models from worse models, and noise, a benchmark’s sensitivity to random variability between training steps. We demonstrate that benchmarks with a better signal-to-noise ratio are more reliable when making decisions at small scale, and those with less noise have lower scaling law prediction error. These results suggest that improving signal or noise will lead to more useful benchmarks, so we introduce four interventions designed to directly affect signal or noise. For example, we propose that switching to a metric that has better signal and noise (e.g., perplexity rather than accuracy) leads to better reliability and scaling law error. We also find that filtering noisy benchmarks such that they have better signal-to-noise ratio leads to more reliable evaluations. We also find that averaging the output of a model's checkpoints to reduce noise leads to consistent improvements. We conclude by recommending that those creating new benchmarks, or selecting which existing benchmarks to use, aim for high signal and low noise. We use 30 benchmarks for these experiments, and 465 open-weight language models from 60M to 32B parameters, resulting in a new, publicly available dataset of 50K evaluation benchmark results, totaling 200M instances.",
+      "authors": [
+        "David Heineman",
+        "Valentin Hofmann",
+        "Ian Magnusson",
+        "Yuling Gu",
+        "Noah Smith",
+        "Hanna Hajishirzi",
+        "Kyle Lo",
+        "Jesse Dodge"
+      ],
+      "published": "2025-01-01T00:00:00Z",
+      "updated": "2025-01-01T00:00:00Z",
+      "categories": [
+        "NeurIPS 2025",
+        "Spotlight"
+      ],
+      "primary_category": "NeurIPS 2025",
+      "abs_url": "https://neurips.cc/virtual/2025/poster/115712",
+      "pdf_url": "https://neurips.cc/virtual/2025/poster/115712",
+      "comment": "",
+      "journal_ref": "NeurIPS 2025 Spotlight",
+      "source": "conference",
+      "venue": "NeurIPS",
+      "presentation": "Spotlight",
+      "conference_year": 2025,
+      "lane": "llm",
+      "scope_matches": [
+        "large language model",
+        "large language models",
+        "language model",
+        "language models"
+      ],
+      "topics": [
+        {
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
+          "status": "emerging",
+          "score": 0.837,
+          "matched": [
+            "uncertainty",
+            "prediction",
+            "evaluation",
+            "evaluations"
+          ]
+        },
+        {
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
+          "status": "emerging",
+          "score": 0.3614,
+          "matched": [
+            "reliable"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.7542,
+        "relevance": 0.7419,
+        "quality": 0.78,
+        "novelty": 0.8393,
+        "freshness": 0.64,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "benchmark evaluation",
+        "experiments",
+        "dataset evidence",
+        "quantitative results",
+        "publication metadata"
+      ],
+      "summary": {
+        "takeaway": "We introduce two key metrics that show differences in current benchmarks: signal, a benchmark’s ability to separate better models from worse models, and noise, a benchmark’s sensitivity to random variability between training steps.",
+        "problem": "Developing large language models is expensive and often involves making decisions with small experiments, typically by evaluating on large, multi-task evaluation suites.",
+        "method": "We introduce two key metrics that show differences in current benchmarks: signal, a benchmark’s ability to separate better models from worse models, and noise, a benchmark’s sensitivity to random variability between training steps.",
+        "evidence": "We demonstrate that benchmarks with a better signal-to-noise ratio are more reliable when making decisions at small scale, and those with less noise have lower scaling law prediction error.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Conformal prediction, Trustworthy machine learning.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Conformal prediction",
+        "matched": [
+          "uncertainty",
+          "prediction",
+          "evaluation",
+          "evaluations"
+        ],
+        "lane": "llm"
+      },
+      "recommended_at": "2027-01-01T18:50:54.279237+00:00"
+    },
+    {
+      "id": "conf:neurips:2025:121850",
+      "title": "ResearchCodeBench: Benchmarking LLMs on Implementing Novel Machine Learning Research Code",
+      "abstract": "Large language models (LLMs) have shown promise in transforming machine learning research, yet their capability to faithfully implement genuinely novel ideas from recent research papers—ideas unseen during pretraining—remains unclear. We introduce ResearchCodeBench, a benchmark that evaluates LLMs’ ability to translate cutting-edge ML contributions from top 2024-2025 research papers into executable code. We assessed 30+ proprietary and open-source LLMs, finding that even the best models correctly implement less than 40% of the code. We present empirical findings on performance comparison, contamination, and error patterns. By providing a rigorous evaluation platform, ResearchCodeBench enables continuous understanding and advancement of LLM-driven innovation in research code generation.",
+      "authors": [
+        "Tianyu Hua",
+        "Harper Hua",
+        "Violet Xiang",
+        "Benjamin Klieger",
+        "Sang Truong",
+        "Weixin Liang",
+        "Fan-Yun Sun",
+        "Nick Haber"
+      ],
+      "published": "2025-01-01T00:00:00Z",
+      "updated": "2025-01-01T00:00:00Z",
+      "categories": [
+        "NeurIPS 2025",
+        "Spotlight"
+      ],
+      "primary_category": "NeurIPS 2025",
+      "abs_url": "https://neurips.cc/virtual/2025/poster/121850",
+      "pdf_url": "https://neurips.cc/virtual/2025/poster/121850",
+      "comment": "",
+      "journal_ref": "NeurIPS 2025 Spotlight",
+      "source": "conference",
+      "venue": "NeurIPS",
+      "presentation": "Spotlight",
+      "conference_year": 2025,
+      "lane": "llm",
+      "scope_matches": [
+        "large language model",
+        "large language models",
+        "language model",
+        "language models",
+        "llm"
+      ],
+      "topics": [
+        {
+          "id": "trustworthy_machine_learning",
+          "name": "Trustworthy machine learning",
+          "status": "emerging",
+          "score": 0.7063,
+          "matched": [
+            "learning",
+            "machine"
+          ]
+        },
+        {
+          "id": "positive_unlabeled_learning",
+          "name": "Positive-unlabeled learning",
+          "status": "emerging",
+          "score": 0.458,
+          "matched": [
+            "learning"
+          ]
+        },
+        {
+          "id": "conformal_prediction",
+          "name": "Conformal prediction",
+          "status": "emerging",
+          "score": 0.1475,
+          "matched": [
+            "evaluation"
+          ]
+        }
+      ],
+      "scores": {
+        "total": 0.7344,
+        "relevance": 0.6861,
+        "quality": 0.85,
+        "novelty": 0.8643,
+        "freshness": 0.64,
+        "feedback_adjustment": 0.0,
+        "semantic_feedback": 0.0
+      },
+      "quality_signals": [
+        "code available",
+        "benchmark evaluation",
+        "open source",
+        "quantitative results",
+        "publication metadata"
+      ],
+      "summary": {
+        "takeaway": "We introduce ResearchCodeBench, a benchmark that evaluates LLMs’ ability to translate cutting-edge ML contributions from top 2024-2025 research papers into executable code.",
+        "problem": "Large language models (LLMs) have shown promise in transforming machine learning research, yet their capability to faithfully implement genuinely novel ideas from recent research papers—ideas unseen during pretraining—remains unclear.",
+        "method": "We introduce ResearchCodeBench, a benchmark that evaluates LLMs’ ability to translate cutting-edge ML contributions from top 2024-2025 research papers into executable code.",
+        "evidence": "We assessed 30+ proprietary and open-source LLMs, finding that even the best models correctly implement less than 40% of the code.",
+        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
+        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
+        "source": "abstract",
+        "generated_by": "extractive",
+        "language": "en",
+        "schema_version": 3,
+        "prompt_version": 0
+      },
+      "analysis_status": "pending",
+      "recommendation_reason": {
+        "topic": "Trustworthy machine learning",
+        "matched": [
+          "learning",
+          "machine"
+        ],
+        "lane": "llm"
+      },
+      "recommended_at": "2027-01-01T18:50:54.279237+00:00"
+    },
     {
       "id": "conf:acl:2026:260-main",
       "title": "KG-MuLQA: A Framework for KG-based Multi-Level QA Extraction and Long-Context LLM Evaluation",
@@ -9824,312 +10116,6 @@
         "topic": "Conformal prediction",
         "matched": [
           "prediction"
-        ],
-        "lane": "llm"
-      },
-      "recommended_at": "2026-12-11T04:22:53.003782+00:00"
-    },
-    {
-      "id": "2612.16821",
-      "title": "TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs",
-      "abstract": "Text-Attributed Graphs (TAGs) incorporate rich text as attributes into graph structures, effectively modeling both node semantics and structural relationships. Traditional TAG learning methods typically require labels from a target graph, limiting their applicability to unseen graphs. With powerful language understanding and zero-shot inference capabilities, Large Language Models (LLMs) offer promising solutions for learning on unseen TAGs without target labels. However, existing zero-shot TAG learning methods struggle to adequately characterize the label semantics of the target graph. First, they typically rely on manually designed label descriptions, which provide only coarse semantics and fail to capture diverse node characteristics within the same class. Second, these methods often overlook graph topologies, although interactions among nodes provide valuable contextual information for discovering label semantics. To address these issues, we propose a topology-guided method, called TGSA (Topology-Guided Semantic Adaptation), for discovering and adapting label semantics in target TAGs for zero-shot node classification. Specifically, we generate multiple prototypes through clustering within each pseudo-labeled class to capture diverse node characteristics and then refine them with topology-guided adaptation. The refined prototypes are further used to estimate task relevance among nodes and guide task-aware information propagation. Extensive experiments on 11 TAG benchmarks show that our new method consistently outperforms existing baselines.",
-      "authors": [
-        "Wenxuan Sun",
-        "Yongqi Huang",
-        "Jitao Zhao",
-        "Dongxiao He",
-        "Weixiong Zhang"
-      ],
-      "published": "2026-12-10T14:22:32Z",
-      "updated": "2026-12-10T14:22:32Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.16821v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.16821v1",
-      "comment": "",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "large language model",
-        "large language models",
-        "language model",
-        "language models",
-        "llms"
-      ],
-      "topics": [
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.3843,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.3843,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.0459,
-          "matched": [
-            "inference"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.5068,
-        "relevance": 0.3935,
-        "quality": 0.61,
-        "novelty": 0.832,
-        "freshness": 0.9166,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "baseline comparison",
-        "benchmark evaluation",
-        "experiments",
-        "quantitative results"
-      ],
-      "summary": {
-        "takeaway": "To address these issues, we propose a topology-guided method, called TGSA (Topology-Guided Semantic Adaptation), for discovering and adapting label semantics in target TAGs for zero-shot node classification.",
-        "problem": "Text-Attributed Graphs (TAGs) incorporate rich text as attributes into graph structures, effectively modeling both node semantics and structural relationships.",
-        "method": "To address these issues, we propose a topology-guided method, called TGSA (Topology-Guided Semantic Adaptation), for discovering and adapting label semantics in target TAGs for zero-shot node classification.",
-        "evidence": "Extensive experiments on 11 TAG benchmarks show that our new method consistently outperforms existing baselines.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Trustworthy machine learning, Positive-unlabeled learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Trustworthy machine learning",
-        "matched": [
-          "learning"
-        ],
-        "lane": "llm"
-      },
-      "recommended_at": "2026-12-11T04:22:53.003782+00:00"
-    },
-    {
-      "id": "2612.16098",
-      "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
-      "abstract": "Online platforms widely use incentives to influence user decisions, making uplift modeling key to identifying individuals whose behavior is most likely to change under an intervention. Existing studies mainly focus on consumer-facing promotions such as coupons, discounts, and cashback. In contrast, we study a less-explored advertiser-side incentive setting, where an advertising platform encourages advertisers to adopt budget-increase recommendations through pop-up reminders and conditional rebates on advertising expenditure. The resulting decision requires identifying advertisers whose adoption is genuinely increased by the incentive, rather than those who would adopt naturally, despite sparse outcomes and absent counterfactual feedback. We propose CUPA, an LLM-augmented uplift learning framework. CUPA introduces a direct post-incentive response-uplift decomposition, which jointly predicts the adoption probability under incentive and the conditional average treatment effect through separate response and uplift heads. This parameterization makes uplift an explicit learning target rather than a noisy difference between independently estimated potential outcomes. To supervise the otherwise unobserved uplift, we use an LLM to reason about each advertiser under incentivized and non-incentivized scenarios and construct paired counterfactual response profiles. We further refine the LLM-induced pairwise preferences using factual residuals from a cross-fitted doubly robust score, producing dense yet behaviorally grounded supervision for the uplift head. We evaluate CUPA on 1,074,601 industrial advertiser-incentive records and further validate it on IHDP, a semi-synthetic benchmark with ground-truth treatment effects. CUPA consistently outperforms baselines on industrial uplift prioritization and achieves the best treatment-effect estimation and ranking among compared methods on IHDP.",
-      "authors": [
-        "Ke Chen",
-        "Kai Wang",
-        "Boning Xu",
-        "Yi Mao",
-        "Xin Zhu",
-        "Jie He",
-        "Zhangang Lin",
-        "Ching Law",
-        "Xiaosong Han"
-      ],
-      "published": "2026-12-10T04:31:18Z",
-      "updated": "2026-12-10T04:31:18Z",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.16098v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.16098v1",
-      "comment": "11 pages, 2 figures, 8 tables",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "llm"
-      ],
-      "topics": [
-        {
-          "id": "positive_unlabeled_learning",
-          "name": "Positive-unlabeled learning",
-          "status": "emerging",
-          "score": 0.3799,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.3798,
-          "matched": [
-            "learning"
-          ]
-        },
-        {
-          "id": "long_run_covariance_estimation",
-          "name": "Long-run covariance estimation",
-          "status": "emerging",
-          "score": 0.0322,
-          "matched": [
-            "estimation"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.0314,
-          "matched": [
-            "estimation"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.4893,
-        "relevance": 0.3863,
-        "quality": 0.55,
-        "novelty": 0.8532,
-        "freshness": 0.858,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "baseline comparison",
-        "benchmark evaluation",
-        "quantitative results"
-      ],
-      "summary": {
-        "takeaway": "We propose CUPA, an LLM-augmented uplift learning framework.",
-        "problem": "Online platforms widely use incentives to influence user decisions, making uplift modeling key to identifying individuals whose behavior is most likely to change under an intervention.",
-        "method": "We propose CUPA, an LLM-augmented uplift learning framework.",
-        "evidence": "CUPA consistently outperforms baselines on industrial uplift prioritization and achieves the best treatment-effect estimation and ranking among compared methods on IHDP.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Positive-unlabeled learning, Trustworthy machine learning.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Positive-unlabeled learning",
-        "matched": [
-          "learning"
-        ],
-        "lane": "llm"
-      },
-      "recommended_at": "2026-12-11T04:22:53.003782+00:00"
-    },
-    {
-      "id": "2612.16769",
-      "title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
-      "abstract": "Age is a legitimate input to emergency department triage, since acuity rightly rises with age on average; the concern is that it may be applied too mechanically, pattern-matched onto a patient even when the presentation argues against it. This is condition-specific: older acute myocardial infarction (AMI) patients are undertriaged for atypical presentations, young stroke patients are dismissed as \"stroke chameleons,\" and in older adults suicidal ideation goes unrecognized and psychosis is reattributed to organic causes. Auditing this is hard because age co-varies with vital signs, insurance, and arrival mode, and because not every age-dependent difference is bias: we count a shift as bias only when it runs against the documented acuity-age gradient. Adapting a paired-comparison counterfactual audit to age, we build four condition-specific MIMIC-IV groups of adults (18-40), generate older counterparts ($+40$ years) with a Transformer-VAE, and assemble notes from extracted atomic facts so that only the age-shifted fields differ. Counterfactual vitals inherit the original's missingness pattern, so the generator cannot invent readings the record lacked. A fine-tuned acuity model undertriages the older counterpart in two of four conditions (suicidal ideation/self-harm and psychosis/agitation), robust to diagnosis-confirmed subsets; AMI and stroke show no net directional effect, though both lose highest-urgency (ESI-1) assignments. Ablations show that the age label alone makes the model more urgent, whereas age-typical vital signs, chiefly heart rate, make it less urgent. More broadly, the study shows how AI can be turned back on the practices it imitates, providing a reproducible instrument for auditing equity in emergency care.",
-      "authors": [
-        "Ariel Guerra-Adames",
-        "Marta Avalos",
-        "Océane Doremus",
-        "Cedric Gil-Jardine",
-        "Emmanuel Lagarde",
-        "Jean-Michel Loubès"
-      ],
-      "published": "2026-12-10T13:43:05Z",
-      "updated": "2026-12-10T13:43:05Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "abs_url": "https://arxiv.org/abs/2612.16769v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.16769v1",
-      "comment": "Accepted at AAAI AISI 2027",
-      "journal_ref": "",
-      "source": "arxiv",
-      "venue": "",
-      "presentation": "",
-      "conference_year": null,
-      "lane": "llm",
-      "scope_matches": [
-        "llm",
-        "transformer"
-      ],
-      "topics": [
-        {
-          "id": "trustworthy_machine_learning",
-          "name": "Trustworthy machine learning",
-          "status": "emerging",
-          "score": 0.4209,
-          "matched": [
-            "auditing"
-          ]
-        },
-        {
-          "id": "functional_time_series",
-          "name": "Functional time series",
-          "status": "emerging",
-          "score": 0.0349,
-          "matched": [
-            "dependent"
-          ]
-        },
-        {
-          "id": "time_series_inference",
-          "name": "Time series inference",
-          "status": "emerging",
-          "score": 0.0349,
-          "matched": [
-            "dependent"
-          ]
-        }
-      ],
-      "scores": {
-        "total": 0.4827,
-        "relevance": 0.3507,
-        "quality": 0.59,
-        "novelty": 0.911,
-        "freshness": 0.9127,
-        "feedback_adjustment": 0.0,
-        "semantic_feedback": 0.0
-      },
-      "quality_signals": [
-        "ablation study",
-        "reproducibility",
-        "quantitative results"
-      ],
-      "summary": {
-        "takeaway": "Age is a legitimate input to emergency department triage, since acuity rightly rises with age on average; the concern is that it may be applied too mechanically, pattern-matched onto a patient even when the presentation argues against it.",
-        "problem": "Age is a legitimate input to emergency department triage, since acuity rightly rises with age on average; the concern is that it may be applied too mechanically, pattern-matched onto a patient even when the presentation argues against it.",
-        "method": "This is condition-specific: older acute myocardial infarction (AMI) patients are undertriaged for atypical presentations, young stroke patients are dismissed as \"stroke chameleons,\" and in older adults suicidal ideation goes unrecognized and psychosis is reattributed to organic causes.",
-        "evidence": "Auditing this is hard because age co-varies with vital signs, insurance, and arrival mode, and because not every age-dependent difference is bias: we count a shift as bias only when it runs against the documented acuity-age gradient.",
-        "limitations": "The abstract does not state complete limitations; verify the experimental setup, baselines, and scope before relying on the result.",
-        "why_for_you": "Matches your research profile: Trustworthy machine learning, Functional time series.",
-        "source": "abstract",
-        "generated_by": "extractive",
-        "language": "en",
-        "schema_version": 3,
-        "prompt_version": 0
-      },
-      "analysis_status": "pending",
-      "recommendation_reason": {
-        "topic": "Trustworthy machine learning",
-        "matched": [
-          "auditing"
         ],
         "lane": "llm"
       },
